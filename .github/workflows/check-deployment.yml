@@ -22,6 +22,9 @@ jobs:
       - name: Check CPU OCR in the Codespaces image
         shell: bash
         run: .venv/bin/python -B -c "from pipeline.ocr_worker import Engine; from pipeline.common import CONFIG; Engine(CONFIG['ocr']); print('Codespaces CPU OCR ready')"
+      - name: Check file locks and actual HTTP service startup
+        shell: bash
+        run: .venv/bin/python -B -m unittest tests.test_server_startup
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 20

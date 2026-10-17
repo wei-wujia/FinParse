@@ -3,16 +3,22 @@ from contextlib import contextmanager
 from .common import CONFIG
 @contextmanager
 def exclusive(folder):
-    import msvcrt
+    if os.name=='nt':import msvcrt
+    else:import fcntl
     folder.mkdir(parents=True,exist_ok=True)
     with (folder/'execution.lock').open('a+b') as f:
         f.seek(0,2)
         if f.tell()==0:f.write(b'0');f.flush()
         f.seek(0)
-        try:msvcrt.locking(f.fileno(),msvcrt.LK_NBLCK,1)
+        try:
+            if os.name=='nt':msvcrt.locking(f.fileno(),msvcrt.LK_NBLCK,1)
+            else:fcntl.flock(f.fileno(),fcntl.LOCK_EX|fcntl.LOCK_NB)
         except OSError:raise PermissionError('同一公告已有处理进程，拒绝并发请求')
         try:yield
-        finally:f.seek(0);msvcrt.locking(f.fileno(),msvcrt.LK_UNLCK,1)
+        finally:
+            f.seek(0)
+            if os.name=='nt':msvcrt.locking(f.fileno(),msvcrt.LK_UNLCK,1)
+            else:fcntl.flock(f.fileno(),fcntl.LOCK_UN)
 def no_secrets(value):
     key=os.environ.get(CONFIG['llm']['api_key_env'],'')
     def walk(v):
