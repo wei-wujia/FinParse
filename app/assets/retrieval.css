@@ -1,0 +1,221 @@
+/* 布局与基础 */
+.retrieval-dialog {
+  width: min(1050px, 94vw);
+  max-height: 90vh;
+  border: 0px;
+  border-radius: 16px;
+  padding: 26px;
+  background: rgb(255, 255, 255);
+  color: rgb(24, 42, 69);
+  box-shadow: rgba(11, 28, 59, 0.333) 0px 18px 90px;
+  overflow: auto;
+}
+
+/* 布局与基础 */
+.retrieval-dialog::backdrop {
+  background: rgba(10, 23, 60, 0.533);
+}
+
+/* 布局与基础 */
+.retrieval-heading, .retrieval-card-top, .retrieval-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* 布局与基础 */
+.retrieval-heading h2 {
+  margin: 0px;
+}
+
+/* 布局与基础 */
+.retrieval-heading p {
+  margin: 7px 0px;
+}
+
+/* 布局与基础 */
+.retrieval-dialog form > label {
+  display: block;
+  font-weight: 600;
+  margin: 18px 0px 8px;
+}
+
+/* 布局与基础 */
+.retrieval-dialog textarea {
+  width: 100%;
+  resize: vertical;
+  font: inherit;
+  border: 1px solid rgb(203, 213, 225);
+  border-radius: 8px;
+  padding: 12px;
+  box-sizing: border-box;
+  min-height: 78px;
+}
+
+/* 布局与基础 */
+.retrieval-filters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0px, 1fr));
+  gap: 12px;
+  margin: 16px 0px;
+}
+
+/* 布局与基础 */
+.retrieval-filters label {
+  font-size: 13px;
+  color: rgb(82, 96, 121);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* 布局与基础 */
+.retrieval-filters input, .retrieval-filters select {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* 表格与操作 */
+.retrieval-status {
+  background: rgb(244, 247, 251);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 16px 0px;
+  overflow-wrap: anywhere;
+}
+
+/* 表格与操作 */
+.retrieval-status p {
+  margin: 0px 0px 5px;
+}
+
+/* 表格与操作 */
+.retrieval-status a {
+  display: inline-block;
+  margin: 6px 0px;
+}
+
+/* 布局与基础 */
+.retrieval-actions {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+
+/* 布局与基础 */
+.retrieval-results {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* 布局与基础 */
+.retrieval-card {
+  border: 1px solid rgb(220, 227, 239);
+  border-radius: 10px;
+  padding: 16px;
+}
+
+/* 布局与基础 */
+.retrieval-card h3 {
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 12px 0px;
+}
+
+/* 布局与基础 */
+.retrieval-card blockquote, .retrieval-candidate blockquote {
+  white-space: pre-wrap;
+  line-height: 1.7;
+  font-size: 13px;
+  margin: 10px 0px;
+  background: rgb(248, 250, 252);
+  padding: 12px;
+  border-left: 3px solid rgb(129, 155, 204);
+  overflow-wrap: anywhere;
+}
+
+/* 布局与基础 */
+.retrieval-card .retrieval-actions {
+  margin-top: 12px;
+}
+
+/* 布局与基础 */
+.retrieval-candidate {
+  border: 1px solid rgb(148, 181, 219);
+  border-radius: 8px;
+  padding: 14px;
+  margin: 0px 0px 14px;
+  background: rgb(237, 245, 255);
+  max-height: 280px;
+  overflow: auto;
+}
+
+/* 布局与基础 */
+.retrieval-candidate p {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+/* 布局与基础 */
+.retrieval-candidate[hidden], .retrieval-filters label[hidden] {
+  display: none;
+}
+
+/* 表格与操作 */
+.retrieval-dialog button:focus-visible, .retrieval-dialog input:focus-visible, .retrieval-dialog textarea:focus-visible {
+  outline: rgb(92, 143, 206) solid 3px;
+  outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+/* 布局与基础 */
+.retrieval-filters {
+  grid-template-columns: repeat(2, minmax(0px, 1fr));
+}
+
+/* 布局与基础 */
+.retrieval-heading {
+  align-items: flex-start;
+}
+
+/* 布局与基础 */
+.retrieval-card-top {
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+/* 布局与基础 */
+.retrieval-dialog {
+  padding: 18px;
+}
+}
+
+@media (max-width: 500px) {
+/* 布局与基础 */
+.retrieval-filters {
+  grid-template-columns: 1fr;
+}
+}
+
+/* 布局与基础 */
+.retrieval-card blockquote {
+  max-height: 220px;
+  overflow: auto;
+}
+
+/* 布局与基础 */
+.retrieval-dialog .retrieval-heading {
+  position: sticky;
+  top: -26px;
+  background: rgb(255, 255, 255);
+  z-index: 2;
+  padding: 8px 0px;
+}
+
+/* 表格与操作 */
+.retrieval-status small {
+  display: block;
+}

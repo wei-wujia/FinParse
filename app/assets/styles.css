@@ -1,0 +1,6 @@
+/* Stable style entry; responsibility modules preserve the verified cascade. */
+@import url("/assets/ui-base.css");
+@import url("/assets/retrieval.css");
+@import url("/assets/quality.css");
+@import url("/assets/ui-workbench.css");
+@import url("/assets/ui-brand.css");

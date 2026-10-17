@@ -1,0 +1,12 @@
+{
+  "Name": "openpyxl",
+  "Version": "3.1.5",
+  "License": "MIT",
+  "License-Expression": null,
+  "Home-page": "https://openpyxl.readthedocs.io",
+  "source_urls": [
+    "Documentation, https://openpyxl.readthedocs.io/en/stable/",
+    "Source, https://foss.heptapod.net/openpyxl/openpyxl",
+    "Tracker, https://foss.heptapod.net/openpyxl/openpyxl/-/issues"
+  ]
+}

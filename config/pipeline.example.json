@@ -1,0 +1,44 @@
+{
+  "version": "1.6.7",
+  "allowed_splits": [
+    "train",
+    "validation"
+  ],
+  "ocr": {
+    "device": "cpu",
+    "dpi": 180,
+    "cpu_threads": 2,
+    "low_confidence": 0.85,
+    "min_page_chars": 80,
+    "bad_char_ratio": 0.01,
+    "image_area_ratio": 0.15,
+    "max_image_text_chars": 30,
+    "engine": "onnx_mobile",
+    "python": ".venv/Scripts/python.exe",
+    "init_timeout_seconds": 180,
+    "page_timeout_seconds": 180,
+    "high_dpi": 300,
+    "cache_namespace": "release-v1613-standard-region-isolated",
+    "models": {
+      "det": "models/onnx/PP-OCRv5_mobile_det_onnx/inference.onnx",
+      "rec": "models/onnx/PP-OCRv5_mobile_rec_onnx/inference.onnx",
+      "dict": "models/onnx/ppocrv5_dict.txt"
+    },
+    "fallback_engine": "disabled"
+  },
+  "llm": {
+    "enabled": false,
+    "mode": "offline",
+    "free_only": true,
+    "provider": "bailian",
+    "model": "qwen3.8-max",
+    "base_url_env": "BAILIAN_BASE_URL",
+    "api_key_env": "DASHSCOPE_API_KEY",
+    "timeout_seconds": 180,
+    "max_retries": 0,
+    "max_input_tokens": 180000,
+    "max_output_tokens": 12000,
+    "evidence_protocol": "refs",
+    "enforce_local_reservation_limit": false
+  }
+}

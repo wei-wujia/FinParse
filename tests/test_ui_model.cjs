@@ -1,0 +1,14 @@
+const test=require('node:test'),assert=require('node:assert/strict');
+const ui=require('../app/assets/ui-model.js');
+test('program replay is explicit before rule-mode labels',()=>assert.equal(ui.sourceLabel({mode:'ocr_rules',processing_origin:'program_replay'}),'程序回放'));
+const row=(id,time,mode='rules',status='completed',aid='A')=>({run_id:id,started_at:time,mode,status,announcement_id:aid,doc_type:'bid',meta:{title:'公告'}});
+test('new simulation cannot mask older real run',()=>assert.equal(ui.selectRuns([row('sim','2026-02','ocr_llm'),row('real','2026-01','ocr_llm_live')])[0].run_id,'real'));
+test('new non-sim failure remains visible',()=>assert.equal(ui.selectRuns([row('old','2026-01'),row('new','2026-02','rules','failed')])[0].status,'failed'));
+test('only simulation excluded by default, available explicitly',()=>{const r=[row('sim','2026-02','ocr_llm')];assert.equal(ui.selectRuns(r).length,0);assert.equal(ui.selectRuns(r,{mode:'ocr_llm'}).length,1);assert.equal(ui.selectRuns(r,{mode:''}).length,1);});
+test('historical archive is fallback',()=>{const h=row('','','historical','historical');assert.equal(ui.selectRuns([h])[0].mode,'historical');assert.equal(ui.selectRuns([h,row('r','2026-01')])[0].run_id,'r');});
+test('explicit filters choose latest matching record',()=>{const r=[row('f','2026-02','rules','failed'),row('ok','2026-01')];assert.equal(ui.selectRuns(r,{status:'completed'})[0].run_id,'ok');assert.equal(ui.selectRuns(r,{kind:'equity'}).length,0);assert.equal(ui.selectRuns(r,{query:'无',matches:()=>false}).length,0);});
+test('timestamp ties use descending run id',()=>assert.equal(ui.selectRuns([row('a','2026-01'),row('b','2026-01')])[0].run_id,'b'));
+test('source missing never inferred from zero calls',()=>assert.equal(ui.sourceLabel({...row('r','', 'ocr_llm_live'),new_api_calls:0}),'来源未记录'));
+test('explicit replay source and real-request source differ',()=>{assert.equal(ui.sourceLabel({mode:'ocr_llm_live',model_response_source:'已收真实响应回读；本次0HTTP'}),'已有响应回放');assert.equal(ui.sourceLabel({mode:'ocr_llm_live',model_response_source:'真实请求'}),'AI大模型抽取');});
+test('three pages and page clamp',()=>{const a=Array.from({length:25},(_,i)=>i);assert.deepEqual(ui.paginate(a,3,10).items,[20,21,22,23,24]);assert.equal(ui.paginate(a,7,10).page,3);assert.equal(ui.paginate([],2,10).page,1);});
+test('file status is independent of workflow status',()=>{assert.equal(ui.artifactLabel(null),'文件可用性无法确认');assert.equal(ui.artifactLabel({parsed:true,result:false}),'仅有解析原文');assert.equal(ui.artifactLabel({result:true}),'有结构化结果');assert.equal(ui.artifactLabel({parsed:false,result:false}),'结果文件缺失');});

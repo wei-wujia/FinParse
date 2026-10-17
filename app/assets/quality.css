@@ -1,0 +1,215 @@
+/* Current overview: shared counters without individual cards. */
+.quality-overview-strip {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding: 8px 0 14px;
+}
+.quality-overview-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-width: 0;
+}
+.quality-overview-item + .quality-overview-item {
+  border-left: 1px solid #c6d3e1;
+}
+.quality-overview-item > span { font-size: 14px; text-align: center; }
+.quality-overview-item strong { display: inline-flex; align-items: baseline; gap: 5px; font-size: 28px; color: #173754; }
+.quality-overview-item strong small { font-size: 13px; font-weight: 400; }
+@media (max-width: 600px) {
+  .quality-overview-item { flex-direction: column; gap: 6px; }
+}
+
+/* 质量与历史 */
+.quality-controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+/* 质量与历史 */
+.quality-controls select {
+  min-width: 155px;
+  max-width: 100%;
+}
+
+/* 质量与历史 */
+.quality-metric-panels {
+  display: grid;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+/* 质量与历史 */
+.quality-metric-panel {
+  min-width: 0px;
+}
+
+/* 质量与历史 */
+.quality-metric-panel h2 {
+  margin: 0px 0px 12px;
+}
+
+/* 审阅 */
+.quality-metric-panel details > p {
+  line-height: 1.7;
+}
+
+/* 质量与历史 */
+.quality-stat-grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* 质量与历史 */
+.quality-stat {
+  background: rgb(244, 247, 251);
+  border: 1px solid rgb(228, 234, 242);
+  border-radius: 10px;
+}
+
+/* 质量与历史 */
+.quality-stat span, .quality-stat small {
+  display: block;
+}
+
+/* 质量与历史 */
+.quality-stat strong {
+  display: block;
+  color: rgb(23, 55, 84);
+}
+
+/* 质量与历史 */
+.quality-statuses {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* 质量与历史 */
+.quality-table-scroll {
+  overflow: auto;
+  max-width: 100%;
+  margin: 14px 0px;
+}
+
+/* 质量与历史 */
+.quality-table-scroll table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  text-align: left;
+}
+
+/* 质量与历史 */
+.quality-table-scroll th {
+  background: rgb(244, 247, 251);
+  color: rgb(82, 103, 125);
+}
+
+/* 质量与历史 */
+.quality-table-scroll th, .quality-table-scroll td {
+  padding: 11px 12px;
+  border-bottom: 1px solid rgb(230, 236, 242);
+  vertical-align: top;
+  overflow-wrap: anywhere;
+  min-width: 100px;
+}
+
+/* 审阅 */
+.quality-detail {
+  padding: 20px;
+  min-width: 0px;
+}
+
+/* 审阅 */
+.quality-detail > summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* 审阅 */
+.quality-detail > details {
+  padding: 14px 0px;
+  border-bottom: 1px solid rgb(230, 236, 242);
+}
+
+/* 审阅 */
+.quality-detail > details > summary {
+  cursor: pointer;
+  line-height: 1.7;
+}
+
+/* 质量与历史 */
+.quality-warning {
+  overflow-wrap: anywhere;
+}
+
+/* 审阅 */
+.quality-detail .quality-table-scroll {
+  max-height: 450px;
+}
+
+/* 审阅 */
+.quality-metric-panel > details {
+  font-size: 13px;
+  color: rgb(100, 119, 138);
+}
+
+/* 质量与历史 */
+.quality-controls a[hidden] {
+  display: none;
+}
+
+.quality-assessment {
+  border-left: 4px solid #287c85;
+  background: #eff7f8;
+}
+
+@media (max-width: 900px) {
+/* 审阅 */
+.quality-metric-panel, .quality-detail {
+  padding: 16px;
+}
+
+/* 质量与历史 */
+.quality-stat {
+  min-width: 0px;
+  flex-basis: 100%;
+}
+
+/* 质量与历史 */
+.quality-controls {
+  align-items: stretch;
+}
+
+/* 质量与历史 */
+.quality-controls select {
+  flex: 1 1 0%;
+}
+
+/* 质量与历史 */
+.quality-controls .button {
+  flex: 1 1 0%;
+  text-align: center;
+}
+
+/* 质量与历史 */
+.quality-table-scroll th, .quality-table-scroll td {
+  padding: 9px;
+}
+}
+
+/* 质量与历史 */
+.quality-metric-panels[aria-busy="true"] {
+  opacity: 0.55;
+}
+
+/* 质量与历史 */
+.quality-export-pending {
+  pointer-events: none;
+  opacity: 0.55;
+}

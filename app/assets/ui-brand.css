@@ -1,0 +1,242 @@
+/* 品牌 */
+.brand {
+  color: white;
+  padding: 0px 10px 38px;
+}
+
+/* 品牌 */
+.brand-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 37px;
+  height: 37px;
+  background: rgb(45, 98, 142);
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.133) 0px 4px 12px;
+}
+
+/* 品牌 */
+.brand-mark svg {
+  width: 23px;
+  height: 23px;
+}
+
+/* 品牌 */
+.brand-text {
+  font-size: 22px;
+  font-weight: 650;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+/* 品牌 */
+.brand-text small {
+  display: block;
+  color: rgb(140, 165, 185);
+  font-size: 10px;
+  font-weight: 400;
+}
+
+@media (max-width: 1099px) {
+/* 品牌 */
+.brand {
+  padding: 0px 8px 32px;
+}
+
+/* 品牌 */
+.brand-mark {
+  width: 37px;
+  min-width: 37px;
+}
+
+/* 品牌 */
+.brand-text, .nav-caption, .sidebar nav a > span, .sidebar-bottom {
+  display: none;
+}
+}
+
+@media (max-width: 899px) {
+/* 品牌 */
+.brand {
+  padding: 0px 10px 38px;
+}
+
+/* 品牌 */
+.brand-text, .nav-caption, .sidebar nav a > span, .sidebar-bottom {
+  display: block;
+}
+}
+
+/* 品牌 */
+.brand-mark {
+  flex-shrink: 0;
+}
+
+/* 品牌 */
+.brand-text {
+  min-width: 0px;
+  flex: 1 1 0%;
+}
+
+/* 品牌 */
+.brand-text small {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  letter-spacing: 0px;
+}
+
+/* 品牌 */
+.brand-name {
+  display: block;
+  position: relative;
+  width: 100%;
+  overflow: clip;
+}
+
+/* 品牌 */
+.brand-wordmark {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  display: block;
+  width: max-content;
+  font-family: "FinParse Vineta", "Vineta BT", serif;
+  font-weight: 400;
+  font-synthesis: none;
+  letter-spacing: 0px;
+  white-space: nowrap;
+  transform: scaleX(0.42);
+  transform-origin: left center;
+}
+
+/* 品牌 */
+.brand .brand-mark {
+  align-self: flex-start;
+}
+
+/* 品牌 */
+.brand-text small {
+  margin-top: 5px;
+}
+
+/* 品牌 */
+.brand .brand-mark {
+  background: transparent;
+  border-radius: 0px;
+  box-shadow: none;
+}
+
+/* 品牌 */
+.brand .brand-mark .brand-logo {
+  display: block;
+  width: 40px;
+  height: 40px;
+  stroke: none;
+  overflow: visible;
+}
+
+/* 品牌 */
+.brand-logo path {
+  stroke: none;
+}
+
+/* 品牌 */
+.brand {
+  padding-right: 0px;
+}
+
+/* 品牌 */
+.brand-name {
+  height: 40px;
+}
+
+/* 品牌 */
+.brand-wordmark {
+  font-size: 40px;
+  line-height: 40px;
+}
+
+/* 品牌 */
+.brand .brand-mark {
+  margin-top: 0px;
+}
+
+/* 品牌 */
+.brand .brand-text small {
+  white-space: nowrap;
+  text-wrap-style: initial;
+}
+
+/* 品牌 */
+.brand {
+  display: grid;
+  grid-template-columns: 37px minmax(0px, 1fr);
+  gap: 5px 12px;
+  align-items: start;
+}
+
+/* 品牌 */
+.brand .brand-mark {
+  grid-area: 1 / 1;
+}
+
+/* 品牌 */
+.brand .brand-text {
+  grid-area: 1 / 2;
+}
+
+/* 品牌 */
+.brand .brand-caption {
+  grid-area: 2 / 1 / auto / -1;
+  display: block;
+  margin: 0px 0px 0px 3px;
+  color: rgb(182, 201, 217);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0px;
+  white-space: nowrap;
+  text-wrap-style: initial;
+}
+
+@media (min-width: 900px) and (max-width: 1099px) {
+/* 品牌 */
+.brand {
+  grid-template-columns: 37px;
+  gap: 0px;
+}
+
+/* 品牌 */
+.brand .brand-caption {
+  display: none;
+}
+}
+/* 品牌 */
+.brand-text small, .sidebar-version, .runtime-button, .sidebar-bottom {
+  color: rgb(182, 201, 217);
+  font-size: 12px;
+}
+
+/* 品牌 */
+.brand {
+  padding-bottom: 25px;
+}
+
+/* 品牌 */
+.brand-text small {
+  font-size: 12px !important;
+  line-height: 1.4;
+}
+
+/* 品牌 */
+.brand-text small {
+  text-wrap: balance;
+}
+
+@media (max-width: 600px) {
+/* 品牌 */
+.brand {
+  padding-bottom: 24px;
+}
+}

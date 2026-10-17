@@ -1,0 +1,8 @@
+{
+  "Name": "psutil",
+  "Version": "7.2.2",
+  "License": "BSD-3-Clause",
+  "License-Expression": null,
+  "Home-page": "https://github.com/giampaolo/psutil",
+  "source_urls": null
+}

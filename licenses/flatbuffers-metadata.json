@@ -1,0 +1,11 @@
+{
+  "Name": "flatbuffers",
+  "Version": "25.12.19",
+  "License": "Apache 2.0",
+  "License-Expression": null,
+  "Home-page": "https://google.github.io/flatbuffers/",
+  "source_urls": [
+    "Documentation, https://google.github.io/flatbuffers/",
+    "Source, https://github.com/google/flatbuffers"
+  ]
+}

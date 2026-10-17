@@ -1,0 +1,11 @@
+{
+  "Name": "rapidocr",
+  "Version": "3.9.2",
+  "License": null,
+  "License-Expression": "Apache-2.0",
+  "Home-page": null,
+  "source_urls": [
+    "Documentation, https://rapidai.github.io/RapidOCRDocs",
+    "Changelog, https://github.com/RapidAI/RapidOCR/releases"
+  ]
+}

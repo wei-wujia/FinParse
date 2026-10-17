@@ -1,0 +1,1864 @@
+{
+  "version": "1.4.29",
+  "time": "2026-10-06T05:04:50.587211+00:00",
+  "announcement_id": "1225568376",
+  "doc_type": "equity",
+  "payload": {
+    "scope_label": "目标公告",
+    "scope_reason": "分块源锚点合并；范围及跨块字段关联仍需业务复核",
+    "events": [
+      {
+        "event_type": "协议转让",
+        "subject_name": "光大实业",
+        "subject_role": "转让方",
+        "direction": "转让",
+        "change_method": "协议转让",
+        "shares": 41180805,
+        "shares_raw": "41,180,805股股份",
+        "change_ratio": null,
+        "ratio_denominator": null,
+        "date_raw": "2026年9月15日",
+        "date_start": "2026-09-15",
+        "date_end": null,
+        "date_kind": "确定日期",
+        "price": null,
+        "amount": null,
+        "currency": null,
+        "holding_before": 41180805,
+        "holding_after": 0,
+        "holding_ratio_before": 0.1412,
+        "holding_ratio_after": 0.0,
+        "event_status": "已完成",
+        "counterparty": "同仁堂集团",
+        "record_id": "part1-equity-001",
+        "null_reasons": {
+          "event_type": null,
+          "subject_name": null,
+          "subject_role": null,
+          "direction": null,
+          "change_method": null,
+          "shares": null,
+          "shares_raw": null,
+          "change_ratio": "原文未分别明示该出让方本次转让比例；变动前持股比例和双方合计比例不能替代，不自行计算",
+          "ratio_denominator": "该出让方当次比例没有直接明示，不把合计比例的分母移用于空值",
+          "date_raw": null,
+          "date_start": null,
+          "date_end": "公告仅披露过户完成日期，未披露交易起止日期区间",
+          "date_kind": null,
+          "price": "公告未披露每股转让价格",
+          "amount": "公告未披露本次交易总金额",
+          "currency": "公告未披露交易价款币种",
+          "holding_before": null,
+          "holding_after": null,
+          "holding_ratio_before": null,
+          "holding_ratio_after": null,
+          "event_status": null,
+          "counterparty": null
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_11",
+              "p1_line_21",
+              "p2_line_5",
+              "p2_line_6",
+              "p2_line_9",
+              "p2_line_10"
+            ],
+            "quotes": [
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集",
+              "《股份转让协议》，光大实业、光大健康将其合计持有的公司 83,057,236 股股",
+              "50 号），财政部原则同意光大实业、光大健康将其分别持有的嘉事堂 41,180,805",
+              "股股份、41,876,431 股股份直接协议转让给同仁堂集团。",
+              "批复》（京国资﹝2026﹞52 号），原则同意同仁堂集团收购光大实业、光大健",
+              "康分别持有的嘉事堂 41,180,805 股股份、41,876,431 股股份。"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "subject_name": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_10",
+              "p2_line_30",
+              "p2_table_1_row_3_cell_1"
+            ],
+            "quotes": [
+              "中国光大实业（集团）有限责任公司（以下简称“光大实业”）将其合计持有的",
+              "光大实业 41,180,805 14.12% 0 0.00%",
+              "光大实业"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t正文:r:c / p2:t1:r3:c1",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "subject_role": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_10",
+              "p1_line_11"
+            ],
+            "quotes": [
+              "中国光大实业（集团）有限责任公司（以下简称“光大实业”）将其合计持有的",
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "v1428同值源关系修复；业务值未变"
+          },
+          "direction": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_11",
+              "p1_line_21",
+              "p2_line_5"
+            ],
+            "quotes": [
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集",
+              "《股份转让协议》，光大实业、光大健康将其合计持有的公司 83,057,236 股股",
+              "50 号），财政部原则同意光大实业、光大健康将其分别持有的嘉事堂 41,180,805"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "change_method": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_11",
+              "p1_line_20",
+              "p2_line_5",
+              "p1_line_12",
+              "p1_line_13",
+              "p1_line_21",
+              "p1_line_22",
+              "p2_line_6"
+            ],
+            "quotes": [
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集",
+              "2026 年 2 月 2 日，光大实业、光大健康与同仁堂集团签署附有生效条件的",
+              "50 号），财政部原则同意光大实业、光大健康将其分别持有的嘉事堂 41,180,805",
+              "团）有限责任公司（以下简称“同仁堂集团”）。",
+              "2、截至本公告披露日，本次权益变动已完成，同仁堂集团成为公司控股股",
+              "《股份转让协议》，光大实业、光大健康将其合计持有的公司 83,057,236 股股",
+              "份（占公司股份总数的 28.48%）转让给同仁堂集团。",
+              "股股份、41,876,431 股股份直接协议转让给同仁堂集团。"
+            ],
+            "table_location": "正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文",
+            "status": "v1428同值源关系修复；业务值未变"
+          },
+          "shares": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p2_line_3",
+              "p2_line_4",
+              "p2_line_5",
+              "p2_line_6",
+              "p2_line_21",
+              "p2_line_22",
+              "p2_line_23",
+              "p1_line_10",
+              "p1_line_11"
+            ],
+            "quotes": [
+              "2026 年 7 月 7 日，中国光大集团股份公司收到《财政部关于中国光大集团",
+              "股份公司直接协议转让嘉事堂药业股份有限公司控制权的批复》（财金﹝2026﹞",
+              "50 号），财政部原则同意光大实业、光大健康将其分别持有的嘉事堂 41,180,805",
+              "股股份、41,876,431 股股份直接协议转让给同仁堂集团。",
+              "本次权益变动已取得深圳证券交易所合规性确认意见。根据中国证券登记结",
+              "算有限责任公司出具的《证券过户登记确认书》，本次权益变动涉及的公司合计",
+              "83,057,236 股股份已于 2026 年 9 月 15 日完成过户登记。本次权益变动的股份",
+              "中国光大实业（集团）有限责任公司（以下简称“光大实业”）将其合计持有的",
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集"
+            ],
+            "table_location": "正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "shares_raw": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p2_line_3",
+              "p2_line_4",
+              "p2_line_5",
+              "p2_line_6",
+              "p2_line_21",
+              "p2_line_22",
+              "p2_line_23",
+              "p1_line_10",
+              "p1_line_11"
+            ],
+            "quotes": [
+              "2026 年 7 月 7 日，中国光大集团股份公司收到《财政部关于中国光大集团",
+              "股份公司直接协议转让嘉事堂药业股份有限公司控制权的批复》（财金﹝2026﹞",
+              "50 号），财政部原则同意光大实业、光大健康将其分别持有的嘉事堂 41,180,805",
+              "股股份、41,876,431 股股份直接协议转让给同仁堂集团。",
+              "本次权益变动已取得深圳证券交易所合规性确认意见。根据中国证券登记结",
+              "算有限责任公司出具的《证券过户登记确认书》，本次权益变动涉及的公司合计",
+              "83,057,236 股股份已于 2026 年 9 月 15 日完成过户登记。本次权益变动的股份",
+              "中国光大实业（集团）有限责任公司（以下简称“光大实业”）将其合计持有的",
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集"
+            ],
+            "table_location": "正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "change_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "原文程序处理；不是原始模型成绩"
+          },
+          "ratio_denominator": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "原文程序处理；不是原始模型成绩"
+          },
+          "date_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_23"
+            ],
+            "quotes": [
+              "83,057,236 股股份已于 2026 年 9 月 15 日完成过户登记。本次权益变动的股份"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_start": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_23"
+            ],
+            "quotes": [
+              "83,057,236 股股份已于 2026 年 9 月 15 日完成过户登记。本次权益变动的股份"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_end": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_kind": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_23"
+            ],
+            "quotes": [
+              "83,057,236 股股份已于 2026 年 9 月 15 日完成过户登记。本次权益变动的股份"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "price": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "currency": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "holding_before": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_3_cell_2",
+              "p2_table_1_row_1_cell_2",
+              "p2_table_1_row_2_cell_2",
+              "p2_table_1_row_3_cell_1",
+              "p2_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "41,180,805",
+              "权益变动前",
+              "持股数量 （股）",
+              "光大实业",
+              "股东名称"
+            ],
+            "table_location": "3 / 1 / 2 / 3 / 1",
+            "status": "v1424同值证据修复；原引用所在行的命名主体、前后组表头与直接单位"
+          },
+          "holding_after": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_3_cell_4",
+              "p2_table_1_row_1_cell_4",
+              "p2_table_1_row_2_cell_4",
+              "p2_table_1_row_3_cell_1",
+              "p2_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "0",
+              "权益变动后",
+              "持股数量 （股）",
+              "光大实业",
+              "股东名称"
+            ],
+            "table_location": "3 / 1 / 2 / 3 / 1",
+            "status": "v1424同值证据修复；原引用所在行的命名主体、前后组表头与直接单位"
+          },
+          "holding_ratio_before": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_3_cell_3",
+              "p2_table_1_row_1_cell_2",
+              "p2_table_1_row_2_cell_3",
+              "p2_table_1_row_3_cell_1",
+              "p2_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "14.12%",
+              "权益变动前",
+              "持股比例",
+              "光大实业",
+              "股东名称"
+            ],
+            "table_location": "3 / 1 / 2 / 3 / 1",
+            "status": "v1424同值证据修复；原引用所在行的命名主体、前后组表头与直接单位"
+          },
+          "holding_ratio_after": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_3_cell_5",
+              "p2_table_1_row_1_cell_4",
+              "p2_table_1_row_2_cell_5",
+              "p2_table_1_row_3_cell_1",
+              "p2_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "0.00%",
+              "权益变动后",
+              "持股比例",
+              "光大实业",
+              "股东名称"
+            ],
+            "table_location": "3 / 1 / 2 / 3 / 1",
+            "status": "v1424同值证据修复；原引用所在行的命名主体、前后组表头与直接单位"
+          },
+          "event_status": {
+            "page": [
+              1,
+              2,
+              3
+            ],
+            "block_ids": [
+              "p1_line_13",
+              "p2_line_23",
+              "p3_line_2"
+            ],
+            "quotes": [
+              "2、截至本公告披露日，本次权益变动已完成，同仁堂集团成为公司控股股",
+              "83,057,236 股股份已于 2026 年 9 月 15 日完成过户登记。本次权益变动的股份",
+              "截至本公告披露日，公司本次权益变动已完成。公司控股股东变更为同仁堂"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t正文:r:c / p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "counterparty": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_11",
+              "p1_line_21",
+              "p2_line_5"
+            ],
+            "quotes": [
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集",
+              "《股份转让协议》，光大实业、光大健康将其合计持有的公司 83,057,236 股股",
+              "50 号），财政部原则同意光大实业、光大健康将其分别持有的嘉事堂 41,180,805"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          }
+        }
+      },
+      {
+        "event_type": "协议转让",
+        "subject_name": "光大健康",
+        "subject_role": "转让方",
+        "direction": "转让",
+        "change_method": "协议转让",
+        "shares": 41876431,
+        "shares_raw": "41,876,431股股份",
+        "change_ratio": null,
+        "ratio_denominator": null,
+        "date_raw": "2026年9月15日",
+        "date_start": "2026-09-15",
+        "date_end": null,
+        "date_kind": "确定日期",
+        "price": null,
+        "amount": null,
+        "currency": null,
+        "holding_before": 41876431,
+        "holding_after": 0,
+        "holding_ratio_before": 0.1436,
+        "holding_ratio_after": 0.0,
+        "event_status": "已完成",
+        "counterparty": "同仁堂集团",
+        "record_id": "part1-equity-002",
+        "null_reasons": {
+          "event_type": null,
+          "subject_name": null,
+          "subject_role": null,
+          "direction": null,
+          "change_method": null,
+          "shares": null,
+          "shares_raw": null,
+          "change_ratio": "原文未分别明示该出让方本次转让比例；变动前持股比例和双方合计比例不能替代，不自行计算",
+          "ratio_denominator": "该出让方当次比例没有直接明示，不把合计比例的分母移用于空值",
+          "date_raw": null,
+          "date_start": null,
+          "date_end": "公告仅披露过户完成日期，未披露交易起止日期区间",
+          "date_kind": null,
+          "price": "公告未披露每股转让价格",
+          "amount": "公告未披露本次交易总金额",
+          "currency": "公告未披露交易价款币种",
+          "holding_before": null,
+          "holding_after": null,
+          "holding_ratio_before": null,
+          "holding_ratio_after": null,
+          "event_status": null,
+          "counterparty": null
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_11",
+              "p1_line_21",
+              "p2_line_6",
+              "p2_line_10"
+            ],
+            "quotes": [
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集",
+              "《股份转让协议》，光大实业、光大健康将其合计持有的公司 83,057,236 股股",
+              "股股份、41,876,431 股股份直接协议转让给同仁堂集团。",
+              "康分别持有的嘉事堂 41,180,805 股股份、41,876,431 股股份。"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "subject_name": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_9",
+              "p2_line_31",
+              "p2_table_1_row_4_cell_1"
+            ],
+            "quotes": [
+              "或“上市公司”）股东中国光大医疗健康产业有限公司（以下简称“光大健康”）、",
+              "光大健康 41,876,431 14.36% 0 0.00%",
+              "光大健康"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t正文:r:c / p2:t1:r4:c1",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "subject_role": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_9",
+              "p1_line_10",
+              "p1_line_11"
+            ],
+            "quotes": [
+              "或“上市公司”）股东中国光大医疗健康产业有限公司（以下简称“光大健康”）、",
+              "中国光大实业（集团）有限责任公司（以下简称“光大实业”）将其合计持有的",
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "v1428同值源关系修复；业务值未变"
+          },
+          "direction": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_11",
+              "p1_line_21",
+              "p2_line_6"
+            ],
+            "quotes": [
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集",
+              "《股份转让协议》，光大实业、光大健康将其合计持有的公司 83,057,236 股股",
+              "股股份、41,876,431 股股份直接协议转让给同仁堂集团。"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "change_method": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_11",
+              "p1_line_20",
+              "p2_line_6",
+              "p1_line_12",
+              "p1_line_13",
+              "p1_line_21",
+              "p1_line_22"
+            ],
+            "quotes": [
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集",
+              "2026 年 2 月 2 日，光大实业、光大健康与同仁堂集团签署附有生效条件的",
+              "股股份、41,876,431 股股份直接协议转让给同仁堂集团。",
+              "团）有限责任公司（以下简称“同仁堂集团”）。",
+              "2、截至本公告披露日，本次权益变动已完成，同仁堂集团成为公司控股股",
+              "《股份转让协议》，光大实业、光大健康将其合计持有的公司 83,057,236 股股",
+              "份（占公司股份总数的 28.48%）转让给同仁堂集团。"
+            ],
+            "table_location": "正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文",
+            "status": "v1428同值源关系修复；业务值未变"
+          },
+          "shares": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p2_line_3",
+              "p2_line_4",
+              "p2_line_5",
+              "p2_line_6",
+              "p2_line_21",
+              "p2_line_22",
+              "p2_line_23",
+              "p1_line_9",
+              "p1_line_10",
+              "p1_line_11"
+            ],
+            "quotes": [
+              "2026 年 7 月 7 日，中国光大集团股份公司收到《财政部关于中国光大集团",
+              "股份公司直接协议转让嘉事堂药业股份有限公司控制权的批复》（财金﹝2026﹞",
+              "50 号），财政部原则同意光大实业、光大健康将其分别持有的嘉事堂 41,180,805",
+              "股股份、41,876,431 股股份直接协议转让给同仁堂集团。",
+              "本次权益变动已取得深圳证券交易所合规性确认意见。根据中国证券登记结",
+              "算有限责任公司出具的《证券过户登记确认书》，本次权益变动涉及的公司合计",
+              "83,057,236 股股份已于 2026 年 9 月 15 日完成过户登记。本次权益变动的股份",
+              "或“上市公司”）股东中国光大医疗健康产业有限公司（以下简称“光大健康”）、",
+              "中国光大实业（集团）有限责任公司（以下简称“光大实业”）将其合计持有的",
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集"
+            ],
+            "table_location": "正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "shares_raw": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p2_line_3",
+              "p2_line_4",
+              "p2_line_5",
+              "p2_line_6",
+              "p2_line_21",
+              "p2_line_22",
+              "p2_line_23",
+              "p1_line_9",
+              "p1_line_10",
+              "p1_line_11"
+            ],
+            "quotes": [
+              "2026 年 7 月 7 日，中国光大集团股份公司收到《财政部关于中国光大集团",
+              "股份公司直接协议转让嘉事堂药业股份有限公司控制权的批复》（财金﹝2026﹞",
+              "50 号），财政部原则同意光大实业、光大健康将其分别持有的嘉事堂 41,180,805",
+              "股股份、41,876,431 股股份直接协议转让给同仁堂集团。",
+              "本次权益变动已取得深圳证券交易所合规性确认意见。根据中国证券登记结",
+              "算有限责任公司出具的《证券过户登记确认书》，本次权益变动涉及的公司合计",
+              "83,057,236 股股份已于 2026 年 9 月 15 日完成过户登记。本次权益变动的股份",
+              "或“上市公司”）股东中国光大医疗健康产业有限公司（以下简称“光大健康”）、",
+              "中国光大实业（集团）有限责任公司（以下简称“光大实业”）将其合计持有的",
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集"
+            ],
+            "table_location": "正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "change_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "原文程序处理；不是原始模型成绩"
+          },
+          "ratio_denominator": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "原文程序处理；不是原始模型成绩"
+          },
+          "date_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_23"
+            ],
+            "quotes": [
+              "83,057,236 股股份已于 2026 年 9 月 15 日完成过户登记。本次权益变动的股份"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_start": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_23"
+            ],
+            "quotes": [
+              "83,057,236 股股份已于 2026 年 9 月 15 日完成过户登记。本次权益变动的股份"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_end": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_kind": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_23"
+            ],
+            "quotes": [
+              "83,057,236 股股份已于 2026 年 9 月 15 日完成过户登记。本次权益变动的股份"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "price": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "currency": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "holding_before": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_4_cell_2",
+              "p2_table_1_row_1_cell_2",
+              "p2_table_1_row_2_cell_2",
+              "p2_table_1_row_4_cell_1",
+              "p2_table_1_row_1_cell_1",
+              "p1_line_9"
+            ],
+            "quotes": [
+              "41,876,431",
+              "权益变动前",
+              "持股数量 （股）",
+              "光大健康",
+              "股东名称",
+              "或“上市公司”）股东中国光大医疗健康产业有限公司（以下简称“光大健康”）、"
+            ],
+            "table_location": "4 / 1 / 2 / 4 / 1 / 正文",
+            "status": "v1424同值证据修复；原引用所在行的命名主体、前后组表头与直接单位"
+          },
+          "holding_after": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_4_cell_4",
+              "p2_table_1_row_1_cell_4",
+              "p2_table_1_row_2_cell_4",
+              "p2_table_1_row_4_cell_1",
+              "p2_table_1_row_1_cell_1",
+              "p1_line_9"
+            ],
+            "quotes": [
+              "0",
+              "权益变动后",
+              "持股数量 （股）",
+              "光大健康",
+              "股东名称",
+              "或“上市公司”）股东中国光大医疗健康产业有限公司（以下简称“光大健康”）、"
+            ],
+            "table_location": "4 / 1 / 2 / 4 / 1 / 正文",
+            "status": "v1424同值证据修复；原引用所在行的命名主体、前后组表头与直接单位"
+          },
+          "holding_ratio_before": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_4_cell_3",
+              "p2_table_1_row_1_cell_2",
+              "p2_table_1_row_2_cell_3",
+              "p2_table_1_row_4_cell_1",
+              "p2_table_1_row_1_cell_1",
+              "p1_line_9"
+            ],
+            "quotes": [
+              "14.36%",
+              "权益变动前",
+              "持股比例",
+              "光大健康",
+              "股东名称",
+              "或“上市公司”）股东中国光大医疗健康产业有限公司（以下简称“光大健康”）、"
+            ],
+            "table_location": "4 / 1 / 2 / 4 / 1 / 正文",
+            "status": "v1424同值证据修复；原引用所在行的命名主体、前后组表头与直接单位"
+          },
+          "holding_ratio_after": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_4_cell_5",
+              "p2_table_1_row_1_cell_4",
+              "p2_table_1_row_2_cell_5",
+              "p2_table_1_row_4_cell_1",
+              "p2_table_1_row_1_cell_1",
+              "p1_line_9"
+            ],
+            "quotes": [
+              "0.00%",
+              "权益变动后",
+              "持股比例",
+              "光大健康",
+              "股东名称",
+              "或“上市公司”）股东中国光大医疗健康产业有限公司（以下简称“光大健康”）、"
+            ],
+            "table_location": "4 / 1 / 2 / 4 / 1 / 正文",
+            "status": "v1424同值证据修复；原引用所在行的命名主体、前后组表头与直接单位"
+          },
+          "event_status": {
+            "page": [
+              1,
+              2,
+              3
+            ],
+            "block_ids": [
+              "p1_line_13",
+              "p2_line_23",
+              "p3_line_2"
+            ],
+            "quotes": [
+              "2、截至本公告披露日，本次权益变动已完成，同仁堂集团成为公司控股股",
+              "83,057,236 股股份已于 2026 年 9 月 15 日完成过户登记。本次权益变动的股份",
+              "截至本公告披露日，公司本次权益变动已完成。公司控股股东变更为同仁堂"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t正文:r:c / p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "counterparty": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_11",
+              "p1_line_21",
+              "p2_line_6"
+            ],
+            "quotes": [
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集",
+              "《股份转让协议》，光大实业、光大健康将其合计持有的公司 83,057,236 股股",
+              "股股份、41,876,431 股股份直接协议转让给同仁堂集团。"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          }
+        }
+      },
+      {
+        "event_type": "协议转让",
+        "subject_name": "同仁堂集团",
+        "subject_role": "受让方",
+        "direction": "受让",
+        "change_method": "协议转让",
+        "shares": 83057236,
+        "shares_raw": "83,057,236股",
+        "change_ratio": 0.2848,
+        "ratio_denominator": "公司总股本",
+        "date_raw": "2026年9月15日",
+        "date_start": "2026-09-15",
+        "date_end": null,
+        "date_kind": "确定日期",
+        "price": null,
+        "amount": null,
+        "currency": null,
+        "holding_before": 0,
+        "holding_after": 83057236,
+        "holding_ratio_before": 0.0,
+        "holding_ratio_after": 0.2848,
+        "event_status": "已完成",
+        "counterparty": "光大实业、光大健康",
+        "record_id": "part1-equity-003",
+        "null_reasons": {
+          "event_type": null,
+          "subject_name": null,
+          "subject_role": null,
+          "direction": null,
+          "change_method": null,
+          "shares": null,
+          "shares_raw": null,
+          "change_ratio": null,
+          "ratio_denominator": null,
+          "date_raw": null,
+          "date_start": null,
+          "date_end": "公告仅披露过户完成日期，未披露交易起止日期区间",
+          "date_kind": null,
+          "price": "公告未披露每股转让价格",
+          "amount": "公告未披露本次交易总金额",
+          "currency": "公告未披露交易价款币种",
+          "holding_before": null,
+          "holding_after": null,
+          "holding_ratio_before": null,
+          "holding_ratio_after": null,
+          "event_status": null,
+          "counterparty": null
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_11",
+              "p1_line_21",
+              "p2_line_5",
+              "p2_line_6",
+              "p2_line_9",
+              "p2_line_10"
+            ],
+            "quotes": [
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集",
+              "《股份转让协议》，光大实业、光大健康将其合计持有的公司 83,057,236 股股",
+              "50 号），财政部原则同意光大实业、光大健康将其分别持有的嘉事堂 41,180,805",
+              "股股份、41,876,431 股股份直接协议转让给同仁堂集团。",
+              "批复》（京国资﹝2026﹞52 号），原则同意同仁堂集团收购光大实业、光大健",
+              "康分别持有的嘉事堂 41,180,805 股股份、41,876,431 股股份。"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "subject_name": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_11",
+              "p2_line_32",
+              "p2_table_1_row_5_cell_1"
+            ],
+            "quotes": [
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集",
+              "同仁堂集团 0 0.00% 83,057,236 28.48%",
+              "同仁堂集团"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t正文:r:c / p2:t1:r5:c1",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "subject_role": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_10",
+              "p1_line_11",
+              "p1_line_12"
+            ],
+            "quotes": [
+              "中国光大实业（集团）有限责任公司（以下简称“光大实业”）将其合计持有的",
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集",
+              "团）有限责任公司（以下简称“同仁堂集团”）。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "v1428同值源关系修复；业务值未变"
+          },
+          "direction": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_11",
+              "p1_line_21",
+              "p2_line_9"
+            ],
+            "quotes": [
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集",
+              "《股份转让协议》，光大实业、光大健康将其合计持有的公司 83,057,236 股股",
+              "批复》（京国资﹝2026﹞52 号），原则同意同仁堂集团收购光大实业、光大健"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "change_method": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3",
+              "p1_line_10",
+              "p1_line_11",
+              "p1_line_12"
+            ],
+            "quotes": [
+              "关于股东协议转让公司股份完成过户、公司控制权变更",
+              "中国光大实业（集团）有限责任公司（以下简称“光大实业”）将其合计持有的",
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集",
+              "团）有限责任公司（以下简称“同仁堂集团”）。"
+            ],
+            "table_location": "正文 / 正文 / 正文 / 正文",
+            "status": "v1428同值源关系修复；业务值未变"
+          },
+          "shares": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_7",
+              "p1_line_8",
+              "p1_line_9",
+              "p1_line_10",
+              "p1_line_11",
+              "p1_line_12",
+              "p2_line_21",
+              "p2_line_22",
+              "p2_line_23"
+            ],
+            "quotes": [
+              "特别提示：",
+              "1、本次权益变动系嘉事堂药业股份有限公司（以下简称“嘉事堂”“公司”",
+              "或“上市公司”）股东中国光大医疗健康产业有限公司（以下简称“光大健康”）、",
+              "中国光大实业（集团）有限责任公司（以下简称“光大实业”）将其合计持有的",
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集",
+              "团）有限责任公司（以下简称“同仁堂集团”）。",
+              "本次权益变动已取得深圳证券交易所合规性确认意见。根据中国证券登记结",
+              "算有限责任公司出具的《证券过户登记确认书》，本次权益变动涉及的公司合计",
+              "83,057,236 股股份已于 2026 年 9 月 15 日完成过户登记。本次权益变动的股份"
+            ],
+            "table_location": "正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "shares_raw": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_7",
+              "p1_line_8",
+              "p1_line_9",
+              "p1_line_10",
+              "p1_line_11",
+              "p1_line_12",
+              "p2_line_21",
+              "p2_line_22",
+              "p2_line_23"
+            ],
+            "quotes": [
+              "特别提示：",
+              "1、本次权益变动系嘉事堂药业股份有限公司（以下简称“嘉事堂”“公司”",
+              "或“上市公司”）股东中国光大医疗健康产业有限公司（以下简称“光大健康”）、",
+              "中国光大实业（集团）有限责任公司（以下简称“光大实业”）将其合计持有的",
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集",
+              "团）有限责任公司（以下简称“同仁堂集团”）。",
+              "本次权益变动已取得深圳证券交易所合规性确认意见。根据中国证券登记结",
+              "算有限责任公司出具的《证券过户登记确认书》，本次权益变动涉及的公司合计",
+              "83,057,236 股股份已于 2026 年 9 月 15 日完成过户登记。本次权益变动的股份"
+            ],
+            "table_location": "正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "change_ratio": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_7",
+              "p1_line_8",
+              "p1_line_9",
+              "p1_line_10",
+              "p1_line_11",
+              "p1_line_12",
+              "p2_line_21",
+              "p2_line_22",
+              "p2_line_23"
+            ],
+            "quotes": [
+              "特别提示：",
+              "1、本次权益变动系嘉事堂药业股份有限公司（以下简称“嘉事堂”“公司”",
+              "或“上市公司”）股东中国光大医疗健康产业有限公司（以下简称“光大健康”）、",
+              "中国光大实业（集团）有限责任公司（以下简称“光大实业”）将其合计持有的",
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集",
+              "团）有限责任公司（以下简称“同仁堂集团”）。",
+              "本次权益变动已取得深圳证券交易所合规性确认意见。根据中国证券登记结",
+              "算有限责任公司出具的《证券过户登记确认书》，本次权益变动涉及的公司合计",
+              "83,057,236 股股份已于 2026 年 9 月 15 日完成过户登记。本次权益变动的股份"
+            ],
+            "table_location": "正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "ratio_denominator": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_7",
+              "p1_line_8",
+              "p1_line_9",
+              "p1_line_10",
+              "p1_line_11",
+              "p1_line_12",
+              "p2_line_21",
+              "p2_line_22",
+              "p2_line_23"
+            ],
+            "quotes": [
+              "特别提示：",
+              "1、本次权益变动系嘉事堂药业股份有限公司（以下简称“嘉事堂”“公司”",
+              "或“上市公司”）股东中国光大医疗健康产业有限公司（以下简称“光大健康”）、",
+              "中国光大实业（集团）有限责任公司（以下简称“光大实业”）将其合计持有的",
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集",
+              "团）有限责任公司（以下简称“同仁堂集团”）。",
+              "本次权益变动已取得深圳证券交易所合规性确认意见。根据中国证券登记结",
+              "算有限责任公司出具的《证券过户登记确认书》，本次权益变动涉及的公司合计",
+              "83,057,236 股股份已于 2026 年 9 月 15 日完成过户登记。本次权益变动的股份"
+            ],
+            "table_location": "正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "date_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_23"
+            ],
+            "quotes": [
+              "83,057,236 股股份已于 2026 年 9 月 15 日完成过户登记。本次权益变动的股份"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_start": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_23"
+            ],
+            "quotes": [
+              "83,057,236 股股份已于 2026 年 9 月 15 日完成过户登记。本次权益变动的股份"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_end": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_kind": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_23"
+            ],
+            "quotes": [
+              "83,057,236 股股份已于 2026 年 9 月 15 日完成过户登记。本次权益变动的股份"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "price": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "currency": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "holding_before": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_5_cell_2",
+              "p2_table_1_row_1_cell_2",
+              "p2_table_1_row_2_cell_2",
+              "p2_table_1_row_5_cell_1",
+              "p2_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "0",
+              "权益变动前",
+              "持股数量 （股）",
+              "同仁堂集团",
+              "股东名称"
+            ],
+            "table_location": "5 / 1 / 2 / 5 / 1",
+            "status": "v1424同值证据修复；原引用所在行的命名主体、前后组表头与直接单位"
+          },
+          "holding_after": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_5_cell_4",
+              "p2_table_1_row_1_cell_4",
+              "p2_table_1_row_2_cell_4",
+              "p2_table_1_row_5_cell_1",
+              "p2_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "83,057,236",
+              "权益变动后",
+              "持股数量 （股）",
+              "同仁堂集团",
+              "股东名称"
+            ],
+            "table_location": "5 / 1 / 2 / 5 / 1",
+            "status": "v1424同值证据修复；原引用所在行的命名主体、前后组表头与直接单位"
+          },
+          "holding_ratio_before": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_5_cell_3",
+              "p2_table_1_row_1_cell_2",
+              "p2_table_1_row_2_cell_3",
+              "p2_table_1_row_5_cell_1",
+              "p2_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "0.00%",
+              "权益变动前",
+              "持股比例",
+              "同仁堂集团",
+              "股东名称"
+            ],
+            "table_location": "5 / 1 / 2 / 5 / 1",
+            "status": "v1424同值证据修复；原引用所在行的命名主体、前后组表头与直接单位"
+          },
+          "holding_ratio_after": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_5_cell_5",
+              "p2_table_1_row_1_cell_4",
+              "p2_table_1_row_2_cell_5",
+              "p2_table_1_row_5_cell_1",
+              "p2_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "28.48%",
+              "权益变动后",
+              "持股比例",
+              "同仁堂集团",
+              "股东名称"
+            ],
+            "table_location": "5 / 1 / 2 / 5 / 1",
+            "status": "v1424同值证据修复；原引用所在行的命名主体、前后组表头与直接单位"
+          },
+          "event_status": {
+            "page": [
+              1,
+              2,
+              3
+            ],
+            "block_ids": [
+              "p1_line_13",
+              "p2_line_23",
+              "p3_line_2"
+            ],
+            "quotes": [
+              "2、截至本公告披露日，本次权益变动已完成，同仁堂集团成为公司控股股",
+              "83,057,236 股股份已于 2026 年 9 月 15 日完成过户登记。本次权益变动的股份",
+              "截至本公告披露日，公司本次权益变动已完成。公司控股股东变更为同仁堂"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t正文:r:c / p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "counterparty": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_10",
+              "p1_line_11",
+              "p1_line_21"
+            ],
+            "quotes": [
+              "中国光大实业（集团）有限责任公司（以下简称“光大实业”）将其合计持有的",
+              "公司 83,057,236 股股份（占公司股份总数的 28.48%）转让给中国北京同仁堂（集",
+              "《股份转让协议》，光大实业、光大健康将其合计持有的公司 83,057,236 股股"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          }
+        }
+      }
+    ]
+  },
+  "source_trace": [
+    {
+      "record_id": "part1-equity-001",
+      "transaction_anchor": "p2_table_1_row_3_cell_2",
+      "evidence_method": "仅展开模型所选区块；不补造缺失引用",
+      "business_values_unchanged": true,
+      "part": 1,
+      "source_record_id": "equity-001"
+    },
+    {
+      "record_id": "part1-equity-002",
+      "transaction_anchor": "p2_table_1_row_4_cell_2",
+      "evidence_method": "仅展开模型所选区块；不补造缺失引用",
+      "business_values_unchanged": true,
+      "part": 1,
+      "source_record_id": "equity-002"
+    },
+    {
+      "record_id": "part1-equity-003",
+      "transaction_anchor": "p2_table_1_row_5_cell_4",
+      "evidence_method": "仅展开模型所选区块；不补造缺失引用",
+      "business_values_unchanged": true,
+      "part": 1,
+      "source_record_id": "equity-003"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "review_flags": [],
+    "business_exceptions": [],
+    "business_quality_accepted": false,
+    "source_proof_exceptions_v1420": [
+      {
+        "old_message": "part1-equity-003/change_ratio: 缺少本次变动股数所对应的直接比例，前后持股比例不能代替",
+        "source_relations": [
+          {
+            "relation": "sole_named_receiver_of_explicit_completed_transfer",
+            "ids": [
+              "p1_line_7",
+              "p1_line_8",
+              "p1_line_9",
+              "p1_line_10",
+              "p1_line_11",
+              "p1_line_12",
+              "p2_line_21",
+              "p2_line_22",
+              "p2_line_23"
+            ]
+          }
+        ],
+        "reason": "新增严格源关系证明，保留原校验报告；未放宽单位和主体要求"
+      }
+    ],
+    "source_proofs_v1422": [],
+    "business_issues_v1424": [],
+    "source_proofs_v1424": [],
+    "issues": [],
+    "error_counts": {
+      "format": 0,
+      "evidence": 0,
+      "business": 0
+    }
+  },
+  "valid": true,
+  "errors": [],
+  "source_changes": [
+    {
+      "record_id": "part1-equity-001",
+      "field": "shares",
+      "before": null,
+      "after": 41180805,
+      "reason": "explicit_respective_terms_linked_to_completed_same_transfer",
+      "source_ids": [
+        "p2_line_3",
+        "p2_line_4",
+        "p2_line_5",
+        "p2_line_6",
+        "p2_line_21",
+        "p2_line_22",
+        "p2_line_23",
+        "p1_line_10",
+        "p1_line_11"
+      ]
+    },
+    {
+      "record_id": "part1-equity-001",
+      "field": "shares_raw",
+      "before": "41,180,805",
+      "after": "41,180,805股股份",
+      "reason": "原文直接股数片段；不相减累计持股，不分摊合计",
+      "source_ids": [
+        "p2_line_3",
+        "p2_line_4",
+        "p2_line_5",
+        "p2_line_6",
+        "p2_line_21",
+        "p2_line_22",
+        "p2_line_23",
+        "p1_line_10",
+        "p1_line_11"
+      ]
+    },
+    {
+      "record_id": "part1-equity-002",
+      "field": "shares",
+      "before": null,
+      "after": 41876431,
+      "reason": "explicit_respective_terms_linked_to_completed_same_transfer",
+      "source_ids": [
+        "p2_line_3",
+        "p2_line_4",
+        "p2_line_5",
+        "p2_line_6",
+        "p2_line_21",
+        "p2_line_22",
+        "p2_line_23",
+        "p1_line_9",
+        "p1_line_10",
+        "p1_line_11"
+      ]
+    },
+    {
+      "record_id": "part1-equity-002",
+      "field": "shares_raw",
+      "before": "41,876,431",
+      "after": "41,876,431股股份",
+      "reason": "原文直接股数片段；不相减累计持股，不分摊合计",
+      "source_ids": [
+        "p2_line_3",
+        "p2_line_4",
+        "p2_line_5",
+        "p2_line_6",
+        "p2_line_21",
+        "p2_line_22",
+        "p2_line_23",
+        "p1_line_9",
+        "p1_line_10",
+        "p1_line_11"
+      ]
+    },
+    {
+      "record_id": "part1-equity-003",
+      "field": "shares",
+      "before": null,
+      "after": 83057236,
+      "reason": "sole_named_receiver_of_explicit_completed_transfer",
+      "source_ids": [
+        "p1_line_7",
+        "p1_line_8",
+        "p1_line_9",
+        "p1_line_10",
+        "p1_line_11",
+        "p1_line_12",
+        "p2_line_21",
+        "p2_line_22",
+        "p2_line_23"
+      ]
+    },
+    {
+      "record_id": "part1-equity-003",
+      "field": "shares_raw",
+      "before": "83,057,236",
+      "after": "83,057,236股",
+      "reason": "原文直接股数片段；不相减累计持股，不分摊合计",
+      "source_ids": [
+        "p1_line_7",
+        "p1_line_8",
+        "p1_line_9",
+        "p1_line_10",
+        "p1_line_11",
+        "p1_line_12",
+        "p2_line_21",
+        "p2_line_22",
+        "p2_line_23"
+      ]
+    },
+    {
+      "record_id": "part1-equity-003",
+      "field": "change_ratio",
+      "before": null,
+      "after": 0.2848,
+      "reason": "sole_named_receiver_of_explicit_completed_transfer",
+      "source_ids": [
+        "p1_line_7",
+        "p1_line_8",
+        "p1_line_9",
+        "p1_line_10",
+        "p1_line_11",
+        "p1_line_12",
+        "p2_line_21",
+        "p2_line_22",
+        "p2_line_23"
+      ]
+    },
+    {
+      "record_id": "part1-equity-003",
+      "field": "ratio_denominator",
+      "before": null,
+      "after": "公司总股本",
+      "reason": "原文占公司股份总数，字段表示分母类别，不要求公告披露绝对总股本数值",
+      "source_ids": [
+        "p1_line_7",
+        "p1_line_8",
+        "p1_line_9",
+        "p1_line_10",
+        "p1_line_11",
+        "p1_line_12",
+        "p2_line_21",
+        "p2_line_22",
+        "p2_line_23"
+      ]
+    }
+  ],
+  "same_value_reference_changes": [],
+  "additional_disclosures": {
+    "completed_transfer_relations": [
+      {
+        "record_id": "part1-equity-001",
+        "field": "shares",
+        "raw": "41,180,805股股份",
+        "value": "41180805",
+        "relation": "explicit_respective_terms_linked_to_completed_same_transfer",
+        "completion_date": "2026-09-15",
+        "source_ids": [
+          "p2_line_3",
+          "p2_line_4",
+          "p2_line_5",
+          "p2_line_6",
+          "p2_line_21",
+          "p2_line_22",
+          "p2_line_23",
+          "p1_line_10",
+          "p1_line_11"
+        ]
+      },
+      {
+        "record_id": "part1-equity-002",
+        "field": "shares",
+        "raw": "41,876,431股股份",
+        "value": "41876431",
+        "relation": "explicit_respective_terms_linked_to_completed_same_transfer",
+        "completion_date": "2026-09-15",
+        "source_ids": [
+          "p2_line_3",
+          "p2_line_4",
+          "p2_line_5",
+          "p2_line_6",
+          "p2_line_21",
+          "p2_line_22",
+          "p2_line_23",
+          "p1_line_9",
+          "p1_line_10",
+          "p1_line_11"
+        ]
+      },
+      {
+        "record_id": "part1-equity-003",
+        "field": "shares",
+        "raw": "83,057,236股",
+        "value": "83057236",
+        "relation": "sole_named_receiver_of_explicit_completed_transfer",
+        "completion_date": "2026-09-15",
+        "source_ids": [
+          "p1_line_7",
+          "p1_line_8",
+          "p1_line_9",
+          "p1_line_10",
+          "p1_line_11",
+          "p1_line_12",
+          "p2_line_21",
+          "p2_line_22",
+          "p2_line_23"
+        ]
+      },
+      {
+        "record_id": "part1-equity-003",
+        "field": "change_ratio",
+        "raw": "28.48%",
+        "value": "0.2848",
+        "relation": "sole_named_receiver_of_explicit_completed_transfer",
+        "completion_date": "2026-09-15",
+        "source_ids": [
+          "p1_line_7",
+          "p1_line_8",
+          "p1_line_9",
+          "p1_line_10",
+          "p1_line_11",
+          "p1_line_12",
+          "p2_line_21",
+          "p2_line_22",
+          "p2_line_23"
+        ]
+      }
+    ]
+  },
+  "unresolved": [],
+  "prior_unresolved_preserved": [
+    {
+      "record_id": "part1-equity-003",
+      "field": "shares",
+      "status": "insufficient_evidence",
+      "reason": "表格中83,057,236股为光大实业与光大健康合计转让数量即同仁堂集团变动后累计持股数，未分别披露各出让方对应当次交易股数，禁止用累计持股推算当次股数",
+      "source_refs": [
+        "B0080",
+        "B0065",
+        "B0062",
+        "B0021",
+        "B0031",
+        "B0032"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_5_cell_4",
+          "page": 2,
+          "bbox": [
+            341.7,
+            743.54,
+            424.95,
+            769.54
+          ],
+          "quote": "83,057,236"
+        },
+        {
+          "block_id": "p2_table_1_row_2_cell_4",
+          "page": 2,
+          "bbox": [
+            341.7,
+            659.84,
+            424.95,
+            691.54
+          ],
+          "quote": "持股数量 （股）"
+        },
+        {
+          "block_id": "p2_table_1_row_1_cell_4",
+          "page": 2,
+          "bbox": [
+            341.7,
+            633.84,
+            508.2,
+            659.84
+          ],
+          "quote": "权益变动后"
+        },
+        {
+          "block_id": "p1_line_21",
+          "page": 1,
+          "bbox": [
+            90.0,
+            639.577,
+            505.2,
+            651.577
+          ],
+          "quote": "《股份转让协议》，光大实业、光大健康将其合计持有的公司 83,057,236 股股"
+        },
+        {
+          "block_id": "p2_line_5",
+          "page": 2,
+          "bbox": [
+            90.0,
+            171.577,
+            505.319,
+            183.577
+          ],
+          "quote": "50 号），财政部原则同意光大实业、光大健康将其分别持有的嘉事堂 41,180,805"
+        },
+        {
+          "block_id": "p2_line_6",
+          "page": 2,
+          "bbox": [
+            90.0,
+            194.97699999999998,
+            393.0,
+            206.97699999999998
+          ],
+          "quote": "股股份、41,876,431 股股份直接协议转让给同仁堂集团。"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-003",
+      "field": "shares_raw",
+      "status": "insufficient_evidence",
+      "reason": "同上，83,057,236股为合计转让数量及变动后累计持股，非单一出让方对应的当次交易股数原始值",
+      "source_refs": [
+        "B0080",
+        "B0065",
+        "B0062",
+        "B0021",
+        "B0031",
+        "B0032"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_5_cell_4",
+          "page": 2,
+          "bbox": [
+            341.7,
+            743.54,
+            424.95,
+            769.54
+          ],
+          "quote": "83,057,236"
+        },
+        {
+          "block_id": "p2_table_1_row_2_cell_4",
+          "page": 2,
+          "bbox": [
+            341.7,
+            659.84,
+            424.95,
+            691.54
+          ],
+          "quote": "持股数量 （股）"
+        },
+        {
+          "block_id": "p2_table_1_row_1_cell_4",
+          "page": 2,
+          "bbox": [
+            341.7,
+            633.84,
+            508.2,
+            659.84
+          ],
+          "quote": "权益变动后"
+        },
+        {
+          "block_id": "p1_line_21",
+          "page": 1,
+          "bbox": [
+            90.0,
+            639.577,
+            505.2,
+            651.577
+          ],
+          "quote": "《股份转让协议》，光大实业、光大健康将其合计持有的公司 83,057,236 股股"
+        },
+        {
+          "block_id": "p2_line_5",
+          "page": 2,
+          "bbox": [
+            90.0,
+            171.577,
+            505.319,
+            183.577
+          ],
+          "quote": "50 号），财政部原则同意光大实业、光大健康将其分别持有的嘉事堂 41,180,805"
+        },
+        {
+          "block_id": "p2_line_6",
+          "page": 2,
+          "bbox": [
+            90.0,
+            194.97699999999998,
+            393.0,
+            206.97699999999998
+          ],
+          "quote": "股股份、41,876,431 股股份直接协议转让给同仁堂集团。"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-003",
+      "field": "change_ratio",
+      "status": "insufficient_evidence",
+      "reason": "28.48%为两出让方合计转让比例即同仁堂集团变动后持股比例，未分别披露各出让方对应当次变动比例，且无独立分母佐证",
+      "source_refs": [
+        "B0081",
+        "B0066",
+        "B0062",
+        "B0021",
+        "B0022"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_5_cell_5",
+          "page": 2,
+          "bbox": [
+            424.95,
+            743.54,
+            508.2,
+            769.54
+          ],
+          "quote": "28.48%"
+        },
+        {
+          "block_id": "p2_table_1_row_2_cell_5",
+          "page": 2,
+          "bbox": [
+            424.95,
+            659.84,
+            508.2,
+            691.54
+          ],
+          "quote": "持股比例"
+        },
+        {
+          "block_id": "p2_table_1_row_1_cell_4",
+          "page": 2,
+          "bbox": [
+            341.7,
+            633.84,
+            508.2,
+            659.84
+          ],
+          "quote": "权益变动后"
+        },
+        {
+          "block_id": "p1_line_21",
+          "page": 1,
+          "bbox": [
+            90.0,
+            639.577,
+            505.2,
+            651.577
+          ],
+          "quote": "《股份转让协议》，光大实业、光大健康将其合计持有的公司 83,057,236 股股"
+        },
+        {
+          "block_id": "p1_line_22",
+          "page": 1,
+          "bbox": [
+            90.0,
+            662.977,
+            369.0,
+            674.977
+          ],
+          "quote": "份（占公司股份总数的 28.48%）转让给同仁堂集团。"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-003",
+      "field": "ratio_denominator",
+      "status": "insufficient_evidence",
+      "reason": "公告未直接披露本次权益变动比例计算的分母总股本数值",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    }
+  ],
+  "prior_source_unresolved_preserved": [],
+  "old_final_sha256": "a9543f026915d976c2d4cd99859fe5348fd8603071cf9474e66eafc65ee135c0",
+  "human_review": false,
+  "independent_accuracy": false,
+  "origin": "AI原页源关系裁定；不是新模型原始抽取输出",
+  "coverage_findings": [],
+  "field_reviews": [],
+  "failed_parts": [],
+  "scope_reviews": []
+}

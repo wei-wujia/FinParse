@@ -1,0 +1,663 @@
+{
+  "version": "1.4.28",
+  "time": "2026-10-06T01:40:34.178445+00:00",
+  "announcement_id": "1225570875",
+  "doc_type": "equity",
+  "payload": {
+    "scope_label": "目标公告",
+    "scope_reason": "分块源锚点合并；范围及跨块字段关联仍需业务复核",
+    "events": [
+      {
+        "event_type": "减持",
+        "subject_name": "李明",
+        "subject_role": "副总经理",
+        "direction": "减少",
+        "change_method": "集中竞价交易",
+        "shares": 39900,
+        "shares_raw": "39,900",
+        "change_ratio": 9.8e-05,
+        "ratio_denominator": "公司总股本",
+        "date_raw": "2026年9月15日",
+        "date_start": "2026-09-15",
+        "date_end": "2026-09-15",
+        "date_kind": "确定日期",
+        "price": 18.39,
+        "amount": null,
+        "currency": "CNY",
+        "holding_before": 160090,
+        "holding_after": 120190,
+        "holding_ratio_before": 0.000395,
+        "holding_ratio_after": 0.000296,
+        "event_status": "已完成",
+        "counterparty": null,
+        "record_id": "part1-equity-000026-2026-040-001",
+        "null_reasons": {
+          "event_type": null,
+          "subject_name": null,
+          "subject_role": null,
+          "direction": null,
+          "change_method": null,
+          "shares": null,
+          "shares_raw": null,
+          "change_ratio": null,
+          "ratio_denominator": null,
+          "date_raw": null,
+          "date_start": null,
+          "date_end": null,
+          "date_kind": null,
+          "price": null,
+          "amount": "公告未披露本次减持成交金额，仅有减持均价和股数，无法计算金额。",
+          "currency": null,
+          "holding_before": null,
+          "holding_after": null,
+          "holding_ratio_before": null,
+          "holding_ratio_after": null,
+          "event_status": null,
+          "counterparty": "公告未披露交易对手方，集中竞价交易对手方不特定。"
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3",
+              "p1_line_10",
+              "p1_line_20"
+            ],
+            "quotes": [
+              "关于副总经理股份减持计划实施完毕暨期限届满的公告",
+              "式减持本公司 A 股股份不超过 40,022 股（占公司总股本比例 0.0099%）。",
+              "李明 2026 年 9 月 15 日 18.39 39,900 0.0098%"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "subject_name": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_4",
+              "p1_table_1_row_2_cell_1"
+            ],
+            "quotes": [
+              "公司副总经理李明先生保证向本公司提供的信息内容真实、准确、完整，没有虚假记载、误导性陈述",
+              "李明"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t1:r2:c1",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "subject_role": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_4",
+              "p1_table_1_row_2_cell_2"
+            ],
+            "quotes": [
+              "公司副总经理李明先生保证向本公司提供的信息内容真实、准确、完整，没有虚假记载、误导性陈述",
+              "副总 经理"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t1:r2:c2",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "direction": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_10",
+              "p1_line_20"
+            ],
+            "quotes": [
+              "式减持本公司 A 股股份不超过 40,022 股（占公司总股本比例 0.0099%）。",
+              "李明 2026 年 9 月 15 日 18.39 39,900 0.0098%"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "change_method": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_9",
+              "p1_table_1_row_2_cell_3"
+            ],
+            "quotes": [
+              "日起至 2026 年 9 月 17 日止（根据相关法律法规规定禁止减持的期间除外）以集中竞价交易方",
+              "集中竞 价交易"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t1:r2:c3",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "shares": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_1_row_2_cell_6",
+              "p1_table_1_row_1_cell_6",
+              "p1_table_1_row_2_cell_1",
+              "p1_table_1_row_1_cell_1",
+              "p1_table_1_row_1_cell_4",
+              "p1_table_1_row_2_cell_4"
+            ],
+            "quotes": [
+              "39,900",
+              "减持股数 （股）",
+              "李明",
+              "姓名",
+              "减持时间",
+              "2026年9月15日"
+            ],
+            "table_location": "2 / 1 / 2 / 1 / 1 / 2",
+            "status": "v1428同值源关系修复；业务值未变"
+          },
+          "shares_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_1_row_2_cell_6"
+            ],
+            "quotes": [
+              "39,900"
+            ],
+            "table_location": "p1:t1:r2:c6",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "change_ratio": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_1_row_2_cell_7",
+              "p1_table_1_row_1_cell_7",
+              "p1_table_1_row_2_cell_1",
+              "p1_table_1_row_1_cell_1",
+              "p1_table_1_row_1_cell_6",
+              "p1_table_1_row_1_cell_4",
+              "p1_table_1_row_2_cell_4"
+            ],
+            "quotes": [
+              "0.0098%",
+              "占公司总 股本比例",
+              "李明",
+              "姓名",
+              "减持股数 （股）",
+              "减持时间",
+              "2026年9月15日"
+            ],
+            "table_location": "2 / 1 / 2 / 1 / 1 / 1 / 2",
+            "status": "v1428同值源关系修复；业务值未变"
+          },
+          "ratio_denominator": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_1_row_1_cell_7"
+            ],
+            "quotes": [
+              "占公司总 股本比例"
+            ],
+            "table_location": "p1:t1:r1:c7",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_1_row_2_cell_4"
+            ],
+            "quotes": [
+              "2026年9月15日"
+            ],
+            "table_location": "p1:t1:r2:c4",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_start": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_1_row_2_cell_4"
+            ],
+            "quotes": [
+              "2026年9月15日"
+            ],
+            "table_location": "p1:t1:r2:c4",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_end": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_1_row_2_cell_4"
+            ],
+            "quotes": [
+              "2026年9月15日"
+            ],
+            "table_location": "p1:t1:r2:c4",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_kind": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_1_row_2_cell_4"
+            ],
+            "quotes": [
+              "2026年9月15日"
+            ],
+            "table_location": "p1:t1:r2:c4",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "price": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_1_row_2_cell_5",
+              "p1_table_1_row_1_cell_5",
+              "p1_table_1_row_2_cell_1",
+              "p1_table_1_row_1_cell_1",
+              "p1_table_1_row_1_cell_6",
+              "p1_table_1_row_1_cell_4",
+              "p1_table_1_row_2_cell_4"
+            ],
+            "quotes": [
+              "18.39",
+              "减持均价 （元/股）",
+              "李明",
+              "姓名",
+              "减持股数 （股）",
+              "减持时间",
+              "2026年9月15日"
+            ],
+            "table_location": "2 / 1 / 2 / 1 / 1 / 1 / 2",
+            "status": "v1428同值源关系修复；业务值未变"
+          },
+          "amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "currency": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_1_row_1_cell_5"
+            ],
+            "quotes": [
+              "减持均价 （元/股）"
+            ],
+            "table_location": "p1:t1:r1:c5",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "holding_before": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_2_row_5_cell_3",
+              "p1_table_2_row_1_cell_3",
+              "p1_table_2_row_2_cell_3",
+              "p1_table_2_row_3_cell_1",
+              "p1_table_2_row_1_cell_1"
+            ],
+            "quotes": [
+              "160,090",
+              "本次减持前持有股份",
+              "股数（股）",
+              "李明",
+              "姓名"
+            ],
+            "table_location": "5 / 1 / 2 / 3 / 1",
+            "status": "原文候选"
+          },
+          "holding_after": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_2_row_5_cell_5",
+              "p1_table_2_row_1_cell_5",
+              "p1_table_2_row_2_cell_5",
+              "p1_table_2_row_3_cell_1",
+              "p1_table_2_row_1_cell_1"
+            ],
+            "quotes": [
+              "120,190",
+              "本次减持后持有股份",
+              "股数（股）",
+              "李明",
+              "姓名"
+            ],
+            "table_location": "5 / 1 / 2 / 3 / 1",
+            "status": "原文候选"
+          },
+          "holding_ratio_before": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_2_row_5_cell_4",
+              "p1_table_2_row_1_cell_3",
+              "p1_table_2_row_2_cell_4",
+              "p1_table_2_row_3_cell_1",
+              "p1_table_2_row_1_cell_1"
+            ],
+            "quotes": [
+              "0.0395%",
+              "本次减持前持有股份",
+              "占公司总股本 比例",
+              "李明",
+              "姓名"
+            ],
+            "table_location": "5 / 1 / 2 / 3 / 1",
+            "status": "v1424同值证据修复；原引用所在行的命名主体、前后组表头与直接单位"
+          },
+          "holding_ratio_after": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_2_row_5_cell_6",
+              "p1_table_2_row_1_cell_5",
+              "p1_table_2_row_2_cell_6",
+              "p1_table_2_row_3_cell_1",
+              "p1_table_2_row_1_cell_1"
+            ],
+            "quotes": [
+              "0.0296%",
+              "本次减持后持有股份",
+              "占公司总股本 比例",
+              "李明",
+              "姓名"
+            ],
+            "table_location": "5 / 1 / 2 / 3 / 1",
+            "status": "v1424同值证据修复；原引用所在行的命名主体、前后组表头与直接单位"
+          },
+          "event_status": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_11",
+              "p2_line_2"
+            ],
+            "quotes": [
+              "截至本公告披露日，公司已收到李明先生出具的《关于股份减持计划实施完毕的告知函》，",
+              "持计划一致，并已实施完毕。"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "counterparty": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          }
+        }
+      }
+    ]
+  },
+  "source_trace": [
+    {
+      "record_id": "part1-equity-000026-2026-040-001",
+      "transaction_anchor": "p1_table_1_row_2_cell_6",
+      "evidence_method": "仅展开模型所选区块；不补造缺失引用",
+      "business_values_unchanged": true,
+      "part": 1,
+      "source_record_id": "equity-000026-2026-040-001"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "review_flags": [],
+    "business_exceptions": [],
+    "business_quality_accepted": false,
+    "source_proof_exceptions_v1420": [
+      {
+        "old_message": "part1-equity-000026-2026-040-001/change_ratio: 缺少本次变动股数所对应的直接比例，前后持股比例不能代替",
+        "source_relations": [
+          {
+            "relation": "named_actual_trade_row_with_timing_and_unit",
+            "ids": [
+              "p1_table_1_row_2_cell_7",
+              "p1_table_1_row_1_cell_7",
+              "p1_table_1_row_2_cell_1",
+              "p1_table_1_row_1_cell_1",
+              "p1_table_1_row_1_cell_6",
+              "p1_table_1_row_1_cell_4",
+              "p1_table_1_row_2_cell_4"
+            ]
+          }
+        ],
+        "reason": "新增严格源关系证明，保留原校验报告；未放宽单位和主体要求"
+      }
+    ],
+    "source_proofs_v1422": [
+      {
+        "old_message": "part1-equity-000026-2026-040-001/holding_before: v1420缺少独立主体、对应语义数据格与完整源关系证据，或数值单位不符",
+        "source_ids": [
+          "p1_table_2_row_5_cell_3",
+          "p1_table_2_row_1_cell_3",
+          "p1_table_2_row_2_cell_3",
+          "p1_table_2_row_3_cell_1",
+          "p1_table_2_row_1_cell_1"
+        ],
+        "reason": "直接命名语义行+列单位+坐标；不是豁免数值错误"
+      },
+      {
+        "old_message": "part1-equity-000026-2026-040-001/holding_after: v1420缺少独立主体、对应语义数据格与完整源关系证据，或数值单位不符",
+        "source_ids": [
+          "p1_table_2_row_5_cell_5",
+          "p1_table_2_row_1_cell_5",
+          "p1_table_2_row_2_cell_5",
+          "p1_table_2_row_3_cell_1",
+          "p1_table_2_row_1_cell_1"
+        ],
+        "reason": "直接命名语义行+列单位+坐标；不是豁免数值错误"
+      }
+    ],
+    "business_issues_v1424": [],
+    "source_proofs_v1424": [
+      {
+        "field": "holding_ratio_before",
+        "record_id": "part1-equity-000026-2026-040-001",
+        "source_ids": [
+          "p1_table_2_row_5_cell_4",
+          "p1_table_2_row_1_cell_3",
+          "p1_table_2_row_2_cell_4",
+          "p1_table_2_row_3_cell_1",
+          "p1_table_2_row_1_cell_1"
+        ],
+        "reason": "本次权益变动前后完整组标题、姓名和直接单位格"
+      },
+      {
+        "field": "holding_ratio_after",
+        "record_id": "part1-equity-000026-2026-040-001",
+        "source_ids": [
+          "p1_table_2_row_5_cell_6",
+          "p1_table_2_row_1_cell_5",
+          "p1_table_2_row_2_cell_6",
+          "p1_table_2_row_3_cell_1",
+          "p1_table_2_row_1_cell_1"
+        ],
+        "reason": "本次权益变动前后完整组标题、姓名和直接单位格"
+      }
+    ],
+    "issues": [],
+    "error_counts": {
+      "format": 0,
+      "evidence": 0,
+      "business": 0
+    }
+  },
+  "valid": true,
+  "errors": [],
+  "source_changes": [],
+  "same_value_reference_changes": [
+    {
+      "record_id": "part1-equity-000026-2026-040-001",
+      "field": "shares",
+      "before": {
+        "page": [
+          1
+        ],
+        "block_ids": [
+          "p1_table_1_row_2_cell_6",
+          "p1_table_1_row_1_cell_6"
+        ],
+        "quotes": [
+          "39,900",
+          "减持股数 （股）"
+        ],
+        "table_location": "2 / 1",
+        "status": "原文候选"
+      },
+      "after": {
+        "page": [
+          1
+        ],
+        "block_ids": [
+          "p1_table_1_row_2_cell_6",
+          "p1_table_1_row_1_cell_6",
+          "p1_table_1_row_2_cell_1",
+          "p1_table_1_row_1_cell_1",
+          "p1_table_1_row_1_cell_4",
+          "p1_table_1_row_2_cell_4"
+        ],
+        "quotes": [
+          "39,900",
+          "减持股数 （股）",
+          "李明",
+          "姓名",
+          "减持时间",
+          "2026年9月15日"
+        ],
+        "table_location": "2 / 1 / 2 / 1 / 1 / 2",
+        "status": "v1428同值源关系修复；业务值未变"
+      },
+      "value": 39900,
+      "business_value_unchanged": true
+    },
+    {
+      "record_id": "part1-equity-000026-2026-040-001",
+      "field": "price",
+      "before": {
+        "page": [
+          1
+        ],
+        "block_ids": [
+          "p1_table_1_row_2_cell_5",
+          "p1_table_1_row_1_cell_5"
+        ],
+        "quotes": [
+          "18.39",
+          "减持均价 （元/股）"
+        ],
+        "table_location": "2 / 1",
+        "status": "原文候选"
+      },
+      "after": {
+        "page": [
+          1
+        ],
+        "block_ids": [
+          "p1_table_1_row_2_cell_5",
+          "p1_table_1_row_1_cell_5",
+          "p1_table_1_row_2_cell_1",
+          "p1_table_1_row_1_cell_1",
+          "p1_table_1_row_1_cell_6",
+          "p1_table_1_row_1_cell_4",
+          "p1_table_1_row_2_cell_4"
+        ],
+        "quotes": [
+          "18.39",
+          "减持均价 （元/股）",
+          "李明",
+          "姓名",
+          "减持股数 （股）",
+          "减持时间",
+          "2026年9月15日"
+        ],
+        "table_location": "2 / 1 / 2 / 1 / 1 / 1 / 2",
+        "status": "v1428同值源关系修复；业务值未变"
+      },
+      "value": 18.39,
+      "business_value_unchanged": true
+    },
+    {
+      "record_id": "part1-equity-000026-2026-040-001",
+      "field": "change_ratio",
+      "before": {
+        "page": [
+          1
+        ],
+        "block_ids": [
+          "p1_table_1_row_2_cell_7",
+          "p1_table_1_row_1_cell_7"
+        ],
+        "quotes": [
+          "0.0098%",
+          "占公司总 股本比例"
+        ],
+        "table_location": "2 / 1",
+        "status": "原文候选"
+      },
+      "after": {
+        "page": [
+          1
+        ],
+        "block_ids": [
+          "p1_table_1_row_2_cell_7",
+          "p1_table_1_row_1_cell_7",
+          "p1_table_1_row_2_cell_1",
+          "p1_table_1_row_1_cell_1",
+          "p1_table_1_row_1_cell_6",
+          "p1_table_1_row_1_cell_4",
+          "p1_table_1_row_2_cell_4"
+        ],
+        "quotes": [
+          "0.0098%",
+          "占公司总 股本比例",
+          "李明",
+          "姓名",
+          "减持股数 （股）",
+          "减持时间",
+          "2026年9月15日"
+        ],
+        "table_location": "2 / 1 / 2 / 1 / 1 / 1 / 2",
+        "status": "v1428同值源关系修复；业务值未变"
+      },
+      "value": 9.8e-05,
+      "business_value_unchanged": true
+    }
+  ],
+  "additional_disclosures": {},
+  "unresolved": [],
+  "old_final_sha256": "a2e6da4b77419caa3eddf1cb32894563c812e65e489a52ff84efd89658558265",
+  "human_review": false,
+  "independent_accuracy": false,
+  "origin": "AI原页检查与通用源规则修订；不是新模型原始输出",
+  "coverage_findings": [],
+  "field_reviews": [],
+  "failed_parts": [],
+  "scope_reviews": []
+}

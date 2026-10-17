@@ -1,0 +1,16 @@
+{
+  "Name": "rpds-py",
+  "Version": "2026.6.3",
+  "License": null,
+  "License-Expression": "MIT",
+  "Home-page": null,
+  "source_urls": [
+    "Documentation, https://rpds.readthedocs.io/",
+    "Funding, https://github.com/sponsors/Julian",
+    "Homepage, https://github.com/crate-py/rpds",
+    "Issues, https://github.com/crate-py/rpds/issues/",
+    "Source, https://github.com/crate-py/rpds",
+    "Tidelift, https://tidelift.com/subscription/pkg/pypi-rpds-py?utm_source=pypi-rpds-py&utm_medium=referral&utm_campaign=pypi-link",
+    "Upstream, https://github.com/orium/rpds"
+  ]
+}

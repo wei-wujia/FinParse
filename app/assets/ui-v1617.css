@@ -1,0 +1,309 @@
+/* v1.6.17: requirements-driven, presentation-only overrides. */
+.page-heading {
+  margin-bottom: 14px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.page-heading h1 {
+  margin: 0;
+}
+.sidebar nav {
+  margin-top: 24px;
+}
+.boundary-strip {
+  padding: 8px 0 0;
+  justify-content: flex-end;
+}
+.boundary-strip a {
+  margin: 0;
+}
+.inline-help {
+  position: relative;
+  font-size: 12px;
+  color: #52677b;
+}
+.inline-help summary {
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 6px 9px;
+  border: 1px solid #d6e0ea;
+  background: #f6f8fb;
+  list-style: none;
+}
+.inline-help summary::-webkit-details-marker {
+  display: none;
+}
+.inline-help summary:hover {
+  background: #eaf0f7;
+}
+.inline-help summary:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}
+.inline-help > div {
+  position: absolute;
+  z-index: 25;
+  right: 0;
+  top: calc(100% + 7px);
+  width: min(320px, calc(100vw - 48px));
+  padding: 13px 15px;
+  background: #fff;
+  color: #334b63;
+  border: 1px solid #cbd7e4;
+  box-shadow: 0 8px 24px #16345224;
+  border-radius: 8px;
+  line-height: 1.7;
+}
+.candidate-help {
+  margin-left: auto;
+}
+.retrieval-heading p:empty {
+  display: none;
+}
+.index-help > div {
+  right: 0;
+}
+.badge.type-badge {
+  background: #fff;
+  border: 1px solid currentColor;
+}
+.type-pledge {
+  color: #3730a3 !important;
+  background: #eef2ff !important;
+}
+.type-bid {
+  color: #155e75 !important;
+  background: #ecfeff !important;
+}
+.type-equity {
+  color: #9d174d !important;
+  background: #fff1f2 !important;
+}
+.status-badge.status-completed {
+  color: #166534 !important;
+  background: #ecfdf3 !important;
+}
+.status-badge.status-running {
+  color: #1e40af !important;
+  background: #eff6ff !important;
+}
+.status-badge.status-quality_failed {
+  color: #92400e !important;
+  background: #fff7ed !important;
+}
+.status-badge.status-partial_failure {
+  color: #78350f !important;
+  background: #fef3c7 !important;
+}
+.status-badge.status-failed {
+  color: #991b1b !important;
+  background: #fef2f2 !important;
+}
+.status-badge.status-blocked {
+  color: #713f12 !important;
+  background: #fefce8 !important;
+}
+.status-badge.status-interrupted {
+  color: #4d5b16 !important;
+  background: #f7fee7 !important;
+}
+.status-badge.status-historical {
+  color: #6b21a8 !important;
+  background: #faf5ff !important;
+}
+.job-list {
+  padding-inline: 18px;
+}
+.job-card {
+  padding-block: 11px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 18px;
+  row-gap: 5px;
+}
+.job-summary {
+  min-width: 0;
+  gap: 16px;
+}
+.job-summary > div:first-child {
+  min-width: 0;
+}
+.job-id {
+  margin: 3px 0 0;
+  overflow-wrap: anywhere;
+}
+.job-progress {
+  width: 96px;
+  min-width: 96px;
+}
+.job-action-row {
+  margin: 0;
+  gap: 10px;
+  justify-content: flex-end;
+}
+.job-action-row .button {
+  padding: 5px 9px;
+  min-height: 30px;
+}
+.job-card > details {
+  grid-column: 1 / -1;
+  margin-top: 0;
+}
+.job-card > details > summary {
+  width: fit-content;
+  padding-block: 2px;
+}
+.job-card > details[open] > summary {
+  margin-bottom: 6px;
+}
+.job-item {
+  padding-block: 8px;
+}
+.results-table td,
+.registry-table td {
+  padding-block: 9px;
+}
+.results-table th,
+.registry-table th {
+  padding-block: 10px;
+}
+.results-table td:nth-child(3) {
+  white-space: nowrap;
+}
+.results-table .doc-title {
+  line-height: 1.5;
+}
+.quality-metric-panel {
+  padding: 16px;
+}
+.quality-stat-grid {
+  gap: 10px;
+  margin: 14px 0 10px;
+}
+.quality-stat {
+  min-width: 0;
+  flex: 1 1 140px;
+  padding: 10px 14px;
+}
+.quality-stat strong {
+  margin: 6px 0 0;
+  font-size: 28px;
+  line-height: 1.25;
+}
+.quality-stat strong small {
+  display: inline;
+  margin-left: 5px;
+  font-weight: 400;
+}
+.field-count {
+  margin: 8px 0;
+  font-size: 13px;
+  color: #334b63;
+}
+.metric-method {
+  font-size: 12px;
+  margin-top: 10px;
+  color: #52677b;
+}
+.metric-method summary {
+  cursor: pointer;
+}
+.quality-table-scroll {
+  margin-block: 10px 0;
+}
+.quality-table-scroll td,
+.quality-table-scroll th {
+  padding: 8px 10px;
+}
+.batch-table table {
+  min-width: 760px;
+  table-layout: fixed;
+}
+.batch-table th,
+.batch-table td {
+  min-width: 0;
+  line-height: 1.5;
+}
+.batch-table th:nth-child(1) {
+  width: 24%;
+}
+.batch-table th:nth-child(2) {
+  width: 16%;
+}
+.batch-table th:nth-child(3) {
+  width: 26%;
+}
+.batch-table th:nth-child(4) {
+  width: 24%;
+}
+.batch-table th:nth-child(5) {
+  width: 10%;
+}
+.batch-version,
+.batch-count-note {
+  display: block;
+  margin-top: 3px;
+}
+.batch-scope details {
+  margin-top: 4px;
+  font-size: 12px;
+}
+.batch-scope summary {
+  cursor: pointer;
+  color: #52677b;
+}
+.batch-scope p {
+  margin: 5px 0;
+}
+@media (max-width: 1024px) {
+  .job-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 5px;
+  }
+  .job-action-row {
+    justify-content: flex-start;
+  }
+}
+@media (max-width: 600px) {
+  .page-heading {
+    gap: 10px;
+  }
+  .candidate-help {
+    margin-left: 0;
+  }
+  .inline-help > div {
+    right: auto;
+    left: 0;
+  }
+  .index-help > div {
+    left: auto;
+    right: 0;
+  }
+  .quality-stat {
+    flex: 1 1 calc(50% - 10px);
+  }
+  .quality-stat strong {
+    font-size: 25px;
+  }
+  .job-summary {
+    gap: 8px;
+  }
+  .job-progress {
+    width: 75px;
+    min-width: 75px;
+  }
+  .job-list {
+    padding-inline: 12px;
+  }
+  .quality-metric-panel {
+    padding: 12px;
+  }
+}
+/* Index help stays in document flow so the dialog can scroll it on phones. */
+.index-help > div {
+  position: static;
+  width: min(320px, calc(100vw - 96px));
+  margin-top: 6px;
+  box-shadow: none;
+}
+.retrieval-actions:has(.index-help[open]) { align-items: flex-start; }

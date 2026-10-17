@@ -1,0 +1,14 @@
+{
+  "Name": "PyYAML",
+  "Version": "6.0.2",
+  "License": "MIT",
+  "License-Expression": null,
+  "Home-page": "https://pyyaml.org/",
+  "source_urls": [
+    "Bug Tracker, https://github.com/yaml/pyyaml/issues",
+    "CI, https://github.com/yaml/pyyaml/actions",
+    "Documentation, https://pyyaml.org/wiki/PyYAMLDocumentation",
+    "Mailing lists, http://lists.sourceforge.net/lists/listinfo/yaml-core",
+    "Source Code, https://github.com/yaml/pyyaml"
+  ]
+}

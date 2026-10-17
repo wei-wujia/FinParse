@@ -1,0 +1,4 @@
+"""Compatibility alias; implementation is pipeline.field_proofs."""
+import sys
+from importlib import import_module
+sys.modules[__name__] = import_module('pipeline.field_proofs')

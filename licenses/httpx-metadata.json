@@ -1,0 +1,13 @@
+{
+  "Name": "httpx",
+  "Version": "0.28.1",
+  "License": "BSD-3-Clause",
+  "License-Expression": null,
+  "Home-page": null,
+  "source_urls": [
+    "Changelog, https://github.com/encode/httpx/blob/master/CHANGELOG.md",
+    "Documentation, https://www.python-httpx.org",
+    "Homepage, https://github.com/encode/httpx",
+    "Source, https://github.com/encode/httpx"
+  ]
+}

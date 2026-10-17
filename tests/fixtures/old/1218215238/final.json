@@ -1,0 +1,913 @@
+{
+  "version": "1.4.27",
+  "time": "2026-10-05T16:32:59.443027+00:00",
+  "payload": {
+    "scope_label": "目标公告",
+    "scope_reason": "分块源锚点合并；范围及跨块字段关联仍需业务复核",
+    "events": [
+      {
+        "event_type": "正式中标",
+        "project_name": "董梁高速沈海高速至新泰段工程施工1标段",
+        "tenderer": "山东高速基础设施建设有限公司",
+        "winning_entity": "山东省滨州公路工程有限公司、山东高速交通建设集团有限公司",
+        "event_status": "已中标",
+        "amount": 2198631677.73,
+        "currency": "CNY",
+        "amount_scope": "标段金额",
+        "amount_raw": "2,198,631,677.73 元",
+        "company_amount": null,
+        "company_amount_raw": null,
+        "consortium_members": "山东省滨州公路工程有限公司、山东高速交通建设集团有限公司",
+        "consortium_share_ratio": null,
+        "announcement_date": "2023-10-31",
+        "notification_date": null,
+        "duration_raw": "1095 日历天",
+        "project_identifier": "DLSG-1",
+        "conditions_raw": "本项目尚未签署正式合同，最终能否签署合同尚存在不确定性。",
+        "record_id": "part1-bid_2023_114_dlsg1",
+        "null_reasons": {
+          "event_type": null,
+          "project_name": null,
+          "tenderer": null,
+          "winning_entity": null,
+          "event_status": null,
+          "amount": null,
+          "currency": null,
+          "amount_scope": null,
+          "amount_raw": null,
+          "company_amount": "公告未披露联合体各成员在本次中标中的具体金额份额，无法确定公司份额。",
+          "company_amount_raw": "公告未披露联合体各成员在本次中标中的具体金额份额，无法确定公司份额。",
+          "consortium_members": null,
+          "consortium_share_ratio": "公告未披露联合体各成员的份额比例。",
+          "announcement_date": null,
+          "notification_date": "公告未披露《中标通知书》的具体发出日期，仅提及“近日”。",
+          "duration_raw": null,
+          "project_identifier": null,
+          "conditions_raw": null
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_16"
+            ],
+            "quotes": [
+              "有限公司组成的联合体被确定为本项目 DLSG-1 标段中标人。中标价："
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "project_name": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_9",
+              "p1_line_16"
+            ],
+            "quotes": [
+              "公司组成的联合体被确定为董梁高速沈海高速至新泰段工程（以下简称",
+              "有限公司组成的联合体被确定为本项目 DLSG-1 标段中标人。中标价："
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "tenderer": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_13",
+              "p1_line_14"
+            ],
+            "quotes": [
+              "近日，参与本项目的公司各子公司分别收到招标单位山东高速基础设",
+              "施建设有限公司发出的《中标通知书》，具体内容如下："
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "winning_entity": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_8",
+              "p1_line_15"
+            ],
+            "quotes": [
+              "子公司山东省滨州公路工程有限公司与子公司山东高速交通建设集团有限",
+              "牵头方山东省滨州公路工程有限公司，联合方山东高速交通建设集团"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "event_status": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_16"
+            ],
+            "quotes": [
+              "有限公司组成的联合体被确定为本项目 DLSG-1 标段中标人。中标价："
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_17"
+            ],
+            "quotes": [
+              "2,198,631,677.73 元。工期：1095 日历天。工程质量：交工验收的质量评"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "currency": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_17"
+            ],
+            "quotes": [
+              "2,198,631,677.73 元。工期：1095 日历天。工程质量：交工验收的质量评"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount_scope": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_16",
+              "p1_line_17"
+            ],
+            "quotes": [
+              "有限公司组成的联合体被确定为本项目 DLSG-1 标段中标人。中标价：",
+              "2,198,631,677.73 元。工期：1095 日历天。工程质量：交工验收的质量评"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_17"
+            ],
+            "quotes": [
+              "2,198,631,677.73 元。工期：1095 日历天。工程质量：交工验收的质量评"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "company_amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "company_amount_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "consortium_members": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_8",
+              "p1_line_15"
+            ],
+            "quotes": [
+              "子公司山东省滨州公路工程有限公司与子公司山东高速交通建设集团有限",
+              "牵头方山东省滨州公路工程有限公司，联合方山东高速交通建设集团"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "consortium_share_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "announcement_date": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_15"
+            ],
+            "quotes": [
+              "2023 年 10 月 31 日"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "notification_date": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "duration_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_17"
+            ],
+            "quotes": [
+              "2,198,631,677.73 元。工期：1095 日历天。工程质量：交工验收的质量评"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "project_identifier": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_16"
+            ],
+            "quotes": [
+              "有限公司组成的联合体被确定为本项目 DLSG-1 标段中标人。中标价："
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "conditions_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_6"
+            ],
+            "quotes": [
+              "本项目尚未签署正式合同，最终能否签署合同尚存在不确定性。如最终"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          }
+        }
+      }
+    ]
+  },
+  "valid": true,
+  "errors": [],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "review_flags": [],
+    "business_exceptions": [],
+    "business_quality_accepted": false,
+    "business_issues_v1424": [],
+    "source_proofs_v1424": [],
+    "issues": [],
+    "error_counts": {
+      "format": 0,
+      "evidence": 0,
+      "business": 0
+    }
+  },
+  "field_reviews": [
+    {
+      "record_id": "part1-bid_2023_114_dlsg1",
+      "field": "event_type",
+      "status": "supported",
+      "reason": "公告标题及正文明确为“项目中标公告”，且描述“被确定为本项目DLSG-1标段中标人”，属于正式中标。",
+      "source_refs": [
+        "B0003",
+        "B0016"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_3",
+          "page": 1,
+          "bbox": [
+            236.33,
+            140.61199999999997,
+            368.35352,
+            162.572
+          ],
+          "quote": "项目中标公告"
+        },
+        {
+          "block_id": "p1_line_16",
+          "page": 1,
+          "bbox": [
+            72.864,
+            489.00963999999993,
+            525.91936,
+            503.04963999999995
+          ],
+          "quote": "有限公司组成的联合体被确定为本项目 DLSG-1 标段中标人。中标价："
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_2023_114_dlsg1",
+      "field": "project_name",
+      "status": "supported",
+      "reason": "公告明确项目名称为“董梁高速沈海高速至新泰段工程”，且标段为施工1标段。",
+      "source_refs": [
+        "B0009",
+        "B0016"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_9",
+          "page": 1,
+          "bbox": [
+            72.864,
+            306.94964000000004,
+            526.1299999999999,
+            320.98964
+          ],
+          "quote": "公司组成的联合体被确定为董梁高速沈海高速至新泰段工程（以下简称"
+        },
+        {
+          "block_id": "p1_line_16",
+          "page": 1,
+          "bbox": [
+            72.864,
+            489.00963999999993,
+            525.91936,
+            503.04963999999995
+          ],
+          "quote": "有限公司组成的联合体被确定为本项目 DLSG-1 标段中标人。中标价："
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_2023_114_dlsg1",
+      "field": "tenderer",
+      "status": "supported",
+      "reason": "公告明确招标单位为山东高速基础设施建设有限公司。",
+      "source_refs": [
+        "B0013",
+        "B0014"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_13",
+          "page": 1,
+          "bbox": [
+            100.82,
+            410.98963999999995,
+            525.82552,
+            425.02964
+          ],
+          "quote": "近日，参与本项目的公司各子公司分别收到招标单位山东高速基础设"
+        },
+        {
+          "block_id": "p1_line_14",
+          "page": 1,
+          "bbox": [
+            72.864,
+            436.90963999999997,
+            415.91203999999993,
+            450.94964
+          ],
+          "quote": "施建设有限公司发出的《中标通知书》，具体内容如下："
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_2023_114_dlsg1",
+      "field": "winning_entity",
+      "status": "supported",
+      "reason": "公告明确中标人为山东省滨州公路工程有限公司与山东高速交通建设集团有限公司组成的联合体。",
+      "source_refs": [
+        "B0008",
+        "B0015"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_8",
+          "page": 1,
+          "bbox": [
+            72.864,
+            280.90963999999997,
+            525.91,
+            294.94963999999993
+          ],
+          "quote": "子公司山东省滨州公路工程有限公司与子公司山东高速交通建设集团有限"
+        },
+        {
+          "block_id": "p1_line_15",
+          "page": 1,
+          "bbox": [
+            100.82,
+            462.96963999999997,
+            525.8369600000002,
+            477.00964
+          ],
+          "quote": "牵头方山东省滨州公路工程有限公司，联合方山东高速交通建设集团"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_2023_114_dlsg1",
+      "field": "event_status",
+      "status": "supported",
+      "reason": "公告明确“被确定为本项目DLSG-1标段中标人”，且已收到《中标通知书》，属于已中标状态。",
+      "source_refs": [
+        "B0016",
+        "B0013"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_16",
+          "page": 1,
+          "bbox": [
+            72.864,
+            489.00963999999993,
+            525.91936,
+            503.04963999999995
+          ],
+          "quote": "有限公司组成的联合体被确定为本项目 DLSG-1 标段中标人。中标价："
+        },
+        {
+          "block_id": "p1_line_13",
+          "page": 1,
+          "bbox": [
+            100.82,
+            410.98963999999995,
+            525.82552,
+            425.02964
+          ],
+          "quote": "近日，参与本项目的公司各子公司分别收到招标单位山东高速基础设"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_2023_114_dlsg1",
+      "field": "amount",
+      "status": "supported",
+      "reason": "公告明确中标价为2,198,631,677.73元，数值直接引用。",
+      "source_refs": [
+        "B0017"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_17",
+          "page": 1,
+          "bbox": [
+            72.864,
+            514.92964,
+            526.0008399999999,
+            528.96964
+          ],
+          "quote": "2,198,631,677.73 元。工期：1095 日历天。工程质量：交工验收的质量评"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_2023_114_dlsg1",
+      "field": "currency",
+      "status": "supported",
+      "reason": "公告金额单位为“元”，结合上下文为人民币。",
+      "source_refs": [
+        "B0017"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_17",
+          "page": 1,
+          "bbox": [
+            72.864,
+            514.92964,
+            526.0008399999999,
+            528.96964
+          ],
+          "quote": "2,198,631,677.73 元。工期：1095 日历天。工程质量：交工验收的质量评"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_2023_114_dlsg1",
+      "field": "amount_scope",
+      "status": "supported",
+      "reason": "公告明确该中标价为DLSG-1标段的中标价，属于标段金额。",
+      "source_refs": [
+        "B0016",
+        "B0017"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_16",
+          "page": 1,
+          "bbox": [
+            72.864,
+            489.00963999999993,
+            525.91936,
+            503.04963999999995
+          ],
+          "quote": "有限公司组成的联合体被确定为本项目 DLSG-1 标段中标人。中标价："
+        },
+        {
+          "block_id": "p1_line_17",
+          "page": 1,
+          "bbox": [
+            72.864,
+            514.92964,
+            526.0008399999999,
+            528.96964
+          ],
+          "quote": "2,198,631,677.73 元。工期：1095 日历天。工程质量：交工验收的质量评"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_2023_114_dlsg1",
+      "field": "amount_raw",
+      "status": "supported",
+      "reason": "公告原文直接引用中标价“2,198,631,677.73 元”。",
+      "source_refs": [
+        "B0017"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_17",
+          "page": 1,
+          "bbox": [
+            72.864,
+            514.92964,
+            526.0008399999999,
+            528.96964
+          ],
+          "quote": "2,198,631,677.73 元。工期：1095 日历天。工程质量：交工验收的质量评"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_2023_114_dlsg1",
+      "field": "company_amount",
+      "status": "null_supported",
+      "reason": "公告未披露联合体各成员在本次中标中的具体金额份额，无法确定公司份额。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part1-bid_2023_114_dlsg1",
+      "field": "company_amount_raw",
+      "status": "null_supported",
+      "reason": "公告未披露联合体各成员在本次中标中的具体金额份额，无法确定公司份额。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part1-bid_2023_114_dlsg1",
+      "field": "consortium_members",
+      "status": "supported",
+      "reason": "公告明确联合体成员为山东省滨州公路工程有限公司和山东高速交通建设集团有限公司。",
+      "source_refs": [
+        "B0008",
+        "B0015"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_8",
+          "page": 1,
+          "bbox": [
+            72.864,
+            280.90963999999997,
+            525.91,
+            294.94963999999993
+          ],
+          "quote": "子公司山东省滨州公路工程有限公司与子公司山东高速交通建设集团有限"
+        },
+        {
+          "block_id": "p1_line_15",
+          "page": 1,
+          "bbox": [
+            100.82,
+            462.96963999999997,
+            525.8369600000002,
+            477.00964
+          ],
+          "quote": "牵头方山东省滨州公路工程有限公司，联合方山东高速交通建设集团"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_2023_114_dlsg1",
+      "field": "consortium_share_ratio",
+      "status": "null_supported",
+      "reason": "公告未披露联合体各成员的份额比例。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part1-bid_2023_114_dlsg1",
+      "field": "announcement_date",
+      "status": "supported",
+      "reason": "公告落款日期为2023年10月31日。",
+      "source_refs": [
+        "B0041"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_line_15",
+          "page": 2,
+          "bbox": [
+            354.31,
+            493.68963999999994,
+            469.99,
+            507.72963999999996
+          ],
+          "quote": "2023 年 10 月 31 日"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_2023_114_dlsg1",
+      "field": "notification_date",
+      "status": "null_supported",
+      "reason": "公告仅提及“近日”收到《中标通知书》，未披露具体日期。",
+      "source_refs": [
+        "B0013"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_13",
+          "page": 1,
+          "bbox": [
+            100.82,
+            410.98963999999995,
+            525.82552,
+            425.02964
+          ],
+          "quote": "近日，参与本项目的公司各子公司分别收到招标单位山东高速基础设"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_2023_114_dlsg1",
+      "field": "duration_raw",
+      "status": "supported",
+      "reason": "公告明确工期为1095日历天。",
+      "source_refs": [
+        "B0017"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_17",
+          "page": 1,
+          "bbox": [
+            72.864,
+            514.92964,
+            526.0008399999999,
+            528.96964
+          ],
+          "quote": "2,198,631,677.73 元。工期：1095 日历天。工程质量：交工验收的质量评"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_2023_114_dlsg1",
+      "field": "project_identifier",
+      "status": "supported",
+      "reason": "公告明确标段编号为DLSG-1。",
+      "source_refs": [
+        "B0016"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_16",
+          "page": 1,
+          "bbox": [
+            72.864,
+            489.00963999999993,
+            525.91936,
+            503.04963999999995
+          ],
+          "quote": "有限公司组成的联合体被确定为本项目 DLSG-1 标段中标人。中标价："
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_2023_114_dlsg1",
+      "field": "conditions_raw",
+      "status": "supported",
+      "reason": "公告风险提示明确“本项目尚未签署正式合同，最终能否签署合同尚存在不确定性”。",
+      "source_refs": [
+        "B0032"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_line_6",
+          "page": 2,
+          "bbox": [
+            100.82,
+            203.95964000000004,
+            526.06,
+            217.99964
+          ],
+          "quote": "本项目尚未签署正式合同，最终能否签署合同尚存在不确定性。如最终"
+        }
+      ]
+    }
+  ],
+  "field_status_counts": {
+    "supported": 14,
+    "null_supported": 4
+  },
+  "coverage_findings": [
+    {
+      "kind": "scope_error",
+      "reason": "公告中提及2023年9月5日披露的施工2、4、5、6标段中标信息，属于历史事件，不应作为当前事件处理。",
+      "source_refs": [
+        "B0021",
+        "B0022"
+      ],
+      "evidence": [
+        {
+          "block_id": "p1_line_21",
+          "page": 1,
+          "bbox": [
+            100.82,
+            618.96964,
+            525.8152399999999,
+            633.00964
+          ],
+          "quote": "2023 年 9 月 5 日，公司在指定媒体披露《项目中标公告》，公司相关子"
+        },
+        {
+          "block_id": "p1_line_22",
+          "page": 1,
+          "bbox": [
+            72.864,
+            645.03964,
+            526.18,
+            659.0796399999999
+          ],
+          "quote": "公 司 被 确 定 为 本 项 目 施 工 2 、 4 、 5 、 6 标 段 中 标 人 ， 中 标 价 合 计"
+        }
+      ],
+      "disposition": "already_excluded_background",
+      "disposition_reason": "警告指向历史段；当前事件锚点未使用所引区块，未新增历史事件。"
+    }
+  ],
+  "scope_reviews": [
+    "supported"
+  ],
+  "review_protocol_repairs": [
+    {
+      "part": 1,
+      "raw_error": "非修正项不得附带新值",
+      "changes": [
+        {
+          "record_id": "part1-bid_2023_114_dlsg1",
+          "field": "event_type",
+          "echoed_value": "正式中标",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_2023_114_dlsg1",
+          "field": "project_name",
+          "echoed_value": "董梁高速沈海高速至新泰段工程施工1标段",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_2023_114_dlsg1",
+          "field": "tenderer",
+          "echoed_value": "山东高速基础设施建设有限公司",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_2023_114_dlsg1",
+          "field": "winning_entity",
+          "echoed_value": "山东省滨州公路工程有限公司、山东高速交通建设集团有限公司",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_2023_114_dlsg1",
+          "field": "event_status",
+          "echoed_value": "已中标",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_2023_114_dlsg1",
+          "field": "amount",
+          "echoed_value": 2198631677.73,
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_2023_114_dlsg1",
+          "field": "currency",
+          "echoed_value": "CNY",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_2023_114_dlsg1",
+          "field": "amount_scope",
+          "echoed_value": "标段金额",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_2023_114_dlsg1",
+          "field": "amount_raw",
+          "echoed_value": "2,198,631,677.73 元",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_2023_114_dlsg1",
+          "field": "consortium_members",
+          "echoed_value": "山东省滨州公路工程有限公司、山东高速交通建设集团有限公司",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_2023_114_dlsg1",
+          "field": "announcement_date",
+          "echoed_value": "2023-10-31",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_2023_114_dlsg1",
+          "field": "duration_raw",
+          "echoed_value": "1095 日历天",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_2023_114_dlsg1",
+          "field": "project_identifier",
+          "echoed_value": "DLSG-1",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_2023_114_dlsg1",
+          "field": "conditions_raw",
+          "echoed_value": "本项目尚未签署正式合同，最终能否签署合同尚存在不确定性。",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        }
+      ]
+    }
+  ],
+  "patches": [],
+  "unresolved": [],
+  "failed_parts": [],
+  "source_trace": [
+    {
+      "record_id": "part1-bid_2023_114_dlsg1",
+      "transaction_anchor": "p1_line_16",
+      "evidence_method": "仅展开模型所选区块；不补造缺失引用",
+      "business_values_unchanged": true,
+      "part": 1,
+      "source_record_id": "bid_2023_114_dlsg1"
+    }
+  ],
+  "human_review": false,
+  "independent_accuracy": false,
+  "conclusion": "核验18字段；源约束错误0项，未解决业务提示0项，核验失败0块。本批AI自动约束及覆盖核验通过；不是独立准确率。"
+}

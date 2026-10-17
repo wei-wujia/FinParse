@@ -1,0 +1,5933 @@
+{
+  "version": "1.4.27",
+  "time": "2026-10-05T16:33:58.114182+00:00",
+  "payload": {
+    "scope_label": "目标公告",
+    "scope_reason": "分块源锚点合并；范围及跨块字段关联仍需业务复核",
+    "events": [
+      {
+        "event_type": "增持",
+        "subject_name": "江苏盛虹科技股份有限公司",
+        "subject_role": "控股股东",
+        "direction": "增加",
+        "change_method": "集中竞价",
+        "shares": 63615738,
+        "shares_raw": "63,615,738",
+        "change_ratio": 0.0096,
+        "ratio_denominator": "公司总股本",
+        "date_raw": "2026年4月17日至2026年5月28日",
+        "date_start": "2026-04-17",
+        "date_end": "2026-05-28",
+        "date_kind": "区间",
+        "price": null,
+        "amount": null,
+        "currency": null,
+        "holding_before": 2858492440,
+        "holding_after": 2906657178,
+        "holding_ratio_before": 0.4324,
+        "holding_ratio_after": 0.4397,
+        "event_status": "已发生",
+        "counterparty": null,
+        "record_id": "part1-equity-000301-2026-043-001",
+        "null_reasons": {
+          "event_type": null,
+          "subject_name": null,
+          "subject_role": null,
+          "direction": null,
+          "change_method": null,
+          "shares": null,
+          "shares_raw": null,
+          "change_ratio": null,
+          "ratio_denominator": null,
+          "date_raw": null,
+          "date_start": null,
+          "date_end": null,
+          "date_kind": null,
+          "price": "公告未披露本次增持的每股价格",
+          "amount": "公告未披露本次增持的实际金额，仅披露计划金额区间",
+          "currency": "公告未披露本次增持的实际金额及币种，无法确认",
+          "holding_before": null,
+          "holding_after": null,
+          "holding_ratio_before": null,
+          "holding_ratio_after": null,
+          "event_status": null,
+          "counterparty": "增持交易无特定对手方，公告未披露"
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_4",
+              "p1_line_15",
+              "p2_line_10"
+            ],
+            "quotes": [
+              "关于控股股东及其一致行动人增持公司股份计划的进展情况暨",
+              "计划自 2026 年 4 月 17 日起 6 个月内，以集中竞价、大宗交易等方式增持公司 A",
+              "变动类型（可多选） 增加 减少□ 一致行动人 有 无□"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "subject_name": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_11",
+              "p2_line_2",
+              "p2_table_1_row_2_cell_2"
+            ],
+            "quotes": [
+              "2026-025），公司的控股股东江苏盛虹科技股份有限公司（以下简称“盛虹科技”）",
+              "信息披露义务人 1 江苏盛虹科技股份有限公司",
+              "江苏盛虹科技股份有限公司"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t正文:r:c / p2:t1:r2:c2",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "subject_role": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_11"
+            ],
+            "quotes": [
+              "2026-025），公司的控股股东江苏盛虹科技股份有限公司（以下简称“盛虹科技”）"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "direction": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_10",
+              "p2_table_1_row_8_cell_2"
+            ],
+            "quotes": [
+              "变动类型（可多选） 增加 减少□ 一致行动人 有 无□",
+              "增加 减少□"
+            ],
+            "table_location": "p2:t正文:r:c / p2:t1:r8:c2",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "change_method": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_19",
+              "p2_table_1_row_14_cell_2"
+            ],
+            "quotes": [
+              "4 月 17 日至 2026 年 5 月 28 日通过深圳证券交易所以集中竞价交易方式合计增",
+              "通过证券交易所的集中交易  通过证券交易所的大宗交易 □ 其他 □"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t1:r14:c2",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "shares": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_12_cell_2",
+              "p2_table_1_row_11_cell_2",
+              "p1_line_20"
+            ],
+            "quotes": [
+              "63,615,738",
+              "增持股数（股）",
+              "持公司股份 63,615,738 股，占公司总股本（以 2026 年 5 月 28 日公司总股本"
+            ],
+            "table_location": "12 / 11 / 正文",
+            "status": "原文候选"
+          },
+          "shares_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_12_cell_2"
+            ],
+            "quotes": [
+              "63,615,738"
+            ],
+            "table_location": "p2:t1:r12:c2",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "change_ratio": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_12_cell_4",
+              "p2_table_1_row_11_cell_4",
+              "p1_line_21"
+            ],
+            "quotes": [
+              "0.96%",
+              "增持比例",
+              "6,611,232,320 股为计算基数，下同）比例的 0.96%。本次增持后，公司控股股"
+            ],
+            "table_location": "12 / 11 / 正文",
+            "status": "原文候选"
+          },
+          "ratio_denominator": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_20",
+              "p1_line_21"
+            ],
+            "quotes": [
+              "持公司股份 63,615,738 股，占公司总股本（以 2026 年 5 月 28 日公司总股本",
+              "6,611,232,320 股为计算基数，下同）比例的 0.96%。本次增持后，公司控股股"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_8",
+              "p2_table_1_row_6_cell_2"
+            ],
+            "quotes": [
+              "权益变动时间 2026 年 4 月 17 日至 2026 年 5 月 28 日",
+              "2026年4月17日至2026年5月28 日"
+            ],
+            "table_location": "p2:t正文:r:c / p2:t1:r6:c2",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_start": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_8",
+              "p2_table_1_row_6_cell_2"
+            ],
+            "quotes": [
+              "权益变动时间 2026 年 4 月 17 日至 2026 年 5 月 28 日",
+              "2026年4月17日至2026年5月28 日"
+            ],
+            "table_location": "p2:t正文:r:c / p2:t1:r6:c2",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_end": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_8",
+              "p2_table_1_row_6_cell_2"
+            ],
+            "quotes": [
+              "权益变动时间 2026 年 4 月 17 日至 2026 年 5 月 28 日",
+              "2026年4月17日至2026年5月28 日"
+            ],
+            "table_location": "p2:t正文:r:c / p2:t1:r6:c2",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_kind": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_8",
+              "p2_table_1_row_6_cell_2"
+            ],
+            "quotes": [
+              "权益变动时间 2026 年 4 月 17 日至 2026 年 5 月 28 日",
+              "2026年4月17日至2026年5月28 日"
+            ],
+            "table_location": "p2:t正文:r:c / p2:t1:r6:c2",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "price": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "currency": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "holding_before": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_19_cell_2",
+              "p2_table_1_row_17_cell_2",
+              "p2_table_1_row_18_cell_2",
+              "p2_table_1_row_19_cell_1",
+              "p2_table_1_row_17_cell_1",
+              "p1_line_11"
+            ],
+            "quotes": [
+              "2,858,492,440",
+              "本次变动前持有股份",
+              "股数(股)",
+              "盛虹科技",
+              "股东名称",
+              "2026-025），公司的控股股东江苏盛虹科技股份有限公司（以下简称“盛虹科技”）"
+            ],
+            "table_location": "19 / 17 / 18 / 19 / 17 / 正文",
+            "status": "原文候选"
+          },
+          "holding_after": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_19_cell_5",
+              "p2_table_1_row_17_cell_5",
+              "p2_table_1_row_18_cell_5",
+              "p2_table_1_row_19_cell_1",
+              "p2_table_1_row_17_cell_1",
+              "p1_line_11"
+            ],
+            "quotes": [
+              "2,906,657,178",
+              "本次变动后持有股份",
+              "股数(股)",
+              "盛虹科技",
+              "股东名称",
+              "2026-025），公司的控股股东江苏盛虹科技股份有限公司（以下简称“盛虹科技”）"
+            ],
+            "table_location": "19 / 17 / 18 / 19 / 17 / 正文",
+            "status": "原文候选"
+          },
+          "holding_ratio_before": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_19_cell_3",
+              "p2_table_1_row_17_cell_2",
+              "p2_table_1_row_18_cell_3",
+              "p2_table_1_row_19_cell_1",
+              "p2_table_1_row_17_cell_1",
+              "p1_line_11"
+            ],
+            "quotes": [
+              "43.24%",
+              "本次变动前持有股份",
+              "占总股本 比例",
+              "盛虹科技",
+              "股东名称",
+              "2026-025），公司的控股股东江苏盛虹科技股份有限公司（以下简称“盛虹科技”）"
+            ],
+            "table_location": "19 / 17 / 18 / 19 / 17 / 正文",
+            "status": "v1424同值证据修复；原引用所在行的命名主体、前后组表头与直接单位"
+          },
+          "holding_ratio_after": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_19_cell_7",
+              "p2_table_1_row_18_cell_7",
+              "p2_table_1_row_17_cell_5"
+            ],
+            "quotes": [
+              "43.97%",
+              "占总股本比 例",
+              "本次变动后持有股份"
+            ],
+            "table_location": "p2:t1:r19:c7 / p2:t1:r18:c7 / p2:t1:r17:c5",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "event_status": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_17",
+              "p1_line_18",
+              "p1_line_19"
+            ],
+            "quotes": [
+              "公司于 2026 年 5 月 29 日收到本次增持主体盛虹科技、盛虹苏州联合出具的",
+              "《关于合计增持上市公司股份进展的告知函》，盛虹科技、盛虹苏州于 2026 年",
+              "4 月 17 日至 2026 年 5 月 28 日通过深圳证券交易所以集中竞价交易方式合计增"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "counterparty": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          }
+        }
+      },
+      {
+        "event_type": "增持",
+        "subject_name": "盛虹苏州（集团）有限公司",
+        "subject_role": "一致行动人",
+        "direction": "增加",
+        "change_method": "集中竞价",
+        "shares": 63615738,
+        "shares_raw": "63,615,738",
+        "change_ratio": 0.0096,
+        "ratio_denominator": "公司总股本",
+        "date_raw": "2026年4月17日至2026年5月28日",
+        "date_start": "2026-04-17",
+        "date_end": "2026-05-28",
+        "date_kind": "区间",
+        "price": null,
+        "amount": null,
+        "currency": null,
+        "holding_before": 462897123,
+        "holding_after": 478348123,
+        "holding_ratio_before": 0.07,
+        "holding_ratio_after": 0.0724,
+        "event_status": "已发生",
+        "counterparty": null,
+        "record_id": "part1-equity-000301-2026-043-002",
+        "null_reasons": {
+          "event_type": null,
+          "subject_name": null,
+          "subject_role": null,
+          "direction": null,
+          "change_method": null,
+          "shares": null,
+          "shares_raw": null,
+          "change_ratio": null,
+          "ratio_denominator": null,
+          "date_raw": null,
+          "date_start": null,
+          "date_end": null,
+          "date_kind": null,
+          "price": "公告未披露本次增持的每股价格",
+          "amount": "公告未披露本次增持的实际金额，仅披露计划金额区间",
+          "currency": "公告未披露本次增持的实际金额及币种，无法确认",
+          "holding_before": null,
+          "holding_after": null,
+          "holding_ratio_before": null,
+          "holding_ratio_after": null,
+          "event_status": null,
+          "counterparty": "增持交易无特定对手方，公告未披露"
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_4",
+              "p1_line_15",
+              "p2_line_10"
+            ],
+            "quotes": [
+              "关于控股股东及其一致行动人增持公司股份计划的进展情况暨",
+              "计划自 2026 年 4 月 17 日起 6 个月内，以集中竞价、大宗交易等方式增持公司 A",
+              "变动类型（可多选） 增加 减少□ 一致行动人 有 无□"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "subject_name": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_12",
+              "p2_line_4",
+              "p2_table_1_row_4_cell_2"
+            ],
+            "quotes": [
+              "及其一致行动人盛虹苏州（集团）有限公司（以下简称“盛虹苏州”）基于对公",
+              "信息披露义务人 2 盛虹（苏州）集团有限公司",
+              "盛虹（苏州）集团有限公司"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t正文:r:c / p2:t1:r4:c2",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "subject_role": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_12"
+            ],
+            "quotes": [
+              "及其一致行动人盛虹苏州（集团）有限公司（以下简称“盛虹苏州”）基于对公"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "direction": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_10",
+              "p2_table_1_row_8_cell_2"
+            ],
+            "quotes": [
+              "变动类型（可多选） 增加 减少□ 一致行动人 有 无□",
+              "增加 减少□"
+            ],
+            "table_location": "p2:t正文:r:c / p2:t1:r8:c2",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "change_method": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_19",
+              "p2_table_1_row_14_cell_2"
+            ],
+            "quotes": [
+              "4 月 17 日至 2026 年 5 月 28 日通过深圳证券交易所以集中竞价交易方式合计增",
+              "通过证券交易所的集中交易  通过证券交易所的大宗交易 □ 其他 □"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t1:r14:c2",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "shares": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_12_cell_2",
+              "p2_table_1_row_11_cell_2",
+              "p1_line_20"
+            ],
+            "quotes": [
+              "63,615,738",
+              "增持股数（股）",
+              "持公司股份 63,615,738 股，占公司总股本（以 2026 年 5 月 28 日公司总股本"
+            ],
+            "table_location": "12 / 11 / 正文",
+            "status": "原文候选"
+          },
+          "shares_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_12_cell_2"
+            ],
+            "quotes": [
+              "63,615,738"
+            ],
+            "table_location": "12",
+            "status": "原文候选"
+          },
+          "change_ratio": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_12_cell_4",
+              "p2_table_1_row_11_cell_4",
+              "p1_line_21"
+            ],
+            "quotes": [
+              "0.96%",
+              "增持比例",
+              "6,611,232,320 股为计算基数，下同）比例的 0.96%。本次增持后，公司控股股"
+            ],
+            "table_location": "12 / 11 / 正文",
+            "status": "原文候选"
+          },
+          "ratio_denominator": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_20",
+              "p1_line_21"
+            ],
+            "quotes": [
+              "持公司股份 63,615,738 股，占公司总股本（以 2026 年 5 月 28 日公司总股本",
+              "6,611,232,320 股为计算基数，下同）比例的 0.96%。本次增持后，公司控股股"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_8",
+              "p2_table_1_row_6_cell_2"
+            ],
+            "quotes": [
+              "权益变动时间 2026 年 4 月 17 日至 2026 年 5 月 28 日",
+              "2026年4月17日至2026年5月28 日"
+            ],
+            "table_location": "p2:t正文:r:c / p2:t1:r6:c2",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_start": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_8",
+              "p2_table_1_row_6_cell_2"
+            ],
+            "quotes": [
+              "权益变动时间 2026 年 4 月 17 日至 2026 年 5 月 28 日",
+              "2026年4月17日至2026年5月28 日"
+            ],
+            "table_location": "p2:t正文:r:c / p2:t1:r6:c2",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_end": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_8",
+              "p2_table_1_row_6_cell_2"
+            ],
+            "quotes": [
+              "权益变动时间 2026 年 4 月 17 日至 2026 年 5 月 28 日",
+              "2026年4月17日至2026年5月28 日"
+            ],
+            "table_location": "p2:t正文:r:c / p2:t1:r6:c2",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_kind": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_8",
+              "p2_table_1_row_6_cell_2"
+            ],
+            "quotes": [
+              "权益变动时间 2026 年 4 月 17 日至 2026 年 5 月 28 日",
+              "2026年4月17日至2026年5月28 日"
+            ],
+            "table_location": "p2:t正文:r:c / p2:t1:r6:c2",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "price": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "currency": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "holding_before": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_21_cell_2",
+              "p2_table_1_row_17_cell_2",
+              "p2_table_1_row_18_cell_2",
+              "p2_table_1_row_21_cell_1",
+              "p2_table_1_row_17_cell_1",
+              "p1_line_12"
+            ],
+            "quotes": [
+              "462,897,123",
+              "本次变动前持有股份",
+              "股数(股)",
+              "盛虹苏州",
+              "股东名称",
+              "及其一致行动人盛虹苏州（集团）有限公司（以下简称“盛虹苏州”）基于对公"
+            ],
+            "table_location": "21 / 17 / 18 / 21 / 17 / 正文",
+            "status": "原文候选"
+          },
+          "holding_after": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_21_cell_5",
+              "p2_table_1_row_17_cell_5",
+              "p2_table_1_row_18_cell_5",
+              "p2_table_1_row_21_cell_1",
+              "p2_table_1_row_17_cell_1",
+              "p1_line_12"
+            ],
+            "quotes": [
+              "478,348,123",
+              "本次变动后持有股份",
+              "股数(股)",
+              "盛虹苏州",
+              "股东名称",
+              "及其一致行动人盛虹苏州（集团）有限公司（以下简称“盛虹苏州”）基于对公"
+            ],
+            "table_location": "21 / 17 / 18 / 21 / 17 / 正文",
+            "status": "原文候选"
+          },
+          "holding_ratio_before": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_21_cell_3",
+              "p2_table_1_row_17_cell_2",
+              "p2_table_1_row_18_cell_3",
+              "p2_table_1_row_21_cell_1",
+              "p2_table_1_row_17_cell_1",
+              "p1_line_12"
+            ],
+            "quotes": [
+              "7.00%",
+              "本次变动前持有股份",
+              "占总股本 比例",
+              "盛虹苏州",
+              "股东名称",
+              "及其一致行动人盛虹苏州（集团）有限公司（以下简称“盛虹苏州”）基于对公"
+            ],
+            "table_location": "21 / 17 / 18 / 21 / 17 / 正文",
+            "status": "v1424同值证据修复；原引用所在行的命名主体、前后组表头与直接单位"
+          },
+          "holding_ratio_after": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_21_cell_7",
+              "p2_table_1_row_18_cell_7",
+              "p2_table_1_row_17_cell_5"
+            ],
+            "quotes": [
+              "7.24%",
+              "占总股本比 例",
+              "本次变动后持有股份"
+            ],
+            "table_location": "p2:t1:r21:c7 / p2:t1:r18:c7 / p2:t1:r17:c5",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "event_status": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_17",
+              "p1_line_18",
+              "p1_line_19"
+            ],
+            "quotes": [
+              "公司于 2026 年 5 月 29 日收到本次增持主体盛虹科技、盛虹苏州联合出具的",
+              "《关于合计增持上市公司股份进展的告知函》，盛虹科技、盛虹苏州于 2026 年",
+              "4 月 17 日至 2026 年 5 月 28 日通过深圳证券交易所以集中竞价交易方式合计增"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "counterparty": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          }
+        }
+      },
+      {
+        "event_type": "增持",
+        "subject_name": "朱红梅",
+        "subject_role": "增持方",
+        "direction": "增加",
+        "change_method": "集中竞价、大宗交易",
+        "shares": 861800,
+        "shares_raw": "861,800",
+        "change_ratio": null,
+        "ratio_denominator": null,
+        "date_raw": "2026年4月17日起6个月内",
+        "date_start": null,
+        "date_end": null,
+        "date_kind": "条件日期",
+        "price": null,
+        "amount": null,
+        "currency": "CNY",
+        "holding_before": 861800,
+        "holding_after": 861800,
+        "holding_ratio_before": null,
+        "holding_ratio_after": null,
+        "event_status": "进行中",
+        "counterparty": null,
+        "record_id": "part2-equity-0001",
+        "null_reasons": {
+          "event_type": null,
+          "subject_name": null,
+          "subject_role": null,
+          "direction": null,
+          "change_method": null,
+          "shares": null,
+          "shares_raw": null,
+          "change_ratio": "当次比例原文没有明确分母；持股表比例不能补证，本次比例原文另存追溯记录",
+          "ratio_denominator": "本次变动比例的分母未直接披露；不借累计或前后持股表头",
+          "date_raw": null,
+          "date_start": "计划实施期限为条件日期，未披露实际交易起止日",
+          "date_end": "计划实施期限为条件日期，未披露实际交易起止日",
+          "date_kind": null,
+          "price": "未披露本次增持的成交价格",
+          "amount": "未披露本次增持的成交金额",
+          "currency": null,
+          "holding_before": null,
+          "holding_after": null,
+          "holding_ratio_before": "公告未披露朱红梅本次变动前的持股比例，表格中仅有增持股数和增持比例，无变动前持股比例列。",
+          "holding_ratio_after": "公告未披露朱红梅本次变动后的持股比例，表格中仅有增持股数和增持比例，无变动后持股比例列。",
+          "event_status": null,
+          "counterparty": "公开市场增持，未披露交易对手方"
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1,
+              3
+            ],
+            "block_ids": [
+              "p1_line_4",
+              "p1_line_5",
+              "p3_line_17",
+              "p3_line_18"
+            ],
+            "quotes": [
+              "关于控股股东及其一致行动人增持公司股份计划的进展情况暨",
+              "权益变动触及 1%整数倍的公告",
+              "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个",
+              "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p3:t正文:r:c / p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "subject_name": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_23_cell_1"
+            ],
+            "quotes": [
+              "朱红梅"
+            ],
+            "table_location": "p2:t1:r23:c1",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "subject_role": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_23_cell_1",
+              "p2_table_1_row_23_cell_2",
+              "p2_table_1_row_23_cell_3",
+              "p2_table_1_row_23_cell_5",
+              "p2_table_1_row_23_cell_7"
+            ],
+            "quotes": [
+              "朱红梅",
+              "861,800",
+              "0.01%",
+              "861,800",
+              "0.01%"
+            ],
+            "table_location": "23 / 23 / 23 / 23 / 23",
+            "status": "原文候选"
+          },
+          "direction": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_23_cell_2",
+              "p2_table_1_row_23_cell_3",
+              "p2_table_1_row_23_cell_5",
+              "p2_table_1_row_23_cell_7"
+            ],
+            "quotes": [
+              "861,800",
+              "0.01%",
+              "861,800",
+              "0.01%"
+            ],
+            "table_location": "p2:t1:r23:c2 / p2:t1:r23:c3 / p2:t1:r23:c5 / p2:t1:r23:c7",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "change_method": {
+            "page": [
+              3
+            ],
+            "block_ids": [
+              "p3_line_18"
+            ],
+            "quotes": [
+              "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+            ],
+            "table_location": "p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "shares": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_23_cell_2",
+              "p2_table_1_row_11_cell_2",
+              "p2_table_1_row_17_cell_1",
+              "p2_table_1_row_23_cell_1"
+            ],
+            "quotes": [
+              "861,800",
+              "增持股数（股）",
+              "股东名称",
+              "朱红梅"
+            ],
+            "table_location": "23 / 11 / 17 / 23",
+            "status": "唯一同值单元格/表头/主体引用修复；业务值不变"
+          },
+          "shares_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_23_cell_2"
+            ],
+            "quotes": [
+              "861,800"
+            ],
+            "table_location": "p2:t1:r23:c2",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "change_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "原文程序处理；不是原始模型成绩"
+          },
+          "ratio_denominator": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "原文程序处理；不是原始模型成绩"
+          },
+          "date_raw": {
+            "page": [
+              3
+            ],
+            "block_ids": [
+              "p3_line_17",
+              "p3_line_18"
+            ],
+            "quotes": [
+              "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个",
+              "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+            ],
+            "table_location": "p3:t正文:r:c / p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_start": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_end": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_kind": {
+            "page": [
+              3
+            ],
+            "block_ids": [
+              "p3_line_17",
+              "p3_line_18"
+            ],
+            "quotes": [
+              "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个",
+              "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+            ],
+            "table_location": "p3:t正文:r:c / p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "price": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "currency": {
+            "page": [
+              3
+            ],
+            "block_ids": [
+              "p3_line_19"
+            ],
+            "quotes": [
+              "股份，本次合计增持金额不低于人民币 9.80 亿元，"
+            ],
+            "table_location": "p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "holding_before": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_23_cell_2",
+              "p2_table_1_row_17_cell_2",
+              "p2_table_1_row_18_cell_2",
+              "p2_table_1_row_23_cell_1",
+              "p2_table_1_row_17_cell_1"
+            ],
+            "quotes": [
+              "861,800",
+              "本次变动前持有股份",
+              "股数(股)",
+              "朱红梅",
+              "股东名称"
+            ],
+            "table_location": "23 / 17 / 18 / 23 / 17",
+            "status": "原文候选"
+          },
+          "holding_after": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_23_cell_5",
+              "p2_table_1_row_17_cell_5",
+              "p2_table_1_row_18_cell_5",
+              "p2_table_1_row_23_cell_1",
+              "p2_table_1_row_17_cell_1"
+            ],
+            "quotes": [
+              "861,800",
+              "本次变动后持有股份",
+              "股数(股)",
+              "朱红梅",
+              "股东名称"
+            ],
+            "table_location": "23 / 17 / 18 / 23 / 17",
+            "status": "原文候选"
+          },
+          "holding_ratio_before": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "原文候选"
+          },
+          "holding_ratio_after": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "原文候选"
+          },
+          "event_status": {
+            "page": [
+              3
+            ],
+            "block_ids": [
+              "p3_line_17",
+              "p3_line_18"
+            ],
+            "quotes": [
+              "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个",
+              "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+            ],
+            "table_location": "p3:t正文:r:c / p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "counterparty": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          }
+        }
+      },
+      {
+        "event_type": "增持",
+        "subject_name": "朱红娟",
+        "subject_role": "增持方",
+        "direction": "增加",
+        "change_method": "集中竞价、大宗交易",
+        "shares": 62600,
+        "shares_raw": "62,600",
+        "change_ratio": null,
+        "ratio_denominator": null,
+        "date_raw": "2026年4月17日起6个月内",
+        "date_start": null,
+        "date_end": null,
+        "date_kind": "条件日期",
+        "price": null,
+        "amount": null,
+        "currency": "CNY",
+        "holding_before": 62600,
+        "holding_after": 62600,
+        "holding_ratio_before": null,
+        "holding_ratio_after": null,
+        "event_status": "进行中",
+        "counterparty": null,
+        "record_id": "part2-equity-0002",
+        "null_reasons": {
+          "event_type": null,
+          "subject_name": null,
+          "subject_role": null,
+          "direction": null,
+          "change_method": null,
+          "shares": null,
+          "shares_raw": null,
+          "change_ratio": "当次比例原文没有明确分母；持股表比例不能补证，本次比例原文另存追溯记录",
+          "ratio_denominator": "未披露本次增持比例，无法确定分母",
+          "date_raw": null,
+          "date_start": "计划实施期限为条件日期，未披露实际交易起止日",
+          "date_end": "计划实施期限为条件日期，未披露实际交易起止日",
+          "date_kind": null,
+          "price": "未披露本次增持的成交价格",
+          "amount": "未披露本次增持的成交金额",
+          "currency": null,
+          "holding_before": null,
+          "holding_after": null,
+          "holding_ratio_before": "公告未披露朱红娟本次变动前的持股比例，表格中仅有增持股数和增持比例，无变动前持股比例列。",
+          "holding_ratio_after": "公告未披露朱红娟本次变动后的持股比例，表格中仅有增持股数和增持比例，无变动后持股比例列。",
+          "event_status": null,
+          "counterparty": "公开市场增持，未披露交易对手方"
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1,
+              3
+            ],
+            "block_ids": [
+              "p1_line_4",
+              "p1_line_5",
+              "p3_line_17",
+              "p3_line_18"
+            ],
+            "quotes": [
+              "关于控股股东及其一致行动人增持公司股份计划的进展情况暨",
+              "权益变动触及 1%整数倍的公告",
+              "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个",
+              "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p3:t正文:r:c / p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "subject_name": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_24_cell_1"
+            ],
+            "quotes": [
+              "朱红娟"
+            ],
+            "table_location": "p2:t1:r24:c1",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "subject_role": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_24_cell_1",
+              "p2_table_1_row_24_cell_2",
+              "p2_table_1_row_24_cell_5"
+            ],
+            "quotes": [
+              "朱红娟",
+              "62,600",
+              "62,600"
+            ],
+            "table_location": "24 / 24 / 24",
+            "status": "原文候选"
+          },
+          "direction": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_24_cell_2",
+              "p2_table_1_row_24_cell_5"
+            ],
+            "quotes": [
+              "62,600",
+              "62,600"
+            ],
+            "table_location": "p2:t1:r24:c2 / p2:t1:r24:c5",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "change_method": {
+            "page": [
+              3
+            ],
+            "block_ids": [
+              "p3_line_18"
+            ],
+            "quotes": [
+              "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+            ],
+            "table_location": "p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "shares": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_24_cell_2",
+              "p2_table_1_row_11_cell_2",
+              "p2_table_1_row_17_cell_1",
+              "p2_table_1_row_24_cell_1"
+            ],
+            "quotes": [
+              "62,600",
+              "增持股数（股）",
+              "股东名称",
+              "朱红娟"
+            ],
+            "table_location": "24 / 11 / 17 / 24",
+            "status": "唯一同值单元格/表头/主体引用修复；业务值不变"
+          },
+          "shares_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_24_cell_2"
+            ],
+            "quotes": [
+              "62,600"
+            ],
+            "table_location": "p2:t1:r24:c2",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "change_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "原文程序处理；不是原始模型成绩"
+          },
+          "ratio_denominator": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_raw": {
+            "page": [
+              3
+            ],
+            "block_ids": [
+              "p3_line_17",
+              "p3_line_18"
+            ],
+            "quotes": [
+              "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个",
+              "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+            ],
+            "table_location": "p3:t正文:r:c / p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_start": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_end": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_kind": {
+            "page": [
+              3
+            ],
+            "block_ids": [
+              "p3_line_17",
+              "p3_line_18"
+            ],
+            "quotes": [
+              "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个",
+              "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+            ],
+            "table_location": "p3:t正文:r:c / p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "price": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "currency": {
+            "page": [
+              3
+            ],
+            "block_ids": [
+              "p3_line_19"
+            ],
+            "quotes": [
+              "股份，本次合计增持金额不低于人民币 9.80 亿元，"
+            ],
+            "table_location": "p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "holding_before": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_24_cell_2",
+              "p2_table_1_row_17_cell_2",
+              "p2_table_1_row_18_cell_2",
+              "p2_table_1_row_24_cell_1",
+              "p2_table_1_row_17_cell_1"
+            ],
+            "quotes": [
+              "62,600",
+              "本次变动前持有股份",
+              "股数(股)",
+              "朱红娟",
+              "股东名称"
+            ],
+            "table_location": "24 / 17 / 18 / 24 / 17",
+            "status": "原文候选"
+          },
+          "holding_after": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_24_cell_5",
+              "p2_table_1_row_17_cell_5",
+              "p2_table_1_row_18_cell_5",
+              "p2_table_1_row_24_cell_1",
+              "p2_table_1_row_17_cell_1"
+            ],
+            "quotes": [
+              "62,600",
+              "本次变动后持有股份",
+              "股数(股)",
+              "朱红娟",
+              "股东名称"
+            ],
+            "table_location": "24 / 17 / 18 / 24 / 17",
+            "status": "原文候选"
+          },
+          "holding_ratio_before": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "原文候选"
+          },
+          "holding_ratio_after": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "原文候选"
+          },
+          "event_status": {
+            "page": [
+              3
+            ],
+            "block_ids": [
+              "p3_line_17",
+              "p3_line_18"
+            ],
+            "quotes": [
+              "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个",
+              "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+            ],
+            "table_location": "p3:t正文:r:c / p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "counterparty": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          }
+        }
+      },
+      {
+        "event_type": "增持",
+        "subject_name": "朱敏娟",
+        "subject_role": "增持方",
+        "direction": "增加",
+        "change_method": "集中竞价、大宗交易",
+        "shares": 47500,
+        "shares_raw": "47,500",
+        "change_ratio": null,
+        "ratio_denominator": null,
+        "date_raw": "2026年4月17日起6个月内",
+        "date_start": null,
+        "date_end": null,
+        "date_kind": "条件日期",
+        "price": null,
+        "amount": null,
+        "currency": "CNY",
+        "holding_before": 47500,
+        "holding_after": 47500,
+        "holding_ratio_before": null,
+        "holding_ratio_after": null,
+        "event_status": "进行中",
+        "counterparty": null,
+        "record_id": "part2-equity-0003",
+        "null_reasons": {
+          "event_type": null,
+          "subject_name": null,
+          "subject_role": null,
+          "direction": null,
+          "change_method": null,
+          "shares": null,
+          "shares_raw": null,
+          "change_ratio": "公告未披露朱敏娟本次增持比例，表格中仅有增持股数，无增持比例数据。",
+          "ratio_denominator": "未披露本次增持比例，无法确定分母",
+          "date_raw": null,
+          "date_start": "计划实施期限为条件日期，未披露实际交易起止日",
+          "date_end": "计划实施期限为条件日期，未披露实际交易起止日",
+          "date_kind": null,
+          "price": "未披露本次增持的成交价格",
+          "amount": "未披露本次增持的成交金额",
+          "currency": null,
+          "holding_before": null,
+          "holding_after": null,
+          "holding_ratio_before": "公告未披露朱敏娟本次变动前的持股比例，表格中仅有增持股数，无变动前持股比例列。",
+          "holding_ratio_after": "公告未披露朱敏娟本次变动后的持股比例，表格中仅有增持股数，无变动后持股比例列。",
+          "event_status": null,
+          "counterparty": "公开市场增持，未披露交易对手方"
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1,
+              3
+            ],
+            "block_ids": [
+              "p1_line_4",
+              "p1_line_5",
+              "p3_line_17",
+              "p3_line_18"
+            ],
+            "quotes": [
+              "关于控股股东及其一致行动人增持公司股份计划的进展情况暨",
+              "权益变动触及 1%整数倍的公告",
+              "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个",
+              "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p3:t正文:r:c / p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "subject_name": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_25_cell_1"
+            ],
+            "quotes": [
+              "朱敏娟"
+            ],
+            "table_location": "p2:t1:r25:c1",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "subject_role": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_25_cell_1",
+              "p2_table_1_row_25_cell_2",
+              "p2_table_1_row_25_cell_5"
+            ],
+            "quotes": [
+              "朱敏娟",
+              "47,500",
+              "47,500"
+            ],
+            "table_location": "25 / 25 / 25",
+            "status": "原文候选"
+          },
+          "direction": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_25_cell_2",
+              "p2_table_1_row_25_cell_5"
+            ],
+            "quotes": [
+              "47,500",
+              "47,500"
+            ],
+            "table_location": "p2:t1:r25:c2 / p2:t1:r25:c5",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "change_method": {
+            "page": [
+              3
+            ],
+            "block_ids": [
+              "p3_line_18"
+            ],
+            "quotes": [
+              "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+            ],
+            "table_location": "p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "shares": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_25_cell_2",
+              "p2_table_1_row_11_cell_2",
+              "p2_table_1_row_17_cell_1",
+              "p2_table_1_row_25_cell_1"
+            ],
+            "quotes": [
+              "47,500",
+              "增持股数（股）",
+              "股东名称",
+              "朱敏娟"
+            ],
+            "table_location": "25 / 11 / 17 / 25",
+            "status": "唯一同值单元格/表头/主体引用修复；业务值不变"
+          },
+          "shares_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_25_cell_2"
+            ],
+            "quotes": [
+              "47,500"
+            ],
+            "table_location": "p2:t1:r25:c2",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "change_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "原文候选"
+          },
+          "ratio_denominator": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_raw": {
+            "page": [
+              3
+            ],
+            "block_ids": [
+              "p3_line_17",
+              "p3_line_18"
+            ],
+            "quotes": [
+              "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个",
+              "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+            ],
+            "table_location": "p3:t正文:r:c / p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "date_start": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_end": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_kind": {
+            "page": [
+              3
+            ],
+            "block_ids": [
+              "p3_line_17",
+              "p3_line_18"
+            ],
+            "quotes": [
+              "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个",
+              "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+            ],
+            "table_location": "p3:t正文:r:c / p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "price": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "currency": {
+            "page": [
+              3
+            ],
+            "block_ids": [
+              "p3_line_19"
+            ],
+            "quotes": [
+              "股份，本次合计增持金额不低于人民币 9.80 亿元，"
+            ],
+            "table_location": "p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "holding_before": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_25_cell_2",
+              "p2_table_1_row_17_cell_2",
+              "p2_table_1_row_18_cell_2",
+              "p2_table_1_row_25_cell_1",
+              "p2_table_1_row_17_cell_1"
+            ],
+            "quotes": [
+              "47,500",
+              "本次变动前持有股份",
+              "股数(股)",
+              "朱敏娟",
+              "股东名称"
+            ],
+            "table_location": "25 / 17 / 18 / 25 / 17",
+            "status": "原文候选"
+          },
+          "holding_after": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_25_cell_5",
+              "p2_table_1_row_17_cell_5",
+              "p2_table_1_row_18_cell_5",
+              "p2_table_1_row_25_cell_1",
+              "p2_table_1_row_17_cell_1"
+            ],
+            "quotes": [
+              "47,500",
+              "本次变动后持有股份",
+              "股数(股)",
+              "朱敏娟",
+              "股东名称"
+            ],
+            "table_location": "25 / 17 / 18 / 25 / 17",
+            "status": "原文候选"
+          },
+          "holding_ratio_before": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "原文候选"
+          },
+          "holding_ratio_after": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "原文候选"
+          },
+          "event_status": {
+            "page": [
+              3
+            ],
+            "block_ids": [
+              "p3_line_17",
+              "p3_line_18"
+            ],
+            "quotes": [
+              "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个",
+              "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+            ],
+            "table_location": "p3:t正文:r:c / p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "counterparty": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          }
+        }
+      }
+    ]
+  },
+  "valid": false,
+  "errors": [
+    "part1-equity-000301-2026-043-001/shares: v1420缺少独立主体、对应语义数据格与完整源关系证据，或数值单位不符",
+    "part1-equity-000301-2026-043-001/change_ratio: v1420缺少独立主体、对应语义数据格与完整源关系证据，或数值单位不符",
+    "part1-equity-000301-2026-043-002/shares: v1420缺少独立主体、对应语义数据格与完整源关系证据，或数值单位不符",
+    "part1-equity-000301-2026-043-002/change_ratio: v1420缺少独立主体、对应语义数据格与完整源关系证据，或数值单位不符",
+    "part2-equity-0001/subject_role: 引用缺少该主体本行姓名及职务的绑定证据",
+    "part2-equity-0002/subject_role: 引用缺少该主体本行姓名及职务的绑定证据",
+    "part2-equity-0003/subject_role: 引用缺少该主体本行姓名及职务的绑定证据",
+    "part1-equity-000301-2026-043-002: 仅持股汇总锚点，不能自动新增当次交易；须与直接交易依据关联",
+    "part2-equity-0001: 仅持股汇总锚点，不能自动新增当次交易；须与直接交易依据关联",
+    "part2-equity-0002: 仅持股汇总锚点，不能自动新增当次交易；须与直接交易依据关联",
+    "part2-equity-0003: 仅持股汇总锚点，不能自动新增当次交易；须与直接交易依据关联"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      "part1-equity-000301-2026-043-001/shares: v1420缺少独立主体、对应语义数据格与完整源关系证据，或数值单位不符",
+      "part1-equity-000301-2026-043-001/change_ratio: v1420缺少独立主体、对应语义数据格与完整源关系证据，或数值单位不符",
+      "part1-equity-000301-2026-043-002/shares: v1420缺少独立主体、对应语义数据格与完整源关系证据，或数值单位不符",
+      "part1-equity-000301-2026-043-002/change_ratio: v1420缺少独立主体、对应语义数据格与完整源关系证据，或数值单位不符",
+      "part2-equity-0001/subject_role: 引用缺少该主体本行姓名及职务的绑定证据",
+      "part2-equity-0002/subject_role: 引用缺少该主体本行姓名及职务的绑定证据",
+      "part2-equity-0003/subject_role: 引用缺少该主体本行姓名及职务的绑定证据",
+      "part1-equity-000301-2026-043-002: 仅持股汇总锚点，不能自动新增当次交易；须与直接交易依据关联",
+      "part2-equity-0001: 仅持股汇总锚点，不能自动新增当次交易；须与直接交易依据关联",
+      "part2-equity-0002: 仅持股汇总锚点，不能自动新增当次交易；须与直接交易依据关联",
+      "part2-equity-0003: 仅持股汇总锚点，不能自动新增当次交易；须与直接交易依据关联"
+    ],
+    "review_flags": [
+      "part2-equity-0001/currency: 无价款的币种须人工核对是否只是表头单位",
+      "part2-equity-0002/currency: 无价款的币种须人工核对是否只是表头单位",
+      "part2-equity-0003/currency: 无价款的币种须人工核对是否只是表头单位"
+    ],
+    "business_exceptions": [],
+    "business_quality_accepted": false,
+    "source_proof_exceptions_v1420": [
+      {
+        "old_message": "part1-equity-000301-2026-043-001/holding_before: 数字行主体不是事件的独立主体，累计或其他主体不能替代",
+        "source_relations": [
+          {
+            "relation": "same_page",
+            "ids": [
+              "p2_table_1_row_19_cell_2",
+              "p2_table_1_row_17_cell_2",
+              "p2_table_1_row_18_cell_2",
+              "p2_table_1_row_19_cell_1",
+              "p2_table_1_row_17_cell_1",
+              "p1_line_11"
+            ]
+          }
+        ],
+        "reason": "新增严格源关系证明，保留原校验报告；未放宽单位和主体要求"
+      },
+      {
+        "old_message": "part1-equity-000301-2026-043-001/holding_after: 数字行主体不是事件的独立主体，累计或其他主体不能替代",
+        "source_relations": [
+          {
+            "relation": "same_page",
+            "ids": [
+              "p2_table_1_row_19_cell_5",
+              "p2_table_1_row_17_cell_5",
+              "p2_table_1_row_18_cell_5",
+              "p2_table_1_row_19_cell_1",
+              "p2_table_1_row_17_cell_1",
+              "p1_line_11"
+            ]
+          }
+        ],
+        "reason": "新增严格源关系证明，保留原校验报告；未放宽单位和主体要求"
+      },
+      {
+        "old_message": "part1-equity-000301-2026-043-001/holding_ratio_before: 数字行主体不是事件的独立主体，累计或其他主体不能替代",
+        "source_relations": [
+          {
+            "relation": "same_page",
+            "ids": [
+              "p2_table_1_row_19_cell_3",
+              "p2_table_1_row_17_cell_2",
+              "p2_table_1_row_18_cell_3",
+              "p2_table_1_row_19_cell_1",
+              "p2_table_1_row_17_cell_1",
+              "p1_line_11"
+            ]
+          }
+        ],
+        "reason": "新增严格源关系证明，保留原校验报告；未放宽单位和主体要求"
+      },
+      {
+        "old_message": "part1-equity-000301-2026-043-002/holding_before: 数字行主体不是事件的独立主体，累计或其他主体不能替代",
+        "source_relations": [
+          {
+            "relation": "same_page",
+            "ids": [
+              "p2_table_1_row_21_cell_2",
+              "p2_table_1_row_17_cell_2",
+              "p2_table_1_row_18_cell_2",
+              "p2_table_1_row_21_cell_1",
+              "p2_table_1_row_17_cell_1",
+              "p1_line_12"
+            ]
+          }
+        ],
+        "reason": "新增严格源关系证明，保留原校验报告；未放宽单位和主体要求"
+      },
+      {
+        "old_message": "part1-equity-000301-2026-043-002/holding_after: 数字行主体不是事件的独立主体，累计或其他主体不能替代",
+        "source_relations": [
+          {
+            "relation": "same_page",
+            "ids": [
+              "p2_table_1_row_21_cell_5",
+              "p2_table_1_row_17_cell_5",
+              "p2_table_1_row_18_cell_5",
+              "p2_table_1_row_21_cell_1",
+              "p2_table_1_row_17_cell_1",
+              "p1_line_12"
+            ]
+          }
+        ],
+        "reason": "新增严格源关系证明，保留原校验报告；未放宽单位和主体要求"
+      },
+      {
+        "old_message": "part1-equity-000301-2026-043-002/holding_ratio_before: 数字行主体不是事件的独立主体，累计或其他主体不能替代",
+        "source_relations": [
+          {
+            "relation": "same_page",
+            "ids": [
+              "p2_table_1_row_21_cell_3",
+              "p2_table_1_row_17_cell_2",
+              "p2_table_1_row_18_cell_3",
+              "p2_table_1_row_21_cell_1",
+              "p2_table_1_row_17_cell_1",
+              "p1_line_12"
+            ]
+          }
+        ],
+        "reason": "新增严格源关系证明，保留原校验报告；未放宽单位和主体要求"
+      }
+    ],
+    "source_proofs_v1422": [],
+    "business_issues_v1424": [
+      {
+        "code": "holding_only_anchor",
+        "record_id": "part1-equity-000301-2026-043-002",
+        "source_ids": [
+          "p2_table_1_row_21_cell_5"
+        ],
+        "message": "part1-equity-000301-2026-043-002: 仅持股汇总锚点，不能自动新增当次交易；须与直接交易依据关联"
+      },
+      {
+        "code": "holding_only_anchor",
+        "record_id": "part2-equity-0001",
+        "source_ids": [
+          "p2_table_1_row_23_cell_1"
+        ],
+        "message": "part2-equity-0001: 仅持股汇总锚点，不能自动新增当次交易；须与直接交易依据关联"
+      },
+      {
+        "code": "holding_only_anchor",
+        "record_id": "part2-equity-0002",
+        "source_ids": [
+          "p2_table_1_row_24_cell_1"
+        ],
+        "message": "part2-equity-0002: 仅持股汇总锚点，不能自动新增当次交易；须与直接交易依据关联"
+      },
+      {
+        "code": "holding_only_anchor",
+        "record_id": "part2-equity-0003",
+        "source_ids": [
+          "p2_table_1_row_25_cell_1"
+        ],
+        "message": "part2-equity-0003: 仅持股汇总锚点，不能自动新增当次交易；须与直接交易依据关联"
+      }
+    ],
+    "source_proofs_v1424": [],
+    "issues": [
+      {
+        "category": "evidence",
+        "code": "legacy_evidence",
+        "message": "part1-equity-000301-2026-043-001/shares: v1420缺少独立主体、对应语义数据格与完整源关系证据，或数值单位不符"
+      },
+      {
+        "category": "evidence",
+        "code": "legacy_evidence",
+        "message": "part1-equity-000301-2026-043-001/change_ratio: v1420缺少独立主体、对应语义数据格与完整源关系证据，或数值单位不符"
+      },
+      {
+        "category": "evidence",
+        "code": "legacy_evidence",
+        "message": "part1-equity-000301-2026-043-002/shares: v1420缺少独立主体、对应语义数据格与完整源关系证据，或数值单位不符"
+      },
+      {
+        "category": "evidence",
+        "code": "legacy_evidence",
+        "message": "part1-equity-000301-2026-043-002/change_ratio: v1420缺少独立主体、对应语义数据格与完整源关系证据，或数值单位不符"
+      },
+      {
+        "category": "evidence",
+        "code": "legacy_evidence",
+        "message": "part2-equity-0001/subject_role: 引用缺少该主体本行姓名及职务的绑定证据"
+      },
+      {
+        "category": "evidence",
+        "code": "legacy_evidence",
+        "message": "part2-equity-0002/subject_role: 引用缺少该主体本行姓名及职务的绑定证据"
+      },
+      {
+        "category": "evidence",
+        "code": "legacy_evidence",
+        "message": "part2-equity-0003/subject_role: 引用缺少该主体本行姓名及职务的绑定证据"
+      },
+      {
+        "category": "business",
+        "code": "legacy_business",
+        "message": "part1-equity-000301-2026-043-002: 仅持股汇总锚点，不能自动新增当次交易；须与直接交易依据关联"
+      },
+      {
+        "category": "business",
+        "code": "legacy_business",
+        "message": "part2-equity-0001: 仅持股汇总锚点，不能自动新增当次交易；须与直接交易依据关联"
+      },
+      {
+        "category": "business",
+        "code": "legacy_business",
+        "message": "part2-equity-0002: 仅持股汇总锚点，不能自动新增当次交易；须与直接交易依据关联"
+      },
+      {
+        "category": "business",
+        "code": "legacy_business",
+        "message": "part2-equity-0003: 仅持股汇总锚点，不能自动新增当次交易；须与直接交易依据关联"
+      }
+    ],
+    "error_counts": {
+      "format": 0,
+      "evidence": 7,
+      "business": 4
+    }
+  },
+  "field_reviews": [
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "event_type",
+      "status": "supported",
+      "reason": "公告标题及正文明确为增持公司股份计划进展，变动类型勾选增加。",
+      "source_refs": [
+        "B0004",
+        "B0015",
+        "B0037"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_4",
+          "page": 1,
+          "bbox": [
+            93.84,
+            156.64999999999998,
+            500.3941500000001,
+            171.64999999999998
+          ],
+          "quote": "关于控股股东及其一致行动人增持公司股份计划的进展情况暨"
+        },
+        {
+          "block_id": "p1_line_15",
+          "page": 1,
+          "bbox": [
+            89.88,
+            452.01800000000003,
+            504.6,
+            464.01800000000003
+          ],
+          "quote": "计划自 2026 年 4 月 17 日起 6 个月内，以集中竞价、大宗交易等方式增持公司 A"
+        },
+        {
+          "block_id": "p2_line_10",
+          "page": 2,
+          "bbox": [
+            96.6,
+            250.4179999999999,
+            475.44,
+            263.08900000000006
+          ],
+          "quote": "变动类型（可多选） 增加 减少□ 一致行动人 有 无□"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "subject_name",
+      "status": "supported",
+      "reason": "信息披露义务人1为江苏盛虹科技股份有限公司，与控股股东一致。",
+      "source_refs": [
+        "B0011",
+        "B0029",
+        "B0070"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_11",
+          "page": 1,
+          "bbox": [
+            89.88,
+            363.937,
+            510.6,
+            375.937
+          ],
+          "quote": "2026-025），公司的控股股东江苏盛虹科技股份有限公司（以下简称“盛虹科技”）"
+        },
+        {
+          "block_id": "p2_line_2",
+          "page": 2,
+          "bbox": [
+            99.0,
+            101.49799999999993,
+            349.2,
+            113.49799999999993
+          ],
+          "quote": "信息披露义务人 1 江苏盛虹科技股份有限公司"
+        },
+        {
+          "block_id": "p2_table_1_row_2_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            95.68999999999994,
+            517.2,
+            119.13999999999999
+          ],
+          "quote": "江苏盛虹科技股份有限公司"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "subject_role",
+      "status": "supported",
+      "reason": "公告明确盛虹科技为控股股东。",
+      "source_refs": [
+        "B0011"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_11",
+          "page": 1,
+          "bbox": [
+            89.88,
+            363.937,
+            510.6,
+            375.937
+          ],
+          "quote": "2026-025），公司的控股股东江苏盛虹科技股份有限公司（以下简称“盛虹科技”）"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "direction",
+      "status": "supported",
+      "reason": "变动类型勾选增加，且增持计划明确。",
+      "source_refs": [
+        "B0037",
+        "B0084"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_line_10",
+          "page": 2,
+          "bbox": [
+            96.6,
+            250.4179999999999,
+            475.44,
+            263.08900000000006
+          ],
+          "quote": "变动类型（可多选） 增加 减少□ 一致行动人 有 无□"
+        },
+        {
+          "block_id": "p2_table_1_row_8_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            244.64,
+            302.25,
+            268.09000000000003
+          ],
+          "quote": "增加 减少□"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "change_method",
+      "status": "supported",
+      "reason": "公告披露通过深圳证券交易所以集中竞价交易方式增持，表格勾选集中交易。",
+      "source_refs": [
+        "B0019",
+        "B0100"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_19",
+          "page": 1,
+          "bbox": [
+            89.88,
+            547.778,
+            504.59145000000007,
+            559.778
+          ],
+          "quote": "4 月 17 日至 2026 年 5 月 28 日通过深圳证券交易所以集中竞价交易方式合计增"
+        },
+        {
+          "block_id": "p2_table_1_row_14_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            394.79,
+            517.2,
+            442.09
+          ],
+          "quote": "通过证券交易所的集中交易  通过证券交易所的大宗交易 □ 其他 □"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "shares",
+      "status": "supported",
+      "reason": "表格中增持股数63,615,738股，与正文合计增持一致。",
+      "source_refs": [
+        "B0094",
+        "B0091",
+        "B0020"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_12_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            346.69,
+            339.15,
+            370.74
+          ],
+          "quote": "63,615,738"
+        },
+        {
+          "block_id": "p2_table_1_row_11_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            314.99,
+            339.15,
+            346.69
+          ],
+          "quote": "增持股数（股）"
+        },
+        {
+          "block_id": "p1_line_20",
+          "page": 1,
+          "bbox": [
+            89.88,
+            569.7370000000001,
+            504.6,
+            581.7370000000001
+          ],
+          "quote": "持公司股份 63,615,738 股，占公司总股本（以 2026 年 5 月 28 日公司总股本"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "shares_raw",
+      "status": "supported",
+      "reason": "原文单元格直接引用。",
+      "source_refs": [
+        "B0094"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_12_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            346.69,
+            339.15,
+            370.74
+          ],
+          "quote": "63,615,738"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "change_ratio",
+      "status": "supported",
+      "reason": "表格增持比例0.96%，与正文一致。",
+      "source_refs": [
+        "B0095",
+        "B0092",
+        "B0021"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_12_cell_4",
+          "page": 2,
+          "bbox": [
+            339.15,
+            346.69,
+            517.2,
+            370.74
+          ],
+          "quote": "0.96%"
+        },
+        {
+          "block_id": "p2_table_1_row_11_cell_4",
+          "page": 2,
+          "bbox": [
+            339.15,
+            314.99,
+            517.2,
+            346.69
+          ],
+          "quote": "增持比例"
+        },
+        {
+          "block_id": "p1_line_21",
+          "page": 1,
+          "bbox": [
+            89.88,
+            591.818,
+            504.4791,
+            603.818
+          ],
+          "quote": "6,611,232,320 股为计算基数，下同）比例的 0.96%。本次增持后，公司控股股"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "ratio_denominator",
+      "status": "supported",
+      "reason": "正文明确以2026年5月28日公司总股本6,611,232,320股为计算基数。",
+      "source_refs": [
+        "B0020",
+        "B0021"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_20",
+          "page": 1,
+          "bbox": [
+            89.88,
+            569.7370000000001,
+            504.6,
+            581.7370000000001
+          ],
+          "quote": "持公司股份 63,615,738 股，占公司总股本（以 2026 年 5 月 28 日公司总股本"
+        },
+        {
+          "block_id": "p1_line_21",
+          "page": 1,
+          "bbox": [
+            89.88,
+            591.818,
+            504.4791,
+            603.818
+          ],
+          "quote": "6,611,232,320 股为计算基数，下同）比例的 0.96%。本次增持后，公司控股股"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "date_raw",
+      "status": "supported",
+      "reason": "权益变动时间明确为2026年4月17日至2026年5月28日。",
+      "source_refs": [
+        "B0035",
+        "B0078"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_line_8",
+          "page": 2,
+          "bbox": [
+            109.44,
+            203.49799999999993,
+            406.2,
+            215.49799999999993
+          ],
+          "quote": "权益变动时间 2026 年 4 月 17 日至 2026 年 5 月 28 日"
+        },
+        {
+          "block_id": "p2_table_1_row_6_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            197.74,
+            517.2,
+            221.18999999999994
+          ],
+          "quote": "2026年4月17日至2026年5月28 日"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "date_start",
+      "status": "supported",
+      "reason": "区间起始日直接引用。",
+      "source_refs": [
+        "B0035",
+        "B0078"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_line_8",
+          "page": 2,
+          "bbox": [
+            109.44,
+            203.49799999999993,
+            406.2,
+            215.49799999999993
+          ],
+          "quote": "权益变动时间 2026 年 4 月 17 日至 2026 年 5 月 28 日"
+        },
+        {
+          "block_id": "p2_table_1_row_6_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            197.74,
+            517.2,
+            221.18999999999994
+          ],
+          "quote": "2026年4月17日至2026年5月28 日"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "date_end",
+      "status": "supported",
+      "reason": "区间结束日直接引用。",
+      "source_refs": [
+        "B0035",
+        "B0078"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_line_8",
+          "page": 2,
+          "bbox": [
+            109.44,
+            203.49799999999993,
+            406.2,
+            215.49799999999993
+          ],
+          "quote": "权益变动时间 2026 年 4 月 17 日至 2026 年 5 月 28 日"
+        },
+        {
+          "block_id": "p2_table_1_row_6_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            197.74,
+            517.2,
+            221.18999999999994
+          ],
+          "quote": "2026年4月17日至2026年5月28 日"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "date_kind",
+      "status": "supported",
+      "reason": "原文为日期区间，非单一日期。",
+      "source_refs": [
+        "B0035",
+        "B0078"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_line_8",
+          "page": 2,
+          "bbox": [
+            109.44,
+            203.49799999999993,
+            406.2,
+            215.49799999999993
+          ],
+          "quote": "权益变动时间 2026 年 4 月 17 日至 2026 年 5 月 28 日"
+        },
+        {
+          "block_id": "p2_table_1_row_6_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            197.74,
+            517.2,
+            221.18999999999994
+          ],
+          "quote": "2026年4月17日至2026年5月28 日"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "price",
+      "status": "null_supported",
+      "reason": "公告未披露本次增持的每股价格，无法获取。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "amount",
+      "status": "null_supported",
+      "reason": "公告仅披露计划增持金额区间，未披露本次实际增持金额。",
+      "source_refs": [
+        "B0016"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_16",
+          "page": 1,
+          "bbox": [
+            89.88,
+            473.978,
+            510.6,
+            485.978
+          ],
+          "quote": "股股份，本次合计增持金额不低于人民币 9.80 亿元，不超过人民币 19.60 亿元。"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "currency",
+      "status": "null_supported",
+      "reason": "公告未披露本次实际增持金额及币种，无法确认。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "holding_before",
+      "status": "supported",
+      "reason": "变动前持有股数2,858,492,440股，直接引用表格。",
+      "source_refs": [
+        "B0112",
+        "B0105",
+        "B0107",
+        "B0111",
+        "B0104",
+        "B0011"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_19_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            584.79,
+            302.25,
+            608.84
+          ],
+          "quote": "2,858,492,440"
+        },
+        {
+          "block_id": "p2_table_1_row_17_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            529.04,
+            360.55,
+            553.09
+          ],
+          "quote": "本次变动前持有股份"
+        },
+        {
+          "block_id": "p2_table_1_row_18_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            553.09,
+            302.25,
+            584.79
+          ],
+          "quote": "股数(股)"
+        },
+        {
+          "block_id": "p2_table_1_row_19_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            584.79,
+            199.80000000000004,
+            608.84
+          ],
+          "quote": "盛虹科技"
+        },
+        {
+          "block_id": "p2_table_1_row_17_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            529.04,
+            199.80000000000004,
+            584.79
+          ],
+          "quote": "股东名称"
+        },
+        {
+          "block_id": "p1_line_11",
+          "page": 1,
+          "bbox": [
+            89.88,
+            363.937,
+            510.6,
+            375.937
+          ],
+          "quote": "2026-025），公司的控股股东江苏盛虹科技股份有限公司（以下简称“盛虹科技”）"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "holding_after",
+      "status": "supported",
+      "reason": "变动后持有股数2,906,657,178股，直接引用表格。",
+      "source_refs": [
+        "B0114",
+        "B0106",
+        "B0109",
+        "B0111",
+        "B0104",
+        "B0011"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_19_cell_5",
+          "page": 2,
+          "bbox": [
+            360.55,
+            584.79,
+            452.35,
+            608.84
+          ],
+          "quote": "2,906,657,178"
+        },
+        {
+          "block_id": "p2_table_1_row_17_cell_5",
+          "page": 2,
+          "bbox": [
+            360.55,
+            529.04,
+            517.2,
+            553.09
+          ],
+          "quote": "本次变动后持有股份"
+        },
+        {
+          "block_id": "p2_table_1_row_18_cell_5",
+          "page": 2,
+          "bbox": [
+            360.55,
+            553.09,
+            452.35,
+            584.79
+          ],
+          "quote": "股数(股)"
+        },
+        {
+          "block_id": "p2_table_1_row_19_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            584.79,
+            199.80000000000004,
+            608.84
+          ],
+          "quote": "盛虹科技"
+        },
+        {
+          "block_id": "p2_table_1_row_17_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            529.04,
+            199.80000000000004,
+            584.79
+          ],
+          "quote": "股东名称"
+        },
+        {
+          "block_id": "p1_line_11",
+          "page": 1,
+          "bbox": [
+            89.88,
+            363.937,
+            510.6,
+            375.937
+          ],
+          "quote": "2026-025），公司的控股股东江苏盛虹科技股份有限公司（以下简称“盛虹科技”）"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "holding_ratio_before",
+      "status": "supported",
+      "reason": "变动前占总股本比例43.24%，直接引用表格。",
+      "source_refs": [
+        "B0113",
+        "B0105",
+        "B0108",
+        "B0111",
+        "B0104",
+        "B0011"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_19_cell_3",
+          "page": 2,
+          "bbox": [
+            302.25,
+            584.79,
+            360.55,
+            608.84
+          ],
+          "quote": "43.24%"
+        },
+        {
+          "block_id": "p2_table_1_row_17_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            529.04,
+            360.55,
+            553.09
+          ],
+          "quote": "本次变动前持有股份"
+        },
+        {
+          "block_id": "p2_table_1_row_18_cell_3",
+          "page": 2,
+          "bbox": [
+            302.25,
+            553.09,
+            360.55,
+            584.79
+          ],
+          "quote": "占总股本 比例"
+        },
+        {
+          "block_id": "p2_table_1_row_19_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            584.79,
+            199.80000000000004,
+            608.84
+          ],
+          "quote": "盛虹科技"
+        },
+        {
+          "block_id": "p2_table_1_row_17_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            529.04,
+            199.80000000000004,
+            584.79
+          ],
+          "quote": "股东名称"
+        },
+        {
+          "block_id": "p1_line_11",
+          "page": 1,
+          "bbox": [
+            89.88,
+            363.937,
+            510.6,
+            375.937
+          ],
+          "quote": "2026-025），公司的控股股东江苏盛虹科技股份有限公司（以下简称“盛虹科技”）"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "holding_ratio_after",
+      "status": "supported",
+      "reason": "变动后占总股本比例43.97%，直接引用表格。",
+      "source_refs": [
+        "B0115",
+        "B0110",
+        "B0106"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_19_cell_7",
+          "page": 2,
+          "bbox": [
+            452.35,
+            584.79,
+            517.2,
+            608.84
+          ],
+          "quote": "43.97%"
+        },
+        {
+          "block_id": "p2_table_1_row_18_cell_7",
+          "page": 2,
+          "bbox": [
+            452.35,
+            553.09,
+            517.2,
+            584.79
+          ],
+          "quote": "占总股本比 例"
+        },
+        {
+          "block_id": "p2_table_1_row_17_cell_5",
+          "page": 2,
+          "bbox": [
+            360.55,
+            529.04,
+            517.2,
+            553.09
+          ],
+          "quote": "本次变动后持有股份"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "event_status",
+      "status": "supported",
+      "reason": "公告为进展情况，增持已发生，收到告知函。",
+      "source_refs": [
+        "B0017",
+        "B0018",
+        "B0019"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_17",
+          "page": 1,
+          "bbox": [
+            113.88,
+            503.737,
+            504.6,
+            515.7370000000001
+          ],
+          "quote": "公司于 2026 年 5 月 29 日收到本次增持主体盛虹科技、盛虹苏州联合出具的"
+        },
+        {
+          "block_id": "p1_line_18",
+          "page": 1,
+          "bbox": [
+            89.88,
+            525.818,
+            503.88,
+            537.818
+          ],
+          "quote": "《关于合计增持上市公司股份进展的告知函》，盛虹科技、盛虹苏州于 2026 年"
+        },
+        {
+          "block_id": "p1_line_19",
+          "page": 1,
+          "bbox": [
+            89.88,
+            547.778,
+            504.59145000000007,
+            559.778
+          ],
+          "quote": "4 月 17 日至 2026 年 5 月 28 日通过深圳证券交易所以集中竞价交易方式合计增"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "field": "counterparty",
+      "status": "null_supported",
+      "reason": "增持交易无特定对手方，公告未披露。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "event_type",
+      "status": "supported",
+      "reason": "公告标题及正文明确为增持公司股份计划进展，变动类型勾选增加。",
+      "source_refs": [
+        "B0004",
+        "B0015",
+        "B0037"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_4",
+          "page": 1,
+          "bbox": [
+            93.84,
+            156.64999999999998,
+            500.3941500000001,
+            171.64999999999998
+          ],
+          "quote": "关于控股股东及其一致行动人增持公司股份计划的进展情况暨"
+        },
+        {
+          "block_id": "p1_line_15",
+          "page": 1,
+          "bbox": [
+            89.88,
+            452.01800000000003,
+            504.6,
+            464.01800000000003
+          ],
+          "quote": "计划自 2026 年 4 月 17 日起 6 个月内，以集中竞价、大宗交易等方式增持公司 A"
+        },
+        {
+          "block_id": "p2_line_10",
+          "page": 2,
+          "bbox": [
+            96.6,
+            250.4179999999999,
+            475.44,
+            263.08900000000006
+          ],
+          "quote": "变动类型（可多选） 增加 减少□ 一致行动人 有 无□"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "subject_name",
+      "status": "supported",
+      "reason": "信息披露义务人2为盛虹（苏州）集团有限公司，与一致行动人盛虹苏州一致。",
+      "source_refs": [
+        "B0012",
+        "B0031",
+        "B0074"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_12",
+          "page": 1,
+          "bbox": [
+            89.88,
+            386.01800000000003,
+            504.6,
+            398.01800000000003
+          ],
+          "quote": "及其一致行动人盛虹苏州（集团）有限公司（以下简称“盛虹苏州”）基于对公"
+        },
+        {
+          "block_id": "p2_line_4",
+          "page": 2,
+          "bbox": [
+            99.0,
+            148.4179999999999,
+            349.2,
+            160.4179999999999
+          ],
+          "quote": "信息披露义务人 2 盛虹（苏州）集团有限公司"
+        },
+        {
+          "block_id": "p2_table_1_row_4_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            142.59000000000003,
+            517.2,
+            166.03999999999996
+          ],
+          "quote": "盛虹（苏州）集团有限公司"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "subject_role",
+      "status": "supported",
+      "reason": "公告明确盛虹苏州为一致行动人。",
+      "source_refs": [
+        "B0012"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_12",
+          "page": 1,
+          "bbox": [
+            89.88,
+            386.01800000000003,
+            504.6,
+            398.01800000000003
+          ],
+          "quote": "及其一致行动人盛虹苏州（集团）有限公司（以下简称“盛虹苏州”）基于对公"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "direction",
+      "status": "supported",
+      "reason": "变动类型勾选增加，且增持计划明确。",
+      "source_refs": [
+        "B0037",
+        "B0084"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_line_10",
+          "page": 2,
+          "bbox": [
+            96.6,
+            250.4179999999999,
+            475.44,
+            263.08900000000006
+          ],
+          "quote": "变动类型（可多选） 增加 减少□ 一致行动人 有 无□"
+        },
+        {
+          "block_id": "p2_table_1_row_8_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            244.64,
+            302.25,
+            268.09000000000003
+          ],
+          "quote": "增加 减少□"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "change_method",
+      "status": "supported",
+      "reason": "公告披露通过深圳证券交易所以集中竞价交易方式增持，表格勾选集中交易。",
+      "source_refs": [
+        "B0019",
+        "B0100"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_19",
+          "page": 1,
+          "bbox": [
+            89.88,
+            547.778,
+            504.59145000000007,
+            559.778
+          ],
+          "quote": "4 月 17 日至 2026 年 5 月 28 日通过深圳证券交易所以集中竞价交易方式合计增"
+        },
+        {
+          "block_id": "p2_table_1_row_14_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            394.79,
+            517.2,
+            442.09
+          ],
+          "quote": "通过证券交易所的集中交易  通过证券交易所的大宗交易 □ 其他 □"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "shares",
+      "status": "supported",
+      "reason": "表格中增持股数63,615,738股，与正文合计增持一致。",
+      "source_refs": [
+        "B0094",
+        "B0091",
+        "B0020"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_12_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            346.69,
+            339.15,
+            370.74
+          ],
+          "quote": "63,615,738"
+        },
+        {
+          "block_id": "p2_table_1_row_11_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            314.99,
+            339.15,
+            346.69
+          ],
+          "quote": "增持股数（股）"
+        },
+        {
+          "block_id": "p1_line_20",
+          "page": 1,
+          "bbox": [
+            89.88,
+            569.7370000000001,
+            504.6,
+            581.7370000000001
+          ],
+          "quote": "持公司股份 63,615,738 股，占公司总股本（以 2026 年 5 月 28 日公司总股本"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "shares_raw",
+      "status": "supported",
+      "reason": "原文单元格直接引用。",
+      "source_refs": [
+        "B0094"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_12_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            346.69,
+            339.15,
+            370.74
+          ],
+          "quote": "63,615,738"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "change_ratio",
+      "status": "supported",
+      "reason": "表格增持比例0.96%，与正文一致。",
+      "source_refs": [
+        "B0095",
+        "B0092",
+        "B0021"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_12_cell_4",
+          "page": 2,
+          "bbox": [
+            339.15,
+            346.69,
+            517.2,
+            370.74
+          ],
+          "quote": "0.96%"
+        },
+        {
+          "block_id": "p2_table_1_row_11_cell_4",
+          "page": 2,
+          "bbox": [
+            339.15,
+            314.99,
+            517.2,
+            346.69
+          ],
+          "quote": "增持比例"
+        },
+        {
+          "block_id": "p1_line_21",
+          "page": 1,
+          "bbox": [
+            89.88,
+            591.818,
+            504.4791,
+            603.818
+          ],
+          "quote": "6,611,232,320 股为计算基数，下同）比例的 0.96%。本次增持后，公司控股股"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "ratio_denominator",
+      "status": "supported",
+      "reason": "正文明确以2026年5月28日公司总股本6,611,232,320股为计算基数。",
+      "source_refs": [
+        "B0020",
+        "B0021"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_20",
+          "page": 1,
+          "bbox": [
+            89.88,
+            569.7370000000001,
+            504.6,
+            581.7370000000001
+          ],
+          "quote": "持公司股份 63,615,738 股，占公司总股本（以 2026 年 5 月 28 日公司总股本"
+        },
+        {
+          "block_id": "p1_line_21",
+          "page": 1,
+          "bbox": [
+            89.88,
+            591.818,
+            504.4791,
+            603.818
+          ],
+          "quote": "6,611,232,320 股为计算基数，下同）比例的 0.96%。本次增持后，公司控股股"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "date_raw",
+      "status": "supported",
+      "reason": "权益变动时间明确为2026年4月17日至2026年5月28日。",
+      "source_refs": [
+        "B0035",
+        "B0078"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_line_8",
+          "page": 2,
+          "bbox": [
+            109.44,
+            203.49799999999993,
+            406.2,
+            215.49799999999993
+          ],
+          "quote": "权益变动时间 2026 年 4 月 17 日至 2026 年 5 月 28 日"
+        },
+        {
+          "block_id": "p2_table_1_row_6_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            197.74,
+            517.2,
+            221.18999999999994
+          ],
+          "quote": "2026年4月17日至2026年5月28 日"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "date_start",
+      "status": "supported",
+      "reason": "区间起始日直接引用。",
+      "source_refs": [
+        "B0035",
+        "B0078"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_line_8",
+          "page": 2,
+          "bbox": [
+            109.44,
+            203.49799999999993,
+            406.2,
+            215.49799999999993
+          ],
+          "quote": "权益变动时间 2026 年 4 月 17 日至 2026 年 5 月 28 日"
+        },
+        {
+          "block_id": "p2_table_1_row_6_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            197.74,
+            517.2,
+            221.18999999999994
+          ],
+          "quote": "2026年4月17日至2026年5月28 日"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "date_end",
+      "status": "supported",
+      "reason": "区间结束日直接引用。",
+      "source_refs": [
+        "B0035",
+        "B0078"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_line_8",
+          "page": 2,
+          "bbox": [
+            109.44,
+            203.49799999999993,
+            406.2,
+            215.49799999999993
+          ],
+          "quote": "权益变动时间 2026 年 4 月 17 日至 2026 年 5 月 28 日"
+        },
+        {
+          "block_id": "p2_table_1_row_6_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            197.74,
+            517.2,
+            221.18999999999994
+          ],
+          "quote": "2026年4月17日至2026年5月28 日"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "date_kind",
+      "status": "supported",
+      "reason": "原文为日期区间，非单一日期。",
+      "source_refs": [
+        "B0035",
+        "B0078"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_line_8",
+          "page": 2,
+          "bbox": [
+            109.44,
+            203.49799999999993,
+            406.2,
+            215.49799999999993
+          ],
+          "quote": "权益变动时间 2026 年 4 月 17 日至 2026 年 5 月 28 日"
+        },
+        {
+          "block_id": "p2_table_1_row_6_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            197.74,
+            517.2,
+            221.18999999999994
+          ],
+          "quote": "2026年4月17日至2026年5月28 日"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "price",
+      "status": "null_supported",
+      "reason": "公告未披露本次增持的每股价格，无法获取。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "amount",
+      "status": "null_supported",
+      "reason": "公告仅披露计划增持金额区间，未披露本次实际增持金额。",
+      "source_refs": [
+        "B0016"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_16",
+          "page": 1,
+          "bbox": [
+            89.88,
+            473.978,
+            510.6,
+            485.978
+          ],
+          "quote": "股股份，本次合计增持金额不低于人民币 9.80 亿元，不超过人民币 19.60 亿元。"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "currency",
+      "status": "null_supported",
+      "reason": "公告未披露本次实际增持金额及币种，无法确认。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "holding_before",
+      "status": "supported",
+      "reason": "变动前持有股数462,897,123股，直接引用表格。",
+      "source_refs": [
+        "B0122",
+        "B0105",
+        "B0107",
+        "B0121",
+        "B0104",
+        "B0012"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_21_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            632.89,
+            302.25,
+            656.94
+          ],
+          "quote": "462,897,123"
+        },
+        {
+          "block_id": "p2_table_1_row_17_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            529.04,
+            360.55,
+            553.09
+          ],
+          "quote": "本次变动前持有股份"
+        },
+        {
+          "block_id": "p2_table_1_row_18_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            553.09,
+            302.25,
+            584.79
+          ],
+          "quote": "股数(股)"
+        },
+        {
+          "block_id": "p2_table_1_row_21_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            632.89,
+            199.80000000000004,
+            656.94
+          ],
+          "quote": "盛虹苏州"
+        },
+        {
+          "block_id": "p2_table_1_row_17_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            529.04,
+            199.80000000000004,
+            584.79
+          ],
+          "quote": "股东名称"
+        },
+        {
+          "block_id": "p1_line_12",
+          "page": 1,
+          "bbox": [
+            89.88,
+            386.01800000000003,
+            504.6,
+            398.01800000000003
+          ],
+          "quote": "及其一致行动人盛虹苏州（集团）有限公司（以下简称“盛虹苏州”）基于对公"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "holding_after",
+      "status": "supported",
+      "reason": "变动后持有股数478,348,123股，直接引用表格。",
+      "source_refs": [
+        "B0124",
+        "B0106",
+        "B0109",
+        "B0121",
+        "B0104",
+        "B0012"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_21_cell_5",
+          "page": 2,
+          "bbox": [
+            360.55,
+            632.89,
+            452.35,
+            656.94
+          ],
+          "quote": "478,348,123"
+        },
+        {
+          "block_id": "p2_table_1_row_17_cell_5",
+          "page": 2,
+          "bbox": [
+            360.55,
+            529.04,
+            517.2,
+            553.09
+          ],
+          "quote": "本次变动后持有股份"
+        },
+        {
+          "block_id": "p2_table_1_row_18_cell_5",
+          "page": 2,
+          "bbox": [
+            360.55,
+            553.09,
+            452.35,
+            584.79
+          ],
+          "quote": "股数(股)"
+        },
+        {
+          "block_id": "p2_table_1_row_21_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            632.89,
+            199.80000000000004,
+            656.94
+          ],
+          "quote": "盛虹苏州"
+        },
+        {
+          "block_id": "p2_table_1_row_17_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            529.04,
+            199.80000000000004,
+            584.79
+          ],
+          "quote": "股东名称"
+        },
+        {
+          "block_id": "p1_line_12",
+          "page": 1,
+          "bbox": [
+            89.88,
+            386.01800000000003,
+            504.6,
+            398.01800000000003
+          ],
+          "quote": "及其一致行动人盛虹苏州（集团）有限公司（以下简称“盛虹苏州”）基于对公"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "holding_ratio_before",
+      "status": "supported",
+      "reason": "变动前占总股本比例7.00%，直接引用表格。",
+      "source_refs": [
+        "B0123",
+        "B0105",
+        "B0108",
+        "B0121",
+        "B0104",
+        "B0012"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_21_cell_3",
+          "page": 2,
+          "bbox": [
+            302.25,
+            632.89,
+            360.55,
+            656.94
+          ],
+          "quote": "7.00%"
+        },
+        {
+          "block_id": "p2_table_1_row_17_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            529.04,
+            360.55,
+            553.09
+          ],
+          "quote": "本次变动前持有股份"
+        },
+        {
+          "block_id": "p2_table_1_row_18_cell_3",
+          "page": 2,
+          "bbox": [
+            302.25,
+            553.09,
+            360.55,
+            584.79
+          ],
+          "quote": "占总股本 比例"
+        },
+        {
+          "block_id": "p2_table_1_row_21_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            632.89,
+            199.80000000000004,
+            656.94
+          ],
+          "quote": "盛虹苏州"
+        },
+        {
+          "block_id": "p2_table_1_row_17_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            529.04,
+            199.80000000000004,
+            584.79
+          ],
+          "quote": "股东名称"
+        },
+        {
+          "block_id": "p1_line_12",
+          "page": 1,
+          "bbox": [
+            89.88,
+            386.01800000000003,
+            504.6,
+            398.01800000000003
+          ],
+          "quote": "及其一致行动人盛虹苏州（集团）有限公司（以下简称“盛虹苏州”）基于对公"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "holding_ratio_after",
+      "status": "supported",
+      "reason": "变动后占总股本比例7.24%，直接引用表格。",
+      "source_refs": [
+        "B0125",
+        "B0110",
+        "B0106"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_21_cell_7",
+          "page": 2,
+          "bbox": [
+            452.35,
+            632.89,
+            517.2,
+            656.94
+          ],
+          "quote": "7.24%"
+        },
+        {
+          "block_id": "p2_table_1_row_18_cell_7",
+          "page": 2,
+          "bbox": [
+            452.35,
+            553.09,
+            517.2,
+            584.79
+          ],
+          "quote": "占总股本比 例"
+        },
+        {
+          "block_id": "p2_table_1_row_17_cell_5",
+          "page": 2,
+          "bbox": [
+            360.55,
+            529.04,
+            517.2,
+            553.09
+          ],
+          "quote": "本次变动后持有股份"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "event_status",
+      "status": "supported",
+      "reason": "公告为进展情况，增持已发生，收到告知函。",
+      "source_refs": [
+        "B0017",
+        "B0018",
+        "B0019"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_17",
+          "page": 1,
+          "bbox": [
+            113.88,
+            503.737,
+            504.6,
+            515.7370000000001
+          ],
+          "quote": "公司于 2026 年 5 月 29 日收到本次增持主体盛虹科技、盛虹苏州联合出具的"
+        },
+        {
+          "block_id": "p1_line_18",
+          "page": 1,
+          "bbox": [
+            89.88,
+            525.818,
+            503.88,
+            537.818
+          ],
+          "quote": "《关于合计增持上市公司股份进展的告知函》，盛虹科技、盛虹苏州于 2026 年"
+        },
+        {
+          "block_id": "p1_line_19",
+          "page": 1,
+          "bbox": [
+            89.88,
+            547.778,
+            504.59145000000007,
+            559.778
+          ],
+          "quote": "4 月 17 日至 2026 年 5 月 28 日通过深圳证券交易所以集中竞价交易方式合计增"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "field": "counterparty",
+      "status": "null_supported",
+      "reason": "增持交易无特定对手方，公告未披露。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "event_type",
+      "status": "supported",
+      "reason": "公告标题及正文明确为增持公司股份计划，表格中朱红梅的增持股数及比例表明为增持事件。",
+      "source_refs": [
+        "B0004",
+        "B0005",
+        "B0051",
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_4",
+          "page": 1,
+          "bbox": [
+            93.84,
+            156.64999999999998,
+            500.3941500000001,
+            171.64999999999998
+          ],
+          "quote": "关于控股股东及其一致行动人增持公司股份计划的进展情况暨"
+        },
+        {
+          "block_id": "p1_line_5",
+          "page": 1,
+          "bbox": [
+            197.4,
+            181.6099999999999,
+            396.83955000000003,
+            196.6099999999999
+          ],
+          "quote": "权益变动触及 1%整数倍的公告"
+        },
+        {
+          "block_id": "p3_line_17",
+          "page": 3,
+          "bbox": [
+            96.6,
+            312.578,
+            511.8,
+            325.058
+          ],
+          "quote": "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个"
+        },
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "subject_name",
+      "status": "supported",
+      "reason": "表格中明确列出朱红梅为增持主体。",
+      "source_refs": [
+        "B0024"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_23_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            680.99,
+            199.80000000000004,
+            705.04
+          ],
+          "quote": "朱红梅"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "subject_role",
+      "status": "supported",
+      "reason": "朱红梅作为增持方，表格中增持股数和比例列表明其增持行为。",
+      "source_refs": [
+        "B0024",
+        "B0025",
+        "B0026",
+        "B0027",
+        "B0028"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_23_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            680.99,
+            199.80000000000004,
+            705.04
+          ],
+          "quote": "朱红梅"
+        },
+        {
+          "block_id": "p2_table_1_row_23_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            680.99,
+            302.25,
+            705.04
+          ],
+          "quote": "861,800"
+        },
+        {
+          "block_id": "p2_table_1_row_23_cell_3",
+          "page": 2,
+          "bbox": [
+            302.25,
+            680.99,
+            360.55,
+            753.04
+          ],
+          "quote": "0.01%"
+        },
+        {
+          "block_id": "p2_table_1_row_23_cell_5",
+          "page": 2,
+          "bbox": [
+            360.55,
+            680.99,
+            452.35,
+            705.04
+          ],
+          "quote": "861,800"
+        },
+        {
+          "block_id": "p2_table_1_row_23_cell_7",
+          "page": 2,
+          "bbox": [
+            452.35,
+            680.99,
+            517.2,
+            753.04
+          ],
+          "quote": "0.01%"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "direction",
+      "status": "supported",
+      "reason": "增持股数为正数，且公告为增持计划，方向为增加。",
+      "source_refs": [
+        "B0025",
+        "B0026",
+        "B0027",
+        "B0028"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_23_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            680.99,
+            302.25,
+            705.04
+          ],
+          "quote": "861,800"
+        },
+        {
+          "block_id": "p2_table_1_row_23_cell_3",
+          "page": 2,
+          "bbox": [
+            302.25,
+            680.99,
+            360.55,
+            753.04
+          ],
+          "quote": "0.01%"
+        },
+        {
+          "block_id": "p2_table_1_row_23_cell_5",
+          "page": 2,
+          "bbox": [
+            360.55,
+            680.99,
+            452.35,
+            705.04
+          ],
+          "quote": "861,800"
+        },
+        {
+          "block_id": "p2_table_1_row_23_cell_7",
+          "page": 2,
+          "bbox": [
+            452.35,
+            680.99,
+            517.2,
+            753.04
+          ],
+          "quote": "0.01%"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "change_method",
+      "status": "supported",
+      "reason": "公告中明确增持方式为集中竞价、大宗交易等方式。",
+      "source_refs": [
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "shares",
+      "status": "supported",
+      "reason": "表格中朱红梅的增持股数为861,800股，单位列为股。",
+      "source_refs": [
+        "B0025",
+        "B0022",
+        "B0024"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_23_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            680.99,
+            302.25,
+            705.04
+          ],
+          "quote": "861,800"
+        },
+        {
+          "block_id": "p2_table_1_row_11_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            314.99,
+            339.15,
+            346.69
+          ],
+          "quote": "增持股数（股）"
+        },
+        {
+          "block_id": "p2_table_1_row_23_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            680.99,
+            199.80000000000004,
+            705.04
+          ],
+          "quote": "朱红梅"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "shares_raw",
+      "status": "supported",
+      "reason": "原文引文为'861,800'，逐字引用。",
+      "source_refs": [
+        "B0025"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_23_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            680.99,
+            302.25,
+            705.04
+          ],
+          "quote": "861,800"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "change_ratio",
+      "status": "null_supported",
+      "reason": "表格中虽有0.01%的增持比例，但未明确分母，且该比例可能为占总股本比例，但无法确认，故不设值。",
+      "source_refs": [
+        "B0026",
+        "B0028"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_23_cell_3",
+          "page": 2,
+          "bbox": [
+            302.25,
+            680.99,
+            360.55,
+            753.04
+          ],
+          "quote": "0.01%"
+        },
+        {
+          "block_id": "p2_table_1_row_23_cell_7",
+          "page": 2,
+          "bbox": [
+            452.35,
+            680.99,
+            517.2,
+            753.04
+          ],
+          "quote": "0.01%"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "ratio_denominator",
+      "status": "null_supported",
+      "reason": "未披露本次增持比例的分母，无法确定。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "date_raw",
+      "status": "supported",
+      "reason": "公告中明确增持计划自2026年4月17日起6个月内，为条件日期。",
+      "source_refs": [
+        "B0051",
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_17",
+          "page": 3,
+          "bbox": [
+            96.6,
+            312.578,
+            511.8,
+            325.058
+          ],
+          "quote": "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个"
+        },
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "date_start",
+      "status": "null_supported",
+      "reason": "计划实施期限为条件日期，未披露实际交易起止日，故不设标准日期。",
+      "source_refs": [
+        "B0051",
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_17",
+          "page": 3,
+          "bbox": [
+            96.6,
+            312.578,
+            511.8,
+            325.058
+          ],
+          "quote": "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个"
+        },
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "date_end",
+      "status": "null_supported",
+      "reason": "计划实施期限为条件日期，未披露实际交易起止日，故不设标准日期。",
+      "source_refs": [
+        "B0051",
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_17",
+          "page": 3,
+          "bbox": [
+            96.6,
+            312.578,
+            511.8,
+            325.058
+          ],
+          "quote": "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个"
+        },
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "date_kind",
+      "status": "supported",
+      "reason": "日期为计划实施期限，属于条件日期。",
+      "source_refs": [
+        "B0051",
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_17",
+          "page": 3,
+          "bbox": [
+            96.6,
+            312.578,
+            511.8,
+            325.058
+          ],
+          "quote": "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个"
+        },
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "price",
+      "status": "null_supported",
+      "reason": "公告未披露本次增持的成交价格。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "amount",
+      "status": "null_supported",
+      "reason": "公告未披露本次增持的成交金额。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "currency",
+      "status": "supported",
+      "reason": "公告中增持金额以人民币亿元为单位，货币为人民币。",
+      "source_refs": [
+        "B0053"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_19",
+          "page": 3,
+          "bbox": [
+            249.48,
+            345.098,
+            517.8,
+            357.098
+          ],
+          "quote": "股份，本次合计增持金额不低于人民币 9.80 亿元，"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "holding_before",
+      "status": "supported",
+      "reason": "表格中朱红梅的增持股数861,800股，同时表格中变动前持股数也为861,800股，但该值可能为本次增持后的持股数，需结合上下文。但根据表格结构，增持股数与变动前持股数相同，可能为同一数值，但实际为增持前持股数。",
+      "source_refs": [
+        "B0025",
+        "B0024"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_23_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            680.99,
+            302.25,
+            705.04
+          ],
+          "quote": "861,800"
+        },
+        {
+          "block_id": "p2_table_1_row_23_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            680.99,
+            199.80000000000004,
+            705.04
+          ],
+          "quote": "朱红梅"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "holding_after",
+      "status": "supported",
+      "reason": "表格中朱红梅的变动后持股数为861,800股，与增持股数相同，可能为增持后持股数。",
+      "source_refs": [
+        "B0027",
+        "B0024"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_23_cell_5",
+          "page": 2,
+          "bbox": [
+            360.55,
+            680.99,
+            452.35,
+            705.04
+          ],
+          "quote": "861,800"
+        },
+        {
+          "block_id": "p2_table_1_row_23_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            680.99,
+            199.80000000000004,
+            705.04
+          ],
+          "quote": "朱红梅"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "holding_ratio_before",
+      "status": "null_supported",
+      "reason": "公告未披露朱红梅本次变动前的持股比例，表格中仅有增持股数和增持比例，无变动前持股比例列。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "holding_ratio_after",
+      "status": "null_supported",
+      "reason": "公告未披露朱红梅本次变动后的持股比例，表格中仅有增持股数和增持比例，无变动后持股比例列。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "event_status",
+      "status": "supported",
+      "reason": "公告为增持计划进展情况，计划仍在实施期限内，状态为进行中。",
+      "source_refs": [
+        "B0051",
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_17",
+          "page": 3,
+          "bbox": [
+            96.6,
+            312.578,
+            511.8,
+            325.058
+          ],
+          "quote": "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个"
+        },
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "field": "counterparty",
+      "status": "null_supported",
+      "reason": "公开市场增持，未披露交易对手方。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "event_type",
+      "status": "supported",
+      "reason": "公告标题及正文明确为增持公司股份计划，表格中朱红娟的增持股数表明为增持事件。",
+      "source_refs": [
+        "B0004",
+        "B0005",
+        "B0051",
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_4",
+          "page": 1,
+          "bbox": [
+            93.84,
+            156.64999999999998,
+            500.3941500000001,
+            171.64999999999998
+          ],
+          "quote": "关于控股股东及其一致行动人增持公司股份计划的进展情况暨"
+        },
+        {
+          "block_id": "p1_line_5",
+          "page": 1,
+          "bbox": [
+            197.4,
+            181.6099999999999,
+            396.83955000000003,
+            196.6099999999999
+          ],
+          "quote": "权益变动触及 1%整数倍的公告"
+        },
+        {
+          "block_id": "p3_line_17",
+          "page": 3,
+          "bbox": [
+            96.6,
+            312.578,
+            511.8,
+            325.058
+          ],
+          "quote": "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个"
+        },
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "subject_name",
+      "status": "supported",
+      "reason": "表格中明确列出朱红娟为增持主体。",
+      "source_refs": [
+        "B0029"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_24_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            705.04,
+            199.80000000000004,
+            729.09
+          ],
+          "quote": "朱红娟"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "subject_role",
+      "status": "supported",
+      "reason": "朱红娟作为增持方，表格中增持股数表明其增持行为。",
+      "source_refs": [
+        "B0029",
+        "B0030",
+        "B0031"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_24_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            705.04,
+            199.80000000000004,
+            729.09
+          ],
+          "quote": "朱红娟"
+        },
+        {
+          "block_id": "p2_table_1_row_24_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            705.04,
+            302.25,
+            729.09
+          ],
+          "quote": "62,600"
+        },
+        {
+          "block_id": "p2_table_1_row_24_cell_5",
+          "page": 2,
+          "bbox": [
+            360.55,
+            705.04,
+            452.35,
+            729.09
+          ],
+          "quote": "62,600"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "direction",
+      "status": "supported",
+      "reason": "增持股数为正数，且公告为增持计划，方向为增加。",
+      "source_refs": [
+        "B0030",
+        "B0031"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_24_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            705.04,
+            302.25,
+            729.09
+          ],
+          "quote": "62,600"
+        },
+        {
+          "block_id": "p2_table_1_row_24_cell_5",
+          "page": 2,
+          "bbox": [
+            360.55,
+            705.04,
+            452.35,
+            729.09
+          ],
+          "quote": "62,600"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "change_method",
+      "status": "supported",
+      "reason": "公告中明确增持方式为集中竞价、大宗交易等方式。",
+      "source_refs": [
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "shares",
+      "status": "supported",
+      "reason": "表格中朱红娟的增持股数为62,600股，单位列为股。",
+      "source_refs": [
+        "B0030",
+        "B0022",
+        "B0029"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_24_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            705.04,
+            302.25,
+            729.09
+          ],
+          "quote": "62,600"
+        },
+        {
+          "block_id": "p2_table_1_row_11_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            314.99,
+            339.15,
+            346.69
+          ],
+          "quote": "增持股数（股）"
+        },
+        {
+          "block_id": "p2_table_1_row_24_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            705.04,
+            199.80000000000004,
+            729.09
+          ],
+          "quote": "朱红娟"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "shares_raw",
+      "status": "supported",
+      "reason": "原文引文为'62,600'，逐字引用。",
+      "source_refs": [
+        "B0030"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_24_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            705.04,
+            302.25,
+            729.09
+          ],
+          "quote": "62,600"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "change_ratio",
+      "status": "null_supported",
+      "reason": "表格中未列出朱红娟的增持比例，仅有增持股数，故无法获取比例。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "ratio_denominator",
+      "status": "null_supported",
+      "reason": "未披露本次增持比例，无法确定分母。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "date_raw",
+      "status": "supported",
+      "reason": "公告中明确增持计划自2026年4月17日起6个月内，为条件日期。",
+      "source_refs": [
+        "B0051",
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_17",
+          "page": 3,
+          "bbox": [
+            96.6,
+            312.578,
+            511.8,
+            325.058
+          ],
+          "quote": "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个"
+        },
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "date_start",
+      "status": "null_supported",
+      "reason": "计划实施期限为条件日期，未披露实际交易起止日，故不设标准日期。",
+      "source_refs": [
+        "B0051",
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_17",
+          "page": 3,
+          "bbox": [
+            96.6,
+            312.578,
+            511.8,
+            325.058
+          ],
+          "quote": "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个"
+        },
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "date_end",
+      "status": "null_supported",
+      "reason": "计划实施期限为条件日期，未披露实际交易起止日，故不设标准日期。",
+      "source_refs": [
+        "B0051",
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_17",
+          "page": 3,
+          "bbox": [
+            96.6,
+            312.578,
+            511.8,
+            325.058
+          ],
+          "quote": "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个"
+        },
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "date_kind",
+      "status": "supported",
+      "reason": "日期为计划实施期限，属于条件日期。",
+      "source_refs": [
+        "B0051",
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_17",
+          "page": 3,
+          "bbox": [
+            96.6,
+            312.578,
+            511.8,
+            325.058
+          ],
+          "quote": "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个"
+        },
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "price",
+      "status": "null_supported",
+      "reason": "公告未披露本次增持的成交价格。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "amount",
+      "status": "null_supported",
+      "reason": "公告未披露本次增持的成交金额。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "currency",
+      "status": "supported",
+      "reason": "公告中增持金额以人民币亿元为单位，货币为人民币。",
+      "source_refs": [
+        "B0053"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_19",
+          "page": 3,
+          "bbox": [
+            249.48,
+            345.098,
+            517.8,
+            357.098
+          ],
+          "quote": "股份，本次合计增持金额不低于人民币 9.80 亿元，"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "holding_before",
+      "status": "supported",
+      "reason": "表格中朱红娟的增持股数为62,600股，同时变动前持股数也为62,600股，可能为增持前持股数。",
+      "source_refs": [
+        "B0030",
+        "B0029"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_24_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            705.04,
+            302.25,
+            729.09
+          ],
+          "quote": "62,600"
+        },
+        {
+          "block_id": "p2_table_1_row_24_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            705.04,
+            199.80000000000004,
+            729.09
+          ],
+          "quote": "朱红娟"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "holding_after",
+      "status": "supported",
+      "reason": "表格中朱红娟的变动后持股数为62,600股，与增持股数相同，可能为增持后持股数。",
+      "source_refs": [
+        "B0031",
+        "B0029"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_24_cell_5",
+          "page": 2,
+          "bbox": [
+            360.55,
+            705.04,
+            452.35,
+            729.09
+          ],
+          "quote": "62,600"
+        },
+        {
+          "block_id": "p2_table_1_row_24_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            705.04,
+            199.80000000000004,
+            729.09
+          ],
+          "quote": "朱红娟"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "holding_ratio_before",
+      "status": "null_supported",
+      "reason": "公告未披露朱红娟本次变动前的持股比例，表格中仅有增持股数，无变动前持股比例列。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "holding_ratio_after",
+      "status": "null_supported",
+      "reason": "公告未披露朱红娟本次变动后的持股比例，表格中仅有增持股数，无变动后持股比例列。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "event_status",
+      "status": "supported",
+      "reason": "公告为增持计划进展情况，计划仍在实施期限内，状态为进行中。",
+      "source_refs": [
+        "B0051",
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_17",
+          "page": 3,
+          "bbox": [
+            96.6,
+            312.578,
+            511.8,
+            325.058
+          ],
+          "quote": "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个"
+        },
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "field": "counterparty",
+      "status": "null_supported",
+      "reason": "公开市场增持，未披露交易对手方。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "event_type",
+      "status": "supported",
+      "reason": "公告标题及正文明确为增持公司股份计划，表格中朱敏娟的增持股数表明为增持事件。",
+      "source_refs": [
+        "B0004",
+        "B0005",
+        "B0051",
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_4",
+          "page": 1,
+          "bbox": [
+            93.84,
+            156.64999999999998,
+            500.3941500000001,
+            171.64999999999998
+          ],
+          "quote": "关于控股股东及其一致行动人增持公司股份计划的进展情况暨"
+        },
+        {
+          "block_id": "p1_line_5",
+          "page": 1,
+          "bbox": [
+            197.4,
+            181.6099999999999,
+            396.83955000000003,
+            196.6099999999999
+          ],
+          "quote": "权益变动触及 1%整数倍的公告"
+        },
+        {
+          "block_id": "p3_line_17",
+          "page": 3,
+          "bbox": [
+            96.6,
+            312.578,
+            511.8,
+            325.058
+          ],
+          "quote": "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个"
+        },
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "subject_name",
+      "status": "supported",
+      "reason": "表格中明确列出朱敏娟为增持主体。",
+      "source_refs": [
+        "B0032"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_25_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            729.09,
+            199.80000000000004,
+            753.04
+          ],
+          "quote": "朱敏娟"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "subject_role",
+      "status": "supported",
+      "reason": "朱敏娟作为增持方，表格中增持股数表明其增持行为。",
+      "source_refs": [
+        "B0032",
+        "B0033",
+        "B0034"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_25_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            729.09,
+            199.80000000000004,
+            753.04
+          ],
+          "quote": "朱敏娟"
+        },
+        {
+          "block_id": "p2_table_1_row_25_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            729.09,
+            302.25,
+            753.04
+          ],
+          "quote": "47,500"
+        },
+        {
+          "block_id": "p2_table_1_row_25_cell_5",
+          "page": 2,
+          "bbox": [
+            360.55,
+            729.09,
+            452.35,
+            753.04
+          ],
+          "quote": "47,500"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "direction",
+      "status": "supported",
+      "reason": "增持股数为正数，且公告为增持计划，方向为增加。",
+      "source_refs": [
+        "B0033",
+        "B0034"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_25_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            729.09,
+            302.25,
+            753.04
+          ],
+          "quote": "47,500"
+        },
+        {
+          "block_id": "p2_table_1_row_25_cell_5",
+          "page": 2,
+          "bbox": [
+            360.55,
+            729.09,
+            452.35,
+            753.04
+          ],
+          "quote": "47,500"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "change_method",
+      "status": "supported",
+      "reason": "公告中明确增持方式为集中竞价、大宗交易等方式。",
+      "source_refs": [
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "shares",
+      "status": "supported",
+      "reason": "表格中朱敏娟的增持股数为47,500股，单位列为股。",
+      "source_refs": [
+        "B0033",
+        "B0022",
+        "B0032"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_25_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            729.09,
+            302.25,
+            753.04
+          ],
+          "quote": "47,500"
+        },
+        {
+          "block_id": "p2_table_1_row_11_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            314.99,
+            339.15,
+            346.69
+          ],
+          "quote": "增持股数（股）"
+        },
+        {
+          "block_id": "p2_table_1_row_25_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            729.09,
+            199.80000000000004,
+            753.04
+          ],
+          "quote": "朱敏娟"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "shares_raw",
+      "status": "supported",
+      "reason": "原文引文为'47,500'，逐字引用。",
+      "source_refs": [
+        "B0033"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_25_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            729.09,
+            302.25,
+            753.04
+          ],
+          "quote": "47,500"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "change_ratio",
+      "status": "null_supported",
+      "reason": "表格中未列出朱敏娟的增持比例，仅有增持股数，故无法获取比例。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "ratio_denominator",
+      "status": "null_supported",
+      "reason": "未披露本次增持比例，无法确定分母。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "date_raw",
+      "status": "supported",
+      "reason": "公告中明确增持计划自2026年4月17日起6个月内，为条件日期。",
+      "source_refs": [
+        "B0051",
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_17",
+          "page": 3,
+          "bbox": [
+            96.6,
+            312.578,
+            511.8,
+            325.058
+          ],
+          "quote": "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个"
+        },
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "date_start",
+      "status": "null_supported",
+      "reason": "计划实施期限为条件日期，未披露实际交易起止日，故不设标准日期。",
+      "source_refs": [
+        "B0051",
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_17",
+          "page": 3,
+          "bbox": [
+            96.6,
+            312.578,
+            511.8,
+            325.058
+          ],
+          "quote": "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个"
+        },
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "date_end",
+      "status": "null_supported",
+      "reason": "计划实施期限为条件日期，未披露实际交易起止日，故不设标准日期。",
+      "source_refs": [
+        "B0051",
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_17",
+          "page": 3,
+          "bbox": [
+            96.6,
+            312.578,
+            511.8,
+            325.058
+          ],
+          "quote": "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个"
+        },
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "date_kind",
+      "status": "supported",
+      "reason": "日期为计划实施期限，属于条件日期。",
+      "source_refs": [
+        "B0051",
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_17",
+          "page": 3,
+          "bbox": [
+            96.6,
+            312.578,
+            511.8,
+            325.058
+          ],
+          "quote": "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个"
+        },
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "price",
+      "status": "null_supported",
+      "reason": "公告未披露本次增持的成交价格。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "amount",
+      "status": "null_supported",
+      "reason": "公告未披露本次增持的成交金额。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "currency",
+      "status": "supported",
+      "reason": "公告中增持金额以人民币亿元为单位，货币为人民币。",
+      "source_refs": [
+        "B0053"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_19",
+          "page": 3,
+          "bbox": [
+            249.48,
+            345.098,
+            517.8,
+            357.098
+          ],
+          "quote": "股份，本次合计增持金额不低于人民币 9.80 亿元，"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "holding_before",
+      "status": "supported",
+      "reason": "表格中朱敏娟的增持股数为47,500股，同时变动前持股数也为47,500股，可能为增持前持股数。",
+      "source_refs": [
+        "B0033",
+        "B0032"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_25_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            729.09,
+            302.25,
+            753.04
+          ],
+          "quote": "47,500"
+        },
+        {
+          "block_id": "p2_table_1_row_25_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            729.09,
+            199.80000000000004,
+            753.04
+          ],
+          "quote": "朱敏娟"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "holding_after",
+      "status": "supported",
+      "reason": "表格中朱敏娟的变动后持股数为47,500股，与增持股数相同，可能为增持后持股数。",
+      "source_refs": [
+        "B0034",
+        "B0032"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_25_cell_5",
+          "page": 2,
+          "bbox": [
+            360.55,
+            729.09,
+            452.35,
+            753.04
+          ],
+          "quote": "47,500"
+        },
+        {
+          "block_id": "p2_table_1_row_25_cell_1",
+          "page": 2,
+          "bbox": [
+            91.2,
+            729.09,
+            199.80000000000004,
+            753.04
+          ],
+          "quote": "朱敏娟"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "holding_ratio_before",
+      "status": "null_supported",
+      "reason": "公告未披露朱敏娟本次变动前的持股比例，表格中仅有增持股数，无变动前持股比例列。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "holding_ratio_after",
+      "status": "null_supported",
+      "reason": "公告未披露朱敏娟本次变动后的持股比例，表格中仅有增持股数，无变动后持股比例列。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "event_status",
+      "status": "supported",
+      "reason": "公告为增持计划进展情况，计划仍在实施期限内，状态为进行中。",
+      "source_refs": [
+        "B0051",
+        "B0052"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p3_line_17",
+          "page": 3,
+          "bbox": [
+            96.6,
+            312.578,
+            511.8,
+            325.058
+          ],
+          "quote": "出的承诺、意向、计划 致行动人盛虹苏州计划自 2026 年 4 月 17 日起 6 个"
+        },
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            249.48,
+            329.01800000000003,
+            511.8,
+            341.01800000000003
+          ],
+          "quote": "月内，以集中竞价、大宗交易等方式增持公司 A 股"
+        }
+      ]
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "field": "counterparty",
+      "status": "null_supported",
+      "reason": "公开市场增持，未披露交易对手方。",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    }
+  ],
+  "field_status_counts": {
+    "supported": 75,
+    "null_supported": 35
+  },
+  "coverage_findings": [
+    {
+      "kind": "ambiguous_scope",
+      "reason": "公告中合计增持股数63,615,738股为盛虹科技和盛虹苏州联合增持，但未分别披露各自增持股数，导致无法为每个主体分配具体股数。",
+      "source_refs": [
+        "B0019",
+        "B0020",
+        "B0094"
+      ],
+      "evidence": [
+        {
+          "block_id": "p1_line_19",
+          "page": 1,
+          "bbox": [
+            89.88,
+            547.778,
+            504.59145000000007,
+            559.778
+          ],
+          "quote": "4 月 17 日至 2026 年 5 月 28 日通过深圳证券交易所以集中竞价交易方式合计增"
+        },
+        {
+          "block_id": "p1_line_20",
+          "page": 1,
+          "bbox": [
+            89.88,
+            569.7370000000001,
+            504.6,
+            581.7370000000001
+          ],
+          "quote": "持公司股份 63,615,738 股，占公司总股本（以 2026 年 5 月 28 日公司总股本"
+        },
+        {
+          "block_id": "p2_table_1_row_12_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            346.69,
+            339.15,
+            370.74
+          ],
+          "quote": "63,615,738"
+        }
+      ],
+      "disposition": "unresolved",
+      "disposition_reason": "尚无充分反证，保留原模型提示和源约束错误。"
+    },
+    {
+      "kind": "scope_error",
+      "reason": "表格中盛虹石化、博虹实业等一致行动人本次变动前后持股数未变化，不应作为本次增持事件的主体。",
+      "source_refs": [
+        "B0117",
+        "B0119",
+        "B0127",
+        "B0129"
+      ],
+      "evidence": [
+        {
+          "block_id": "p2_table_1_row_20_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            608.84,
+            302.25,
+            632.89
+          ],
+          "quote": "1,118,692,575"
+        },
+        {
+          "block_id": "p2_table_1_row_20_cell_5",
+          "page": 2,
+          "bbox": [
+            360.55,
+            608.84,
+            452.35,
+            632.89
+          ],
+          "quote": "1,118,692,575"
+        },
+        {
+          "block_id": "p2_table_1_row_22_cell_2",
+          "page": 2,
+          "bbox": [
+            199.80000000000004,
+            656.94,
+            302.25,
+            680.99
+          ],
+          "quote": "59,123,847"
+        },
+        {
+          "block_id": "p2_table_1_row_22_cell_5",
+          "page": 2,
+          "bbox": [
+            360.55,
+            656.94,
+            452.35,
+            680.99
+          ],
+          "quote": "59,123,847"
+        }
+      ],
+      "disposition": "unresolved",
+      "disposition_reason": "尚无充分反证，保留原模型提示和源约束错误。"
+    },
+    {
+      "kind": "ambiguous_scope",
+      "reason": "表格中盛虹苏州、博虹实业的增持情况未在候选事件中体现，但公告标题为控股股东及其一致行动人，可能遗漏了主要增持方的事件。",
+      "source_refs": [
+        "B0015",
+        "B0016"
+      ],
+      "evidence": [
+        {
+          "block_id": "p2_line_35",
+          "page": 2,
+          "bbox": [
+            124.44,
+            639.7048,
+            497.82500000000005,
+            650.1548
+          ],
+          "quote": "盛虹苏州 462,897,123 7.00% 478,348,123 7.24%"
+        },
+        {
+          "block_id": "p2_line_36",
+          "page": 2,
+          "bbox": [
+            124.44,
+            663.7048,
+            497.70320000000004,
+            674.1548
+          ],
+          "quote": "博虹实业 59,123,847 0.89% 59,123,847 0.89%"
+        }
+      ],
+      "disposition": "unresolved",
+      "disposition_reason": "尚无充分反证，保留原模型提示和源约束错误。"
+    }
+  ],
+  "scope_reviews": [
+    "supported",
+    "supported"
+  ],
+  "review_protocol_repairs": [],
+  "patches": [],
+  "unresolved": [
+    {
+      "coverage_finding": {
+        "kind": "ambiguous_scope",
+        "reason": "公告中合计增持股数63,615,738股为盛虹科技和盛虹苏州联合增持，但未分别披露各自增持股数，导致无法为每个主体分配具体股数。",
+        "source_refs": [
+          "B0019",
+          "B0020",
+          "B0094"
+        ],
+        "evidence": [
+          {
+            "block_id": "p1_line_19",
+            "page": 1,
+            "bbox": [
+              89.88,
+              547.778,
+              504.59145000000007,
+              559.778
+            ],
+            "quote": "4 月 17 日至 2026 年 5 月 28 日通过深圳证券交易所以集中竞价交易方式合计增"
+          },
+          {
+            "block_id": "p1_line_20",
+            "page": 1,
+            "bbox": [
+              89.88,
+              569.7370000000001,
+              504.6,
+              581.7370000000001
+            ],
+            "quote": "持公司股份 63,615,738 股，占公司总股本（以 2026 年 5 月 28 日公司总股本"
+          },
+          {
+            "block_id": "p2_table_1_row_12_cell_2",
+            "page": 2,
+            "bbox": [
+              199.80000000000004,
+              346.69,
+              339.15,
+              370.74
+            ],
+            "quote": "63,615,738"
+          }
+        ],
+        "disposition": "unresolved",
+        "disposition_reason": "尚无充分反证，保留原模型提示和源约束错误。"
+      }
+    },
+    {
+      "coverage_finding": {
+        "kind": "scope_error",
+        "reason": "表格中盛虹石化、博虹实业等一致行动人本次变动前后持股数未变化，不应作为本次增持事件的主体。",
+        "source_refs": [
+          "B0117",
+          "B0119",
+          "B0127",
+          "B0129"
+        ],
+        "evidence": [
+          {
+            "block_id": "p2_table_1_row_20_cell_2",
+            "page": 2,
+            "bbox": [
+              199.80000000000004,
+              608.84,
+              302.25,
+              632.89
+            ],
+            "quote": "1,118,692,575"
+          },
+          {
+            "block_id": "p2_table_1_row_20_cell_5",
+            "page": 2,
+            "bbox": [
+              360.55,
+              608.84,
+              452.35,
+              632.89
+            ],
+            "quote": "1,118,692,575"
+          },
+          {
+            "block_id": "p2_table_1_row_22_cell_2",
+            "page": 2,
+            "bbox": [
+              199.80000000000004,
+              656.94,
+              302.25,
+              680.99
+            ],
+            "quote": "59,123,847"
+          },
+          {
+            "block_id": "p2_table_1_row_22_cell_5",
+            "page": 2,
+            "bbox": [
+              360.55,
+              656.94,
+              452.35,
+              680.99
+            ],
+            "quote": "59,123,847"
+          }
+        ],
+        "disposition": "unresolved",
+        "disposition_reason": "尚无充分反证，保留原模型提示和源约束错误。"
+      }
+    },
+    {
+      "coverage_finding": {
+        "kind": "ambiguous_scope",
+        "reason": "表格中盛虹苏州、博虹实业的增持情况未在候选事件中体现，但公告标题为控股股东及其一致行动人，可能遗漏了主要增持方的事件。",
+        "source_refs": [
+          "B0015",
+          "B0016"
+        ],
+        "evidence": [
+          {
+            "block_id": "p2_line_35",
+            "page": 2,
+            "bbox": [
+              124.44,
+              639.7048,
+              497.82500000000005,
+              650.1548
+            ],
+            "quote": "盛虹苏州 462,897,123 7.00% 478,348,123 7.24%"
+          },
+          {
+            "block_id": "p2_line_36",
+            "page": 2,
+            "bbox": [
+              124.44,
+              663.7048,
+              497.70320000000004,
+              674.1548
+            ],
+            "quote": "博虹实业 59,123,847 0.89% 59,123,847 0.89%"
+          }
+        ],
+        "disposition": "unresolved",
+        "disposition_reason": "尚无充分反证，保留原模型提示和源约束错误。"
+      }
+    }
+  ],
+  "failed_parts": [],
+  "source_trace": [
+    {
+      "record_id": "part1-equity-000301-2026-043-001",
+      "transaction_anchor": "p2_table_1_row_12_cell_2",
+      "evidence_method": "仅展开模型所选区块；不补造缺失引用",
+      "business_values_unchanged": true,
+      "part": 1,
+      "source_record_id": "equity-000301-2026-043-001"
+    },
+    {
+      "record_id": "part1-equity-000301-2026-043-002",
+      "transaction_anchor": "p2_table_1_row_21_cell_5",
+      "evidence_method": "仅展开模型所选区块；不补造缺失引用",
+      "business_values_unchanged": true,
+      "part": 1,
+      "source_record_id": "equity-000301-2026-043-002"
+    },
+    {
+      "record_id": "part2-equity-0001",
+      "transaction_anchor": "p2_table_1_row_23_cell_1",
+      "evidence_method": "仅展开模型所选区块；不补造缺失引用",
+      "business_values_unchanged": true,
+      "part": 2,
+      "source_record_id": "equity-0001"
+    },
+    {
+      "record_id": "part2-equity-0002",
+      "transaction_anchor": "p2_table_1_row_24_cell_1",
+      "evidence_method": "仅展开模型所选区块；不补造缺失引用",
+      "business_values_unchanged": true,
+      "part": 2,
+      "source_record_id": "equity-0002"
+    },
+    {
+      "record_id": "part2-equity-0003",
+      "transaction_anchor": "p2_table_1_row_25_cell_1",
+      "evidence_method": "仅展开模型所选区块；不补造缺失引用",
+      "business_values_unchanged": true,
+      "part": 2,
+      "source_record_id": "equity-0003"
+    }
+  ],
+  "human_review": false,
+  "independent_accuracy": false,
+  "conclusion": "核验110字段；源约束错误11项，未解决业务提示3项，核验失败0块。仍未通过完整自动质量验收，不能推广为成功。"
+}

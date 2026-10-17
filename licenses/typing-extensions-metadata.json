@@ -1,0 +1,15 @@
+{
+  "Name": "typing_extensions",
+  "Version": "4.16.0",
+  "License": null,
+  "License-Expression": "PSF-2.0",
+  "Home-page": null,
+  "source_urls": [
+    "Bug Tracker, https://github.com/python/typing_extensions/issues",
+    "Changes, https://github.com/python/typing_extensions/blob/main/CHANGELOG.md",
+    "Documentation, https://typing-extensions.readthedocs.io/",
+    "Home, https://github.com/python/typing_extensions",
+    "Q & A, https://github.com/python/typing/discussions",
+    "Repository, https://github.com/python/typing_extensions"
+  ]
+}

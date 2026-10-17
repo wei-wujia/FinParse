@@ -1,0 +1,1048 @@
+{
+  "type": "object",
+  "properties": {
+    "scope_label": {
+      "type": "string",
+      "enum": [
+        "目标公告",
+        "相关但非目标公告",
+        "待复核"
+      ]
+    },
+    "scope_reason": {
+      "type": "string"
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "event_type": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "候选中标",
+              "正式中标",
+              "入围",
+              "中选",
+              "合同签订",
+              "中标更正",
+              null
+            ]
+          },
+          "project_name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "tenderer": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "winning_entity": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "event_status": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "候选",
+              "已中标",
+              "入围",
+              "已签约",
+              "更正",
+              "待复核",
+              null
+            ]
+          },
+          "amount": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "currency": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "CNY",
+              "USD",
+              "EUR",
+              "HKD",
+              "其他",
+              null
+            ]
+          },
+          "amount_scope": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "项目总额",
+              "联合体总额",
+              "公司份额",
+              "标段金额",
+              "合同金额",
+              "待复核",
+              null
+            ]
+          },
+          "amount_raw": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "company_amount": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "company_amount_raw": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "consortium_members": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "consortium_share_ratio": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 1
+          },
+          "announcement_date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "notification_date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "duration_raw": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "project_identifier": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "conditions_raw": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "record_id": {
+            "type": "string"
+          },
+          "null_reasons": {
+            "type": "object",
+            "properties": {
+              "event_type": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "project_name": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "tenderer": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "winning_entity": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "event_status": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "amount": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "currency": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "amount_scope": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "amount_raw": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "company_amount": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "company_amount_raw": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "consortium_members": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "consortium_share_ratio": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "announcement_date": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "notification_date": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "duration_raw": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "project_identifier": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "conditions_raw": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "event_type",
+              "project_name",
+              "tenderer",
+              "winning_entity",
+              "event_status",
+              "amount",
+              "currency",
+              "amount_scope",
+              "amount_raw",
+              "company_amount",
+              "company_amount_raw",
+              "consortium_members",
+              "consortium_share_ratio",
+              "announcement_date",
+              "notification_date",
+              "duration_raw",
+              "project_identifier",
+              "conditions_raw"
+            ],
+            "additionalProperties": false
+          },
+          "evidence": {
+            "type": "object",
+            "properties": {
+              "event_type": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "project_name": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "tenderer": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "winning_entity": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "event_status": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "amount": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "currency": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "amount_scope": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "amount_raw": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "company_amount": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "company_amount_raw": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "consortium_members": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "consortium_share_ratio": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "announcement_date": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "notification_date": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "duration_raw": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "project_identifier": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "conditions_raw": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "event_type",
+              "project_name",
+              "tenderer",
+              "winning_entity",
+              "event_status",
+              "amount",
+              "currency",
+              "amount_scope",
+              "amount_raw",
+              "company_amount",
+              "company_amount_raw",
+              "consortium_members",
+              "consortium_share_ratio",
+              "announcement_date",
+              "notification_date",
+              "duration_raw",
+              "project_identifier",
+              "conditions_raw"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "event_type",
+          "project_name",
+          "tenderer",
+          "winning_entity",
+          "event_status",
+          "amount",
+          "currency",
+          "amount_scope",
+          "amount_raw",
+          "company_amount",
+          "company_amount_raw",
+          "consortium_members",
+          "consortium_share_ratio",
+          "announcement_date",
+          "notification_date",
+          "duration_raw",
+          "project_identifier",
+          "conditions_raw",
+          "record_id",
+          "null_reasons",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "scope_label",
+    "scope_reason",
+    "events"
+  ],
+  "additionalProperties": false
+}

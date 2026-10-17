@@ -1,0 +1,2074 @@
+/* 布局与基础 */
+:root {
+  --font-body: 14px;
+  --font-table: 13px;
+  --font-help: 12px;
+  --ink: #18354d;
+  --muted: #52677b;
+  --line: #dce4ed;
+  --primary: #245d98;
+  --primary-dark: #174d85;
+  --nav: #112e43;
+  --canvas: #f4f6fa;
+}
+
+/* 布局与基础 */
+body {
+  font-size: var(--font-body);
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+/* 审阅 */
+small, .muted, .help-text, .mode-help, .source-tag, .candidate-label, .result-notice, .null-reason, .null-value, .evidence-missing, .evidence-error, .eyebrow, .nav-caption, .sidebar-version, .topbar-right, .topbar-crumb, .boundary-strip, .run-subtitle, .date-cell, .job-id, .job-message, .job-card details, .job-item, .job-item-details small, .issue-card p, .issue-card details, .original-footer, .zoom-tools, .quality-metric-panel > details, pre {
+  line-height: 1.5;
+  color: var(--muted);
+  font-size: var(--font-help) !important;
+}
+
+/* 布局与基础 */
+.nav-caption {
+  color: rgb(168, 192, 211);
+}
+
+/* 布局与基础 */
+.sidebar nav a {
+  color: rgb(200, 216, 230);
+}
+
+/* 布局与基础 */
+.sidebar nav a.active {
+  color: rgb(255, 255, 255);
+}
+
+/* 审阅 */
+.button, .text-button, .control-label, .review-controls label, .event-bar, .page-jump, .compare-bar, .evidence-title, .table-footer, .pagination, .selection-summary, .upload-file, .review-mobile-tabs button {
+  font-size: var(--font-help) !important;
+  color: var(--muted);
+}
+
+/* 上传分类：默认自动识别，人工更正在同一入口完成。 */
+.upload-notices {
+  display: grid;
+  gap: 8px;
+  grid-column: 1;
+  max-height: 240px;
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+}
+.upload-notices:not(:empty) { margin: 10px 0 14px; }
+.upload-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  padding: 9px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: var(--font-help);
+  line-height: 1.65;
+  color: var(--muted);
+}
+.upload-notice.success {
+  color: #245a37;
+  background: #eff8f1;
+  border-color: #9bc8a9;
+}
+.upload-notice.warning {
+  color: #785108;
+  background: #fff8e6;
+  border-color: #e7b957;
+}
+.notice-symbol { flex: 0 0 auto; line-height: 1.65; }
+.notice-content { min-width: 0; }
+.notice-phrase { display: inline-block; white-space: nowrap; }
+.notice-file-name { display: block; margin-bottom: 3px; color: inherit; }
+.upload-notice .notice-file-name { color: inherit; }
+.classification-source { display: block; margin-top: 4px; color: var(--muted); font-size: var(--font-help); }
+.type-editor { margin-top: 5px; min-width: 0; font-size: var(--font-help); }
+.type-editor summary { cursor: pointer; color: var(--primary-dark); }
+.type-editor select { display: block; width: 100%; min-width: 0; max-width: 150px; margin-top: 6px; }
+.upload-file { flex-wrap: wrap; }
+.upload-file > select, .upload-file > .type-editor { flex: 1 1 100%; max-width: 100%; }
+.upload-file > select { min-width: 0; width: 100%; }
+.type-editor .text-button { margin-top: 5px; }
+
+/* 表格与操作 */
+.button {
+  min-height: 36px;
+}
+
+/* 布局与基础 */
+.primary {
+  color: rgb(255, 255, 255) !important;
+}
+
+/* 表格与操作 */
+.text-button, a {
+  color: var(--primary);
+}
+
+/* 表格与操作 */
+.button:disabled {
+  opacity: 1;
+  background: rgb(232, 237, 243);
+  border-color: rgb(215, 224, 233);
+}
+
+/* 表格与操作 */
+.icon-button {
+  min-width: 30px;
+  min-height: 30px;
+  color: rgb(62, 93, 121);
+}
+
+/* 审阅 */
+table, .fields-table, .fields-table td:first-child, .fields-table th, .doc-title, .job-title, .issue-heading h3 {
+  font-size: var(--font-table) !important;
+}
+
+/* 布局与基础 */
+.doc-meta, .doc-meta strong {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* 审阅 */
+.fields-table td:first-child {
+  color: rgb(77, 97, 117);
+}
+
+/* 布局与基础 */
+.null-value, .null-reason {
+  color: rgb(89, 107, 123);
+}
+
+/* 审阅 */
+.fields-table th {
+  color: rgb(75, 97, 116);
+}
+
+/* 表格与操作 */
+.badge {
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* 表格与操作 */
+.badge.neutral {
+  color: rgb(80, 99, 119);
+}
+
+/* 表格与操作 */
+.badge.blue {
+  color: rgb(39, 87, 140);
+}
+
+/* 表格与操作 */
+.badge.green {
+  color: rgb(40, 99, 67);
+}
+
+/* 表格与操作 */
+.badge.orange {
+  color: rgb(128, 85, 27);
+}
+
+/* 表格与操作 */
+.badge.red {
+  color: rgb(146, 60, 55);
+}
+
+/* 表格与操作 */
+.badge.violet {
+  color: rgb(103, 80, 144);
+}
+
+/* 布局与基础 */
+.source-tag.real {
+  color: rgb(40, 99, 67);
+}
+
+/* 布局与基础 */
+.source-tag.mock {
+  color: rgb(103, 80, 144);
+}
+
+/* 审阅 */
+.result-notice.error, .job-item-error, .evidence-error {
+  color: rgb(146, 60, 55) !important;
+}
+
+/* 布局与基础 */
+main {
+  padding: 20px 24px;
+}
+
+/* 布局与基础 */
+.topbar {
+  height: 60px;
+  padding-inline: 24px;
+}
+
+/* 审阅 */
+.page-heading p {
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 5px;
+}
+
+/* 布局与基础 */
+h1 {
+  font-size: 25px;
+}
+
+/* 布局与基础 */
+h2 {
+  font-size: 16px;
+}
+
+/* 布局与基础 */
+.eyebrow {
+  letter-spacing: 1px;
+  margin-bottom: 3px;
+}
+
+/* 质量与历史 */
+.metric-grid {
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+/* 质量与历史 */
+.metric {
+  padding: 12px 16px;
+  gap: 12px;
+  min-height: 72px;
+}
+
+/* 质量与历史 */
+.metric strong {
+  display: inline;
+  font-size: 24px;
+  margin-left: 12px;
+}
+
+/* 质量与历史 */
+.metric small {
+  display: none;
+}
+
+/* 质量与历史 */
+.metric-icon {
+  width: 34px;
+  height: 34px;
+}
+
+/* 质量与历史 */
+.metric > div > span {
+  font-size: 13px;
+}
+
+/* 公告处理概览：三个实时统计，以两条竖线分隔。 */
+.toolbar.task-toolbar {
+  display: grid;
+  grid-template-columns: minmax(160px, 1fr) 130px 180px 145px auto;
+}
+.task-toolbar .searchbox { width: 100%; max-width: none; }
+.task-toolbar select { width: 100%; min-width: 0; }
+.task-scope-note { margin: 0; padding: 10px 23px; color: var(--muted); font-size: var(--font-help); border-bottom: 1px solid var(--line); }
+.historical-test-label { grid-column: 1 / -1; margin: 0 0 10px; padding: 8px 12px; border-radius: 6px; background: #fff8e6; color: #785108; font-size: var(--font-help); }
+@media (max-width: 1100px) {
+  .toolbar.task-toolbar { grid-template-columns: minmax(140px, 1fr) 130px 180px; }
+}
+@media (max-width: 600px) {
+  .toolbar.task-toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .task-toolbar .searchbox { grid-column: 1 / -1; }
+}
+
+.toolbar.registry-filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 120px 120px;
+}
+.registry-filters .searchbox { max-width: none; width: 100%; }
+.registry-filters select { width: 100%; min-width: 0; }
+.registry-panel .registry-table table { table-layout: fixed; width: 100%; min-width: 640px; }
+.registry-table th:nth-child(1) { width: 42px; }
+.registry-table th:nth-child(3) { width: 105px; }
+.registry-table th:nth-child(4) { width: 88px; }
+.registry-table th:nth-child(5) { width: 66px; }
+.registry-table .source-tag { white-space: nowrap; }
+.delete-document { color: #a12b31; }
+.delete-col { text-align: center; }
+.audit-filters { flex-wrap: wrap; }
+.audit-filters .searchbox { flex: 1 1 220px; }
+.audit-status { padding: 12px 18px; color: var(--muted); }
+.table-scroll .audit-table { min-width: 760px; width: 100%; table-layout: fixed; }
+.audit-table th:nth-child(1) { width: 170px; }
+.audit-table th:nth-child(2) { width: 95px; }
+.audit-table th:nth-child(4) { width: 120px; }
+.audit-table th:nth-child(5) { width: 90px; }
+.audit-table pre { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 260px; overflow: auto; }
+#auditDetailContent { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 60vh; overflow: auto; }
+#deleteDocumentName { overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .toolbar.registry-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .registry-filters .searchbox { grid-column: 1 / -1; }
+}
+
+.process-stat-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 4px 0 22px;
+  padding: 6px 0;
+  color: var(--ink);
+}
+.process-stat {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  min-width: 0;
+  gap: 12px;
+}
+.process-stat + .process-stat {
+  border-left: 1px solid #bcc9d4;
+}
+.process-stat > span {
+  color: var(--muted);
+  font-size: var(--font-body);
+  white-space: nowrap;
+}
+.process-stat > strong {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 600px) {
+  .process-stat-strip {
+    margin-bottom: 18px;
+  }
+  .process-stat {
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+  .process-stat > span { font-size: var(--font-help); }
+  .process-stat > strong { font-size: 22px; }
+}
+
+/* 处理与任务 */
+.process-grid {
+  grid-template-columns: 260px minmax(0px, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+/* 处理与任务 */
+.upload-panel {
+  padding: 18px;
+}
+
+/* 布局与基础 */
+.dropzone {
+  padding: 22px 12px;
+  margin-block: 12px;
+}
+
+/* 处理与任务 */
+.upload-icon {
+  width: 36px;
+  height: 36px;
+  margin-bottom: 8px;
+}
+
+/* 布局与基础 */
+.dropzone strong {
+  font-size: 14px;
+}
+
+/* 布局与基础 */
+.dropzone > span, .dropzone small {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* 处理与任务 */
+.upload-panel > .help-text {
+  margin-bottom: 0px;
+}
+
+/* 布局与基础 */
+.registry-panel {
+  overflow: visible;
+}
+
+/* 布局与基础 */
+.registry-panel > .panel-title {
+  padding: 16px 18px;
+}
+
+/* 布局与基础 */
+.registry-panel > .toolbar {
+  padding: 12px 18px;
+}
+
+/* 处理与任务 */
+.process-operation {
+  position: sticky;
+  top: 0px;
+  z-index: 12;
+  background: rgb(255, 255, 255);
+  border-block: 1px solid var(--line);
+  box-shadow: rgba(23, 55, 84, 0.03) 0px 3px 8px;
+}
+
+/* 处理与任务 */
+.process-actions {
+  padding: 10px 18px;
+  flex-wrap: wrap;
+  border-top: 0px;
+  background: rgb(255, 255, 255);
+}
+
+/* 布局与基础 */
+.mode-help {
+  margin: 0px;
+  padding: 0px 18px 10px;
+}
+
+/* 布局与基础 */
+.mode-help.real {
+  color: rgb(128, 85, 27);
+}
+
+/* 表格与操作 */
+.registry-table {
+  height: 320px;
+  max-height: 320px;
+}
+
+/* 布局与基础 */
+.run-controls {
+  min-width: 0px;
+  flex-wrap: wrap;
+}
+
+/* 布局与基础 */
+.run-controls select {
+  max-width: 100%;
+  min-width: 0px;
+}
+
+/* 处理与任务 */
+.selection-summary {
+  white-space: normal;
+}
+
+/* 布局与基础 */
+.boundary-strip {
+  padding-top: 12px;
+}
+
+/* 布局与基础 */
+.searchbox {
+  min-width: 0px;
+}
+
+/* 布局与基础 */
+.toolbar {
+  flex-wrap: wrap;
+}
+
+/* 布局与基础 */
+.toolbar select {
+  max-width: 100%;
+}
+
+/* 审阅 */
+.job-card details {
+  margin-top: 10px;
+}
+
+/* 处理与任务 */
+.job-message {
+  margin-block: 6px;
+}
+
+/* 布局与基础 */
+.artifact-label {
+  display: block;
+  font-size: 12px;
+  color: rgb(82, 103, 123);
+  margin-top: 4px;
+}
+
+/* 处理与任务 */
+.job-item-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  flex-shrink: 0;
+}
+
+/* 处理与任务 */
+.job-item .text-button {
+  white-space: normal;
+}
+
+/* 表格与操作 */
+.results-table td {
+  padding-block: 13px;
+}
+
+/* 布局与基础 */
+.results-toolbar .searchbox {
+  min-width: 180px;
+}
+
+/* 布局与基础 */
+.results-toolbar select {
+  min-width: 0px;
+}
+
+/* 质量与历史 */
+.quality-tabs {
+  display: flex;
+  gap: 4px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 16px;
+  overflow: auto;
+}
+
+/* 质量与历史 */
+.quality-tabs button {
+  border: 0px;
+  background: transparent;
+  padding: 10px 16px;
+  font: inherit;
+  color: var(--muted);
+  white-space: nowrap;
+  min-height: 40px;
+}
+
+/* 质量与历史 */
+.quality-tabs button[aria-selected="true"] {
+  color: var(--primary);
+  box-shadow: inset 0 -3px var(--primary);
+  font-weight: 600;
+}
+
+/* 质量与历史 */
+.quality-section[hidden] {
+  display: none !important;
+}
+
+/* 质量与历史 */
+.quality-summary {
+  margin-bottom: 16px;
+}
+
+/* 质量与历史 */
+.quality-summary .panel {
+  padding: 16px;
+}
+
+/* 质量与历史 */
+.quality-summary .panel p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* 质量与历史 */
+.quality-stat span, .quality-stat small {
+  color: var(--muted);
+}
+
+/* 质量与历史 */
+.quality-metric-panel h2 {
+  font-size: 17px;
+}
+
+/* 质量与历史 */
+.quality-scope {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 8px 12px;
+  background: rgb(238, 243, 248);
+  border-radius: 6px;
+  font-size: 12px;
+  color: rgb(64, 89, 113);
+}
+
+/* 质量与历史 */
+.quality-warning {
+  color: rgb(128, 85, 27);
+}
+
+/* 质量与历史 */
+.quality-table-scroll td, .quality-table-scroll th {
+  font-size: 13px;
+}
+
+/* 审阅 */
+.quality-detail > summary {
+  font-size: 14px;
+}
+
+/* 布局与基础 */
+.issue-card {
+  padding-block: 15px;
+}
+
+/* 布局与基础 */
+.history-records > summary {
+  cursor: pointer;
+  font-size: 14px;
+  padding: 16px;
+}
+
+/* 布局与基础 */
+.history-records > div {
+  padding: 0px 16px 16px;
+}
+
+/* 质量与历史 */
+#closurePanel {
+  padding: 18px;
+}
+
+/* 质量与历史 */
+#closurePanel h2 {
+  margin-bottom: 8px;
+}
+
+/* 质量与历史 */
+#closurePanel p {
+  font-size: 13px;
+}
+
+/* 质量与历史 */
+.quality-current-stress {
+  border-left: 3px solid rgb(100, 138, 177);
+}
+
+/* 质量与历史 */
+.quality-empty {
+  padding: 20px;
+  color: var(--muted);
+}
+
+/* 审阅 */
+.review-summary {
+  position: static;
+  padding: 0px;
+  background: transparent;
+}
+
+/* 审阅 */
+.review-header {
+  gap: 12px;
+  align-items: flex-start;
+}
+
+/* 布局与基础 */
+.document-heading {
+  flex: 1 1 0%;
+  min-width: 0px;
+}
+
+/* 布局与基础 */
+.document-heading h1 {
+  font-size: 18px;
+  line-height: 1.4;
+  margin: 4px 0px;
+  max-width: 100%;
+  -webkit-line-clamp: 2;
+}
+
+/* 布局与基础 */
+.document-heading h1.expanded {
+  -webkit-line-clamp: unset;
+}
+
+/* 布局与基础 */
+.title-toggle {
+  padding: 0px;
+  border: 0px;
+  background: transparent;
+  font-size: 12px;
+  color: var(--primary);
+  cursor: pointer;
+}
+
+/* 布局与基础 */
+.document-heading p {
+  margin: 0px;
+}
+
+/* 表格与操作 */
+.export-actions .button {
+  padding: 6px 10px;
+  min-height: 32px;
+}
+
+/* 审阅 */
+.review-controls {
+  padding: 8px 12px;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+
+/* 审阅 */
+.review-controls label {
+  flex-direction: row;
+  align-items: center;
+  min-width: 0px;
+  gap: 6px;
+}
+
+/* 审阅 */
+.review-controls label:first-child {
+  min-width: 0px;
+  max-width: none;
+  flex: 1 1 0%;
+}
+
+/* 审阅 */
+.review-controls label:nth-child(2) {
+  flex: 0 1 190px;
+}
+
+/* 审阅 */
+.review-controls select {
+  height: 32px;
+  min-width: 0px;
+  font-size: 12px;
+}
+
+/* 审阅 */
+.review-controls .button {
+  height: 32px;
+  min-height: 32px;
+}
+
+/* 审阅 */
+.review-controls .text-button {
+  white-space: nowrap;
+  margin-left: 0px;
+}
+
+/* 布局与基础 */
+.result-notice {
+  padding: 5px 0px;
+  min-height: 0px;
+  margin: 0px;
+}
+
+/* 审阅 */
+.review-statusline {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  padding: 6px 0px;
+}
+
+/* 审阅 */
+.review-statusline .badge {
+  font-size: 12px;
+}
+
+/* 审阅 */
+.review-checks {
+  border: 1px solid var(--line);
+  background: rgb(255, 255, 255);
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+/* 审阅 */
+.review-checks > summary {
+  padding: 6px 10px;
+  color: rgb(64, 89, 113);
+  cursor: pointer;
+}
+
+/* 审阅 */
+.review-checks-content {
+  max-height: 220px;
+  overflow: auto;
+  padding: 0px 12px 10px;
+}
+
+/* 审阅 */
+.review-checks-content #parseReliability {
+  border: 0px;
+  box-shadow: none;
+  margin: 0px;
+  padding: 6px 0px;
+}
+
+/* 审阅 */
+.review-checks-content h3 {
+  font-size: 14px;
+  margin: 4px 0px;
+}
+
+/* 审阅 */
+.review-checks-content p {
+  margin: 5px 0px;
+}
+
+/* 审阅 */
+.review-checks-content .scope-summary {
+  max-height: none;
+  background: transparent;
+  border: 0px;
+  padding: 4px 0px;
+}
+
+/* 审阅 */
+.review-checks-content #failureTriage {
+  padding: 4px 0px;
+}
+
+/* 审阅 */
+.review-checks-content pre {
+  max-height: 180px;
+}
+
+/* 审阅 */
+.review-checks-content .button {
+  margin: 4px;
+  min-height: 30px;
+}
+
+/* 审阅 */
+.review-split {
+  max-height: none;
+  overflow: hidden;
+  height: var(--review-height,400px) !important;
+  min-height: 320px !important;
+}
+
+/* 布局与基础 */
+.pane-heading {
+  padding: 9px 12px;
+  min-height: 42px;
+}
+
+/* 布局与基础 */
+.pane-heading h2 {
+  font-size: 14px;
+}
+
+/* 布局与基础 */
+.event-bar {
+  padding: 7px 12px !important;
+}
+
+/* 布局与基础 */
+.event-bar select {
+  font-size: 12px;
+  min-width: 0px;
+}
+
+/* 审阅 */
+.fields-scroll {
+  min-height: 90px;
+}
+
+/* 审阅 */
+.fields-table td {
+  padding: 9px 10px;
+}
+
+/* 审阅 */
+.field-evidence-button {
+  font-size: 12px;
+  color: rgb(43, 92, 141);
+  min-height: 28px;
+  padding: 3px 6px;
+}
+
+/* 审阅 */
+.field-pane .evidence-panel {
+  max-height: 135px;
+  padding: 8px 12px;
+}
+
+/* 审阅 */
+.evidence-title .muted {
+  font-size: 12px;
+}
+
+/* 布局与基础 */
+blockquote {
+  line-height: 1.6;
+  margin-top: 6px;
+  color: rgb(66, 95, 117);
+  font-size: 13px !important;
+}
+
+/* 审阅 */
+.evidence-panel details {
+  font-size: 12px;
+}
+
+/* 审阅 */
+.pdf-toolbar {
+  padding: 7px 10px;
+}
+
+/* 审阅 */
+.page-viewport {
+  min-height: 100px;
+  padding: 12px;
+}
+
+/* 审阅 */
+.technical-detail {
+  margin-top: 10px;
+  padding: 10px 12px;
+  font-size: 12px;
+}
+
+/* 布局与基础 */
+.original-footer {
+  padding: 6px 10px;
+}
+
+/* 布局与基础 */
+.compare-bar {
+  font-size: 12px;
+  padding: 5px 12px;
+}
+
+/* 布局与基础 */
+.compare-bar select {
+  font-size: 12px;
+}
+
+/* 布局与基础 */
+.compare-bar p, .value-label {
+  font-size: 12px !important;
+  color: var(--muted);
+}
+
+/* 布局与基础 */
+.retrieval-dialog, .runtime-dialog {
+  font-size: 14px;
+}
+
+/* 表格与操作 */
+.retrieval-dialog small, .retrieval-status small {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* 布局与基础 */
+.retrieval-warning {
+  color: rgb(128, 85, 27);
+}
+
+/* 布局与基础 */
+.retrieval-card blockquote {
+  color: rgb(66, 95, 117);
+}
+
+/* 布局与基础 */
+.image-state {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* 审阅 */
+.review-topline {
+  min-height: 18px;
+  margin-bottom: 4px;
+}
+
+/* 审阅 */
+.review-controls {
+  padding-block: 5px;
+}
+
+/* 审阅 */
+.review-controls label {
+  white-space: nowrap;
+}
+
+/* 审阅 */
+.review-controls label select {
+  flex: 1 1 0%;
+  width: 0px;
+}
+
+/* 审阅 */
+.review-checks {
+  margin-bottom: 6px;
+}
+
+/* 布局与基础 */
+.version-tag {
+  color: rgb(82, 103, 123);
+}
+
+/* 质量与历史 */
+.metric > div > span {
+  color: rgb(82, 103, 123);
+}
+
+/* 审阅 */
+.fields-table .value-label {
+  color: rgb(82, 103, 123);
+}
+
+/* 审阅 */
+.review-header {
+  margin-bottom: 4px;
+}
+
+/* 审阅 */
+.review-statusline {
+  padding-block: 2px;
+}
+
+/* 审阅 */
+.topbar-crumb span, .event-bar label, .technical-detail summary {
+  color: rgb(82, 103, 123);
+}
+
+/* 质量与历史 */
+.metric span:not(.metric-icon), .dropzone > span, .job-progress, .job-progress span, .step-number, .boundary-strip a {
+  font-size: 12px !important;
+  color: rgb(82, 103, 123) !important;
+}
+
+/* 布局与基础 */
+th {
+  font-size: 13px !important;
+  color: rgb(75, 97, 116) !important;
+}
+
+/* 表格与操作 */
+.results-table .run-subtitle, .results-table .date-cell, .results-table .number-cell {
+  color: rgb(82, 103, 123) !important;
+}
+
+/* 表格与操作 */
+.button:disabled {
+  color: rgb(82, 103, 123) !important;
+}
+
+@media (max-width: 1099px) {
+/* 处理与任务 */
+.process-grid {
+  grid-template-columns: 230px minmax(0px, 1fr);
+}
+
+/* 审阅 */
+.review-controls {
+  flex-wrap: wrap;
+}
+
+/* 审阅 */
+.review-controls label:first-child {
+  flex: 1 1 260px;
+}
+
+/* 审阅 */
+.review-controls label:nth-child(2) {
+  flex: 1 1 170px;
+}
+
+/* 处理与任务 */
+.job-progress {
+  min-width: 100px;
+}
+}
+
+@media (min-width: 769px) {
+/* 审阅 */
+.review-mobile-tabs {
+  display: none;
+}
+
+/* 审阅 */
+.field-pane {
+  display: flex !important;
+  width: calc(var(--field-width) - 6px) !important;
+}
+
+/* 布局与基础 */
+.original-pane {
+  display: flex !important;
+}
+
+/* 布局与基础 */
+.split-handle {
+  display: flex !important;
+}
+
+/* 布局与基础 */
+#resetSplit {
+  display: inline-block !important;
+}
+}
+
+@media (max-width: 899px) {
+/* 布局与基础 */
+main {
+  padding: 18px 20px;
+}
+
+/* 布局与基础 */
+.topbar {
+  height: 56px;
+}
+
+/* 处理与任务 */
+.process-grid {
+  grid-template-columns: 1fr;
+}
+
+/* 处理与任务 */
+.upload-panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 20px;
+}
+
+/* 处理与任务 */
+.upload-panel > .panel-title {
+  grid-column: 1 / -1;
+}
+
+/* 处理与任务 */
+.upload-panel > .help-text {
+  grid-column: 1 / -1;
+}
+
+/* 布局与基础 */
+.dropzone {
+  margin: 0px;
+  padding: 16px 12px;
+}
+
+/* 处理与任务 */
+.process-actions {
+  flex-direction: row;
+  align-items: center;
+}
+
+/* 质量与历史 */
+.metric {
+  padding: 10px 12px;
+}
+
+/* 质量与历史 */
+.metric strong {
+  font-size: 22px;
+}
+
+/* 审阅 */
+.review-header h1 {
+  font-size: 18px;
+}
+
+/* 质量与历史 */
+.quality-summary {
+  gap: 12px;
+}
+}
+
+@media (max-width: 768px) {
+/* 审阅 */
+.review-controls {
+  gap: 8px;
+}
+
+/* 审阅 */
+.review-controls label:first-child {
+  flex: 1 1 100%;
+}
+
+/* 审阅 */
+.review-header {
+  flex-wrap: wrap;
+}
+
+/* 布局与基础 */
+.export-actions {
+  margin-left: auto;
+}
+
+/* 审阅 */
+.review-mobile-tabs {
+  display: flex;
+  gap: 18px;
+  margin: 4px 0px 8px;
+}
+
+/* 审阅 */
+.review-split {
+  min-height: 360px !important;
+}
+
+/* 审阅 */
+.field-pane {
+  width: 100% !important;
+}
+
+/* 布局与基础 */
+.original-pane {
+  display: none;
+}
+
+/* 审阅 */
+.review-split.show-original .field-pane {
+  display: none;
+}
+
+/* 审阅 */
+.review-split.show-original .original-pane {
+  display: flex;
+}
+
+/* 布局与基础 */
+.split-handle, #resetSplit {
+  display: none;
+}
+
+/* 质量与历史 */
+.quality-controls {
+  gap: 8px;
+}
+
+/* 质量与历史 */
+.quality-summary {
+  grid-template-columns: 1fr;
+}
+
+/* 质量与历史 */
+.quality-tabs button {
+  padding-inline: 12px;
+}
+
+/* 处理与任务 */
+.job-summary {
+  align-items: flex-start;
+}
+
+/* 处理与任务 */
+.job-item {
+  flex-wrap: wrap;
+}
+
+/* 处理与任务 */
+.job-item-actions {
+  justify-content: flex-start;
+}
+
+/* 审阅 */
+.review-topline .candidate-label {
+  font-size: 12px !important;
+}
+}
+
+@media (max-width: 600px) {
+/* 布局与基础 */
+main {
+  padding: 16px 12px;
+}
+
+/* 布局与基础 */
+.topbar {
+  padding-inline: 12px;
+}
+
+/* 布局与基础 */
+.topbar-crumb {
+  font-size: 12px;
+}
+
+/* 审阅 */
+.page-heading h1 {
+  font-size: 23px;
+}
+
+/* 审阅 */
+.page-heading .button {
+  white-space: normal;
+}
+
+/* 质量与历史 */
+.metric-grid {
+  grid-template-columns: 1fr;
+  gap: 0px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  background: rgb(255, 255, 255);
+}
+
+/* 质量与历史 */
+.metric {
+  padding: 7px 12px;
+  min-height: 0px;
+  box-shadow: none;
+  border: 0px;
+  border-radius: 0px;
+  display: block;
+}
+
+/* 质量与历史 */
+.metric > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 质量与历史 */
+.metric strong {
+  font-size: 20px;
+  margin: 0px;
+}
+
+/* 质量与历史 */
+.metric-icon {
+  display: none;
+}
+
+/* 处理与任务 */
+.upload-panel {
+  display: block;
+}
+
+/* 布局与基础 */
+.dropzone {
+  margin-block: 10px;
+}
+
+/* 布局与基础 */
+.registry-panel > .panel-title, .registry-panel > .toolbar {
+  padding: 12px;
+}
+
+/* 处理与任务 */
+.process-actions {
+  padding: 10px 12px;
+  gap: 8px;
+  align-items: stretch;
+  flex-direction: column;
+}
+
+/* 布局与基础 */
+.mode-help {
+  padding: 0px 12px 10px;
+}
+
+/* 布局与基础 */
+.run-controls {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0px, 1fr) auto;
+  gap: 6px;
+}
+
+/* 布局与基础 */
+.run-controls select {
+  width: 100%;
+}
+
+/* 表格与操作 */
+.registry-table {
+  height: 300px;
+  max-height: 300px;
+}
+
+/* 布局与基础 */
+.toolbar {
+  padding: 12px;
+}
+
+/* 布局与基础 */
+.results-toolbar select {
+  font-size: 12px;
+  flex: 1 1 120px;
+}
+
+/* 布局与基础 */
+.searchbox {
+  min-width: 0px !important;
+}
+
+/* 表格与操作 */
+.table-scroll table {
+  min-width: 540px;
+}
+
+/* 审阅 */
+.fields-scroll table {
+  min-width: 0px;
+}
+
+/* 审阅 */
+.fields-table th:first-child {
+  width: 27%;
+}
+
+/* 审阅 */
+.fields-table th:last-child {
+  width: 25%;
+}
+
+/* 审阅 */
+.fields-table td {
+  padding: 8px;
+}
+
+/* 处理与任务 */
+.job-id {
+  overflow-wrap: anywhere;
+}
+
+/* 审阅 */
+.review-controls label:nth-child(2) {
+  flex: 1 1 100%;
+}
+
+/* 审阅 */
+.review-controls label:first-child select {
+  max-width: calc(100% - 60px);
+}
+
+/* 审阅 */
+.review-controls .button {
+  flex: 1 1 0%;
+}
+
+/* 布局与基础 */
+.export-actions {
+  gap: 6px;
+}
+
+/* 审阅 */
+.review-topline {
+  align-items: flex-start;
+}
+
+/* 审阅 */
+.review-topline .candidate-label {
+  white-space: normal;
+  text-align: right;
+}
+
+/* 质量与历史 */
+.quality-controls select {
+  min-width: 0px;
+  flex: 1 1 140px;
+}
+
+/* 质量与历史 */
+.quality-controls .button {
+  flex: 1 1 140px;
+}
+
+/* 质量与历史 */
+.quality-stat-grid {
+  gap: 8px;
+}
+
+/* 质量与历史 */
+.quality-stat {
+  min-width: 0px;
+  flex-basis: 100%;
+}
+
+/* 审阅 */
+.quality-metric-panel, .quality-detail {
+  padding: 14px;
+}
+
+/* 审阅 */
+.review-checks-content {
+  max-height: 280px;
+}
+}
+
+/* 审阅 */
+.page-heading {
+  margin-bottom: 14px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* 审阅 */
+.page-heading h1 {
+  margin: 0px;
+}
+
+/* 布局与基础 */
+.sidebar nav {
+  margin-top: 24px;
+}
+
+/* 布局与基础 */
+.boundary-strip {
+  padding: 8px 0px 0px;
+  justify-content: flex-end;
+}
+
+/* 布局与基础 */
+.boundary-strip a {
+  margin: 0px;
+}
+
+/* 布局与基础 */
+.inline-help {
+  position: relative;
+  font-size: 12px;
+  color: rgb(82, 103, 123);
+}
+
+/* 布局与基础 */
+.inline-help summary {
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 6px 9px;
+  border: 1px solid rgb(214, 224, 234);
+  background: rgb(246, 248, 251);
+  list-style: none;
+}
+
+/* 审阅 */
+.inline-help summary::-webkit-details-marker {
+  display: none;
+}
+
+/* 布局与基础 */
+.inline-help summary:hover {
+  background: rgb(234, 240, 247);
+}
+
+/* 布局与基础 */
+.inline-help summary:focus-visible {
+  outline: rgb(37, 99, 235) solid 3px;
+  outline-offset: 3px;
+}
+
+/* 布局与基础 */
+.inline-help > div {
+  position: absolute;
+  z-index: 25;
+  right: 0px;
+  top: calc(100% + 7px);
+  width: min(320px, -48px + 100vw);
+  padding: 13px 15px;
+  background: rgb(255, 255, 255);
+  color: rgb(51, 75, 99);
+  border: 1px solid rgb(203, 215, 228);
+  box-shadow: rgba(22, 52, 82, 0.14) 0px 8px 24px;
+  border-radius: 8px;
+  line-height: 1.7;
+}
+
+/* 布局与基础 */
+.candidate-help {
+  margin-left: auto;
+}
+
+/* 布局与基础 */
+.retrieval-heading p:empty {
+  display: none;
+}
+
+/* 布局与基础 */
+.index-help > div {
+  right: 0px;
+}
+
+/* 表格与操作 */
+.badge.type-badge {
+  background: rgb(255, 255, 255);
+  border: 1px solid;
+}
+
+/* 布局与基础 */
+.type-pledge {
+  color: rgb(55, 48, 163) !important;
+  background: rgb(238, 242, 255) !important;
+}
+
+/* 布局与基础 */
+.type-bid {
+  color: rgb(21, 94, 117) !important;
+  background: rgb(236, 254, 255) !important;
+}
+
+/* 布局与基础 */
+.type-equity {
+  color: rgb(157, 23, 77) !important;
+  background: rgb(255, 241, 242) !important;
+}
+
+/* 表格与操作 */
+.status-badge.status-completed {
+  color: rgb(22, 101, 52) !important;
+  background: rgb(236, 253, 243) !important;
+}
+
+/* 表格与操作 */
+.status-badge.status-running {
+  color: rgb(30, 64, 175) !important;
+  background: rgb(239, 246, 255) !important;
+}
+
+/* 质量与历史 */
+.status-badge.status-quality_failed {
+  color: rgb(146, 64, 14) !important;
+  background: rgb(255, 247, 237) !important;
+}
+
+/* 表格与操作 */
+.status-badge.status-partial_failure {
+  color: rgb(120, 53, 15) !important;
+  background: rgb(254, 243, 199) !important;
+}
+
+/* 表格与操作 */
+.status-badge.status-failed {
+  color: rgb(153, 27, 27) !important;
+  background: rgb(254, 242, 242) !important;
+}
+
+/* 表格与操作 */
+.status-badge.status-blocked {
+  color: rgb(113, 63, 18) !important;
+  background: rgb(254, 252, 232) !important;
+}
+
+/* 表格与操作 */
+.status-badge.status-interrupted {
+  color: rgb(77, 91, 22) !important;
+  background: rgb(247, 254, 231) !important;
+}
+
+/* 表格与操作 */
+.status-badge.status-historical {
+  color: rgb(107, 33, 168) !important;
+  background: rgb(250, 245, 255) !important;
+}
+
+/* 处理与任务 */
+.job-list {
+  padding-inline: 18px;
+}
+
+/* 处理与任务 */
+.job-card {
+  padding-block: 11px;
+  display: grid;
+  grid-template-columns: minmax(0px, 1fr) auto;
+  gap: 5px 18px;
+}
+
+/* 处理与任务 */
+.job-summary {
+  min-width: 0px;
+  gap: 16px;
+}
+
+/* 处理与任务 */
+.job-summary > div:first-child {
+  min-width: 0px;
+}
+
+/* 处理与任务 */
+.job-id {
+  margin: 3px 0px 0px;
+  overflow-wrap: anywhere;
+}
+
+/* 处理与任务 */
+.job-progress {
+  width: 96px;
+  min-width: 96px;
+}
+
+/* 处理与任务 */
+.job-action-row {
+  margin: 0px;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+/* 处理与任务 */
+.job-action-row .button {
+  padding: 5px 9px;
+  min-height: 30px;
+}
+
+/* 审阅 */
+.job-card > details {
+  grid-column: 1 / -1;
+  margin-top: 0px;
+}
+
+/* 审阅 */
+.job-card > details > summary {
+  width: fit-content;
+  padding-block: 2px;
+}
+
+/* 审阅 */
+.job-card > details[open] > summary {
+  margin-bottom: 6px;
+}
+
+/* 处理与任务 */
+.job-item {
+  padding-block: 8px;
+}
+
+/* 表格与操作 */
+.results-table td, .registry-table td {
+  padding-block: 9px;
+}
+
+/* 表格与操作 */
+.results-table th, .registry-table th {
+  padding-block: 10px;
+}
+
+/* 表格与操作 */
+.results-table td:nth-child(3) {
+  white-space: nowrap;
+}
+
+/* 表格与操作 */
+.results-table .doc-title {
+  line-height: 1.5;
+}
+
+/* 质量与历史 */
+.quality-metric-panel {
+  padding: 16px;
+}
+
+/* 质量与历史 */
+.quality-stat-grid {
+  gap: 10px;
+  margin: 14px 0px 10px;
+}
+
+/* 质量与历史 */
+.quality-stat {
+  min-width: 0px;
+  flex: 1 1 140px;
+  padding: 10px 14px;
+}
+
+/* 质量与历史 */
+.quality-stat strong {
+  margin: 6px 0px 0px;
+  font-size: 28px;
+  line-height: 1.25;
+}
+
+/* 质量与历史 */
+.quality-stat strong small {
+  display: inline;
+  margin-left: 5px;
+  font-weight: 400;
+}
+
+/* 审阅 */
+.field-count {
+  margin: 8px 0px;
+  font-size: 13px;
+  color: rgb(51, 75, 99);
+}
+
+/* 质量与历史 */
+.metric-method {
+  font-size: 12px;
+  margin-top: 10px;
+  color: rgb(82, 103, 123);
+}
+
+/* 质量与历史 */
+.metric-method summary {
+  cursor: pointer;
+}
+
+/* 质量与历史 */
+.quality-table-scroll {
+  margin-block: 10px 0px;
+}
+
+/* 质量与历史 */
+.quality-table-scroll td, .quality-table-scroll th {
+  padding: 8px 10px;
+}
+
+/* 表格与操作 */
+.batch-table table {
+  table-layout: fixed;
+}
+
+/* 表格与操作 */
+.batch-table th, .batch-table td {
+  min-width: 0px;
+  line-height: 1.5;
+}
+
+/* 表格与操作 */
+.batch-table th:nth-child(1) {
+  width: 24%;
+}
+
+/* 表格与操作 */
+.batch-table th:nth-child(2) {
+  width: 16%;
+}
+
+/* 表格与操作 */
+.batch-table th:nth-child(3) {
+  width: 26%;
+}
+
+/* 表格与操作 */
+.batch-table th:nth-child(4) {
+  width: 24%;
+}
+
+/* 表格与操作 */
+.batch-table th:nth-child(5) {
+  width: 10%;
+}
+
+/* 布局与基础 */
+.batch-version, .batch-count-note {
+  display: block;
+  margin-top: 3px;
+}
+
+/* 审阅 */
+.batch-scope details {
+  margin-top: 4px;
+  font-size: 12px;
+}
+
+/* 布局与基础 */
+.batch-scope summary {
+  cursor: pointer;
+  color: rgb(82, 103, 123);
+}
+
+/* 布局与基础 */
+.batch-scope p {
+  margin: 5px 0px;
+}
+
+@media (max-width: 1024px) {
+/* 处理与任务 */
+.job-card {
+  grid-template-columns: minmax(0px, 1fr);
+  gap: 5px;
+}
+
+/* 处理与任务 */
+.job-action-row {
+  justify-content: flex-start;
+}
+}
+
+@media (max-width: 600px) {
+/* 审阅 */
+.page-heading {
+  gap: 10px;
+}
+
+/* 布局与基础 */
+.candidate-help {
+  margin-left: 0px;
+}
+
+/* 布局与基础 */
+.inline-help > div {
+  right: auto;
+  left: 0px;
+}
+
+/* 布局与基础 */
+.index-help > div {
+  left: auto;
+  right: 0px;
+}
+
+/* 质量与历史 */
+.quality-stat {
+  flex: 1 1 calc(50% - 10px);
+}
+
+/* 质量与历史 */
+.quality-stat strong {
+  font-size: 25px;
+}
+
+/* 处理与任务 */
+.job-summary {
+  gap: 8px;
+}
+
+/* 处理与任务 */
+.job-progress {
+  width: 75px;
+  min-width: 75px;
+}
+
+/* 处理与任务 */
+.job-list {
+  padding-inline: 12px;
+}
+
+/* 质量与历史 */
+.quality-metric-panel {
+  padding: 12px;
+}
+}
+
+/* 布局与基础 */
+.index-help > div {
+  position: static;
+  width: min(320px, -96px + 100vw);
+  margin-top: 6px;
+  box-shadow: none;
+}
+
+/* 布局与基础 */
+.retrieval-actions:has(.index-help[open]) {
+  align-items: flex-start;
+}
+
+/* 表格与操作 */
+#view-results .type-badge {
+  border: 0px;
+}
+
+/* 表格与操作 */
+.table-scroll .results-table {
+  table-layout: fixed;
+  width: 100%;
+  min-width: 720px;
+}
+
+/* 表格与操作 */
+.results-table .result-col-type {
+  width: 98px;
+}
+
+/* 表格与操作 */
+.results-table .result-col-status {
+  width: 110px;
+}
+
+/* 表格与操作 */
+.results-table .result-col-events {
+  width: 50px;
+}
+
+/* 表格与操作 */
+.results-table .result-col-date {
+  width: 108px;
+}
+
+/* 表格与操作 */
+.results-table .result-col-action {
+  width: 74px;
+}
+
+/* 表格与操作 */
+.results-table .doc-title {
+  min-width: 0px;
+  max-width: 100%;
+}
+
+/* 表格与操作 */
+.batch-table {
+  overflow: visible;
+}
+
+/* 表格与操作 */
+.batch-table table {
+  min-width: 0px;
+  width: 100%;
+}
+
+/* 表格与操作 */
+.batch-table td {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 1100px) {
+/* 表格与操作 */
+.batch-table table, .batch-table tbody, .batch-table tr {
+  display: block;
+  width: 100%;
+}
+
+/* 表格与操作 */
+.batch-table thead {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* 表格与操作 */
+.batch-table tbody {
+  display: grid;
+  gap: 12px;
+}
+
+/* 表格与操作 */
+.batch-table tr {
+  border: 1px solid rgb(225, 232, 240);
+  border-radius: 8px;
+  padding: 7px 10px;
+  box-sizing: border-box;
+}
+
+/* 表格与操作 */
+.batch-table td {
+  display: grid;
+  grid-template-columns: 84px minmax(0px, 1fr);
+  gap: 10px;
+  min-width: 0px;
+  padding: 5px 0px;
+  border: 0px;
+}
+
+/* 表格与操作 */
+.batch-table td::before {
+  content: attr(data-label);
+  color: rgb(82, 103, 123);
+  font-weight: 500;
+}
+
+/* 表格与操作 */
+.batch-table td > * {
+  min-width: 0px;
+}
+}

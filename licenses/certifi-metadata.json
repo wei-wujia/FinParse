@@ -1,0 +1,10 @@
+{
+  "Name": "certifi",
+  "Version": "2026.7.22",
+  "License": "MPL-2.0",
+  "License-Expression": null,
+  "Home-page": "https://github.com/certifi/python-certifi",
+  "source_urls": [
+    "Source, https://github.com/certifi/python-certifi"
+  ]
+}

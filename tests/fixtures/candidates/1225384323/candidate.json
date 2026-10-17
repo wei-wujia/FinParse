@@ -1,0 +1,3039 @@
+{
+  "version": "1.4.29",
+  "time": "2026-10-06T05:04:49.889932+00:00",
+  "announcement_id": "1225384323",
+  "doc_type": "equity",
+  "payload": {
+    "scope_label": "目标公告",
+    "scope_reason": "原文拟增持金额表逐人独立计划行；合计不创建事件，金额界限不当确定成交金额",
+    "events": [
+      {
+        "event_type": "增持",
+        "subject_name": "张锋",
+        "subject_role": "董事局主席兼总裁",
+        "direction": "增加",
+        "change_method": "集中竞价、大宗交易",
+        "shares": null,
+        "shares_raw": null,
+        "change_ratio": null,
+        "ratio_denominator": null,
+        "date_raw": "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后顺延实施并及时披露。",
+        "date_start": null,
+        "date_end": null,
+        "date_kind": "条件日期",
+        "price": null,
+        "amount": null,
+        "currency": "CNY",
+        "holding_before": 1331093.0,
+        "holding_after": null,
+        "holding_ratio_before": 0.000506,
+        "holding_ratio_after": null,
+        "event_status": "拟发生",
+        "counterparty": null,
+        "record_id": "source-plan-p2_table_2_row_2_cell_3",
+        "null_reasons": {
+          "event_type": null,
+          "subject_name": null,
+          "subject_role": null,
+          "direction": null,
+          "change_method": null,
+          "shares": "该主体仅披露拟增持金额下限，未披露确定交易股数；当前持股不能替代",
+          "shares_raw": "个人计划表仅列金额下限，未披露计划股数原文",
+          "change_ratio": "没有该个人确定增持股数及变动比例，不使用当前持股比例",
+          "ratio_denominator": "没有个人当次变动比例，持股表总股本分母不作该空值依据",
+          "date_raw": null,
+          "date_start": "披露日起相对期限并有窗口期及停牌顺延，没有确定开始交易日期",
+          "date_end": "相对六个月期限且停牌可能顺延，不能推算确定终止日期",
+          "date_kind": null,
+          "price": "计划明确不设价格区间，未披露确定成交价格",
+          "amount": "个人拟增持金额下限不是确定成交金额；界限及原文另存planned_bounds",
+          "currency": null,
+          "holding_before": null,
+          "holding_after": "计划尚未实施，未披露增持后持股数量",
+          "holding_ratio_before": null,
+          "holding_ratio_after": "计划尚未实施，未披露增持后持股比例",
+          "event_status": null,
+          "counterparty": "拟通过公开市场等方式增持，未披露该个人具体交易对方"
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "subject_name": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_2_row_2_cell_1",
+              "p2_table_2_row_1_cell_1"
+            ],
+            "quotes": [
+              "张 锋",
+              "姓名"
+            ],
+            "table_location": "2 / 1",
+            "status": "原文候选"
+          },
+          "subject_role": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_1_row_2_cell_2",
+              "p1_table_1_row_1_cell_2",
+              "p1_table_1_row_2_cell_1",
+              "p1_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "董事局主席兼总裁",
+              "职务",
+              "张 锋",
+              "姓名"
+            ],
+            "table_location": "2 / 1 / 2 / 1",
+            "status": "原文候选"
+          },
+          "direction": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "change_method": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_27",
+              "p2_line_28"
+            ],
+            "quotes": [
+              "4、拟增持方式：通过深圳证券交易所允许的方式，包括但不限于集中竞价、",
+              "大宗交易等直接或间接方式。"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "shares": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "shares_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "change_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "ratio_denominator": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_29",
+              "p2_line_30",
+              "p2_line_31"
+            ],
+            "quotes": [
+              "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期",
+              "不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后",
+              "顺延实施并及时披露。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "date_start": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_end": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_kind": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_29",
+              "p2_line_30",
+              "p2_line_31"
+            ],
+            "quotes": [
+              "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期",
+              "不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后",
+              "顺延实施并及时披露。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "price": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "currency": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_13",
+              "p2_line_14",
+              "p2_table_2_row_1_cell_3",
+              "p2_table_2_row_1_cell_1",
+              "p2_table_2_row_2_cell_3",
+              "p2_table_2_row_2_cell_1"
+            ],
+            "quotes": [
+              "2、拟增持金额：公司部分董事、高级管理人员拟合计增持金额不低于人民",
+              "币310万元，拟增持股份的金额情况如下：",
+              "拟增持金额下限（万元）",
+              "姓名",
+              "100",
+              "张 锋"
+            ],
+            "table_location": "正文 / 正文 / 1 / 1 / 2 / 2",
+            "status": "原文候选"
+          },
+          "holding_before": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_1_row_2_cell_3",
+              "p1_table_1_row_1_cell_3",
+              "p1_table_1_row_2_cell_1",
+              "p1_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "1,331,093",
+              "截至目前持股数（股）",
+              "张 锋",
+              "姓名"
+            ],
+            "table_location": "2 / 1 / 2 / 1",
+            "status": "原文候选"
+          },
+          "holding_after": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "holding_ratio_before": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_1_row_2_cell_4",
+              "p1_table_1_row_1_cell_4",
+              "p1_table_1_row_2_cell_1",
+              "p1_table_1_row_1_cell_1",
+              "p1_table_1_row_1_cell_3"
+            ],
+            "quotes": [
+              "0.0506%",
+              "占公司总股本比例",
+              "张 锋",
+              "姓名",
+              "截至目前持股数（股）"
+            ],
+            "table_location": "2 / 1 / 2 / 1 / 1",
+            "status": "原文候选"
+          },
+          "holding_ratio_after": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "event_status": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "counterparty": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          }
+        }
+      },
+      {
+        "event_type": "增持",
+        "subject_name": "车汉澍",
+        "subject_role": "董事",
+        "direction": "增加",
+        "change_method": "集中竞价、大宗交易",
+        "shares": null,
+        "shares_raw": null,
+        "change_ratio": null,
+        "ratio_denominator": null,
+        "date_raw": "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后顺延实施并及时披露。",
+        "date_start": null,
+        "date_end": null,
+        "date_kind": "条件日期",
+        "price": null,
+        "amount": null,
+        "currency": "CNY",
+        "holding_before": 0.0,
+        "holding_after": null,
+        "holding_ratio_before": 0.0,
+        "holding_ratio_after": null,
+        "event_status": "拟发生",
+        "counterparty": null,
+        "record_id": "source-plan-p2_table_2_row_3_cell_3",
+        "null_reasons": {
+          "event_type": null,
+          "subject_name": null,
+          "subject_role": null,
+          "direction": null,
+          "change_method": null,
+          "shares": "该主体仅披露拟增持金额下限，未披露确定交易股数；当前持股不能替代",
+          "shares_raw": "个人计划表仅列金额下限，未披露计划股数原文",
+          "change_ratio": "没有该个人确定增持股数及变动比例，不使用当前持股比例",
+          "ratio_denominator": "没有个人当次变动比例，持股表总股本分母不作该空值依据",
+          "date_raw": null,
+          "date_start": "披露日起相对期限并有窗口期及停牌顺延，没有确定开始交易日期",
+          "date_end": "相对六个月期限且停牌可能顺延，不能推算确定终止日期",
+          "date_kind": null,
+          "price": "计划明确不设价格区间，未披露确定成交价格",
+          "amount": "个人拟增持金额下限不是确定成交金额；界限及原文另存planned_bounds",
+          "currency": null,
+          "holding_before": null,
+          "holding_after": "计划尚未实施，未披露增持后持股数量",
+          "holding_ratio_before": null,
+          "holding_ratio_after": "计划尚未实施，未披露增持后持股比例",
+          "event_status": null,
+          "counterparty": "拟通过公开市场等方式增持，未披露该个人具体交易对方"
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "subject_name": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_2_row_3_cell_1",
+              "p2_table_2_row_1_cell_1"
+            ],
+            "quotes": [
+              "车汉澍",
+              "姓名"
+            ],
+            "table_location": "3 / 1",
+            "status": "原文候选"
+          },
+          "subject_role": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_1_row_3_cell_2",
+              "p1_table_1_row_1_cell_2",
+              "p1_table_1_row_3_cell_1",
+              "p1_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "董事",
+              "职务",
+              "车汉澍",
+              "姓名"
+            ],
+            "table_location": "3 / 1 / 3 / 1",
+            "status": "原文候选"
+          },
+          "direction": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "change_method": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_27",
+              "p2_line_28"
+            ],
+            "quotes": [
+              "4、拟增持方式：通过深圳证券交易所允许的方式，包括但不限于集中竞价、",
+              "大宗交易等直接或间接方式。"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "shares": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "shares_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "change_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "ratio_denominator": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_29",
+              "p2_line_30",
+              "p2_line_31"
+            ],
+            "quotes": [
+              "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期",
+              "不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后",
+              "顺延实施并及时披露。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "date_start": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_end": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_kind": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_29",
+              "p2_line_30",
+              "p2_line_31"
+            ],
+            "quotes": [
+              "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期",
+              "不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后",
+              "顺延实施并及时披露。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "price": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "currency": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_13",
+              "p2_line_14",
+              "p2_table_2_row_1_cell_3",
+              "p2_table_2_row_1_cell_1",
+              "p2_table_2_row_3_cell_3",
+              "p2_table_2_row_3_cell_1"
+            ],
+            "quotes": [
+              "2、拟增持金额：公司部分董事、高级管理人员拟合计增持金额不低于人民",
+              "币310万元，拟增持股份的金额情况如下：",
+              "拟增持金额下限（万元）",
+              "姓名",
+              "20",
+              "车汉澍"
+            ],
+            "table_location": "正文 / 正文 / 1 / 1 / 3 / 3",
+            "status": "原文候选"
+          },
+          "holding_before": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_1_row_3_cell_3",
+              "p1_table_1_row_1_cell_3",
+              "p1_table_1_row_3_cell_1",
+              "p1_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "0",
+              "截至目前持股数（股）",
+              "车汉澍",
+              "姓名"
+            ],
+            "table_location": "3 / 1 / 3 / 1",
+            "status": "原文候选"
+          },
+          "holding_after": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "holding_ratio_before": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_1_row_3_cell_4",
+              "p1_table_1_row_1_cell_4",
+              "p1_table_1_row_3_cell_1",
+              "p1_table_1_row_1_cell_1",
+              "p1_table_1_row_1_cell_3"
+            ],
+            "quotes": [
+              "0.0000%",
+              "占公司总股本比例",
+              "车汉澍",
+              "姓名",
+              "截至目前持股数（股）"
+            ],
+            "table_location": "3 / 1 / 3 / 1 / 1",
+            "status": "原文候选"
+          },
+          "holding_ratio_after": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "event_status": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "counterparty": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          }
+        }
+      },
+      {
+        "event_type": "增持",
+        "subject_name": "张翼飞",
+        "subject_role": "董事局副主席兼常务副总裁",
+        "direction": "增加",
+        "change_method": "集中竞价、大宗交易",
+        "shares": null,
+        "shares_raw": null,
+        "change_ratio": null,
+        "ratio_denominator": null,
+        "date_raw": "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后顺延实施并及时披露。",
+        "date_start": null,
+        "date_end": null,
+        "date_kind": "条件日期",
+        "price": null,
+        "amount": null,
+        "currency": "CNY",
+        "holding_before": 0.0,
+        "holding_after": null,
+        "holding_ratio_before": 0.0,
+        "holding_ratio_after": null,
+        "event_status": "拟发生",
+        "counterparty": null,
+        "record_id": "source-plan-p2_table_2_row_4_cell_3",
+        "null_reasons": {
+          "event_type": null,
+          "subject_name": null,
+          "subject_role": null,
+          "direction": null,
+          "change_method": null,
+          "shares": "该主体仅披露拟增持金额下限，未披露确定交易股数；当前持股不能替代",
+          "shares_raw": "个人计划表仅列金额下限，未披露计划股数原文",
+          "change_ratio": "没有该个人确定增持股数及变动比例，不使用当前持股比例",
+          "ratio_denominator": "没有个人当次变动比例，持股表总股本分母不作该空值依据",
+          "date_raw": null,
+          "date_start": "披露日起相对期限并有窗口期及停牌顺延，没有确定开始交易日期",
+          "date_end": "相对六个月期限且停牌可能顺延，不能推算确定终止日期",
+          "date_kind": null,
+          "price": "计划明确不设价格区间，未披露确定成交价格",
+          "amount": "个人拟增持金额下限不是确定成交金额；界限及原文另存planned_bounds",
+          "currency": null,
+          "holding_before": null,
+          "holding_after": "计划尚未实施，未披露增持后持股数量",
+          "holding_ratio_before": null,
+          "holding_ratio_after": "计划尚未实施，未披露增持后持股比例",
+          "event_status": null,
+          "counterparty": "拟通过公开市场等方式增持，未披露该个人具体交易对方"
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "subject_name": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_2_row_4_cell_1",
+              "p2_table_2_row_1_cell_1"
+            ],
+            "quotes": [
+              "张翼飞",
+              "姓名"
+            ],
+            "table_location": "4 / 1",
+            "status": "原文候选"
+          },
+          "subject_role": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_1_row_4_cell_2",
+              "p1_table_1_row_1_cell_2",
+              "p1_table_1_row_4_cell_1",
+              "p1_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "董事局副主席兼常务副总裁",
+              "职务",
+              "张翼飞",
+              "姓名"
+            ],
+            "table_location": "4 / 1 / 4 / 1",
+            "status": "原文候选"
+          },
+          "direction": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "change_method": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_27",
+              "p2_line_28"
+            ],
+            "quotes": [
+              "4、拟增持方式：通过深圳证券交易所允许的方式，包括但不限于集中竞价、",
+              "大宗交易等直接或间接方式。"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "shares": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "shares_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "change_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "ratio_denominator": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_29",
+              "p2_line_30",
+              "p2_line_31"
+            ],
+            "quotes": [
+              "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期",
+              "不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后",
+              "顺延实施并及时披露。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "date_start": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_end": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_kind": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_29",
+              "p2_line_30",
+              "p2_line_31"
+            ],
+            "quotes": [
+              "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期",
+              "不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后",
+              "顺延实施并及时披露。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "price": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "currency": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_13",
+              "p2_line_14",
+              "p2_table_2_row_1_cell_3",
+              "p2_table_2_row_1_cell_1",
+              "p2_table_2_row_4_cell_3",
+              "p2_table_2_row_4_cell_1"
+            ],
+            "quotes": [
+              "2、拟增持金额：公司部分董事、高级管理人员拟合计增持金额不低于人民",
+              "币310万元，拟增持股份的金额情况如下：",
+              "拟增持金额下限（万元）",
+              "姓名",
+              "65",
+              "张翼飞"
+            ],
+            "table_location": "正文 / 正文 / 1 / 1 / 4 / 4",
+            "status": "原文候选"
+          },
+          "holding_before": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_1_row_4_cell_3",
+              "p1_table_1_row_1_cell_3",
+              "p1_table_1_row_4_cell_1",
+              "p1_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "0",
+              "截至目前持股数（股）",
+              "张翼飞",
+              "姓名"
+            ],
+            "table_location": "4 / 1 / 4 / 1",
+            "status": "原文候选"
+          },
+          "holding_after": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "holding_ratio_before": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_table_1_row_4_cell_4",
+              "p1_table_1_row_1_cell_4",
+              "p1_table_1_row_4_cell_1",
+              "p1_table_1_row_1_cell_1",
+              "p1_table_1_row_1_cell_3"
+            ],
+            "quotes": [
+              "0.0000%",
+              "占公司总股本比例",
+              "张翼飞",
+              "姓名",
+              "截至目前持股数（股）"
+            ],
+            "table_location": "4 / 1 / 4 / 1 / 1",
+            "status": "原文候选"
+          },
+          "holding_ratio_after": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "event_status": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "counterparty": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          }
+        }
+      },
+      {
+        "event_type": "增持",
+        "subject_name": "金锐",
+        "subject_role": "董事兼副总裁",
+        "direction": "增加",
+        "change_method": "集中竞价、大宗交易",
+        "shares": null,
+        "shares_raw": null,
+        "change_ratio": null,
+        "ratio_denominator": null,
+        "date_raw": "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后顺延实施并及时披露。",
+        "date_start": null,
+        "date_end": null,
+        "date_kind": "条件日期",
+        "price": null,
+        "amount": null,
+        "currency": "CNY",
+        "holding_before": 0.0,
+        "holding_after": null,
+        "holding_ratio_before": 0.0,
+        "holding_ratio_after": null,
+        "event_status": "拟发生",
+        "counterparty": null,
+        "record_id": "source-plan-p2_table_2_row_5_cell_3",
+        "null_reasons": {
+          "event_type": null,
+          "subject_name": null,
+          "subject_role": null,
+          "direction": null,
+          "change_method": null,
+          "shares": "该主体仅披露拟增持金额下限，未披露确定交易股数；当前持股不能替代",
+          "shares_raw": "个人计划表仅列金额下限，未披露计划股数原文",
+          "change_ratio": "没有该个人确定增持股数及变动比例，不使用当前持股比例",
+          "ratio_denominator": "没有个人当次变动比例，持股表总股本分母不作该空值依据",
+          "date_raw": null,
+          "date_start": "披露日起相对期限并有窗口期及停牌顺延，没有确定开始交易日期",
+          "date_end": "相对六个月期限且停牌可能顺延，不能推算确定终止日期",
+          "date_kind": null,
+          "price": "计划明确不设价格区间，未披露确定成交价格",
+          "amount": "个人拟增持金额下限不是确定成交金额；界限及原文另存planned_bounds",
+          "currency": null,
+          "holding_before": null,
+          "holding_after": "计划尚未实施，未披露增持后持股数量",
+          "holding_ratio_before": null,
+          "holding_ratio_after": "计划尚未实施，未披露增持后持股比例",
+          "event_status": null,
+          "counterparty": "拟通过公开市场等方式增持，未披露该个人具体交易对方"
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "subject_name": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_2_row_5_cell_1",
+              "p2_table_2_row_1_cell_1"
+            ],
+            "quotes": [
+              "金 锐",
+              "姓名"
+            ],
+            "table_location": "5 / 1",
+            "status": "原文候选"
+          },
+          "subject_role": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_2_cell_2",
+              "p2_table_1_row_1_cell_2",
+              "p2_table_1_row_2_cell_1",
+              "p2_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "董事兼副总裁",
+              "职务",
+              "金 锐",
+              "姓名"
+            ],
+            "table_location": "2 / 1 / 2 / 1",
+            "status": "原文候选"
+          },
+          "direction": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "change_method": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_27",
+              "p2_line_28"
+            ],
+            "quotes": [
+              "4、拟增持方式：通过深圳证券交易所允许的方式，包括但不限于集中竞价、",
+              "大宗交易等直接或间接方式。"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "shares": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "shares_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "change_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "ratio_denominator": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_29",
+              "p2_line_30",
+              "p2_line_31"
+            ],
+            "quotes": [
+              "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期",
+              "不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后",
+              "顺延实施并及时披露。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "date_start": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_end": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_kind": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_29",
+              "p2_line_30",
+              "p2_line_31"
+            ],
+            "quotes": [
+              "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期",
+              "不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后",
+              "顺延实施并及时披露。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "price": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "currency": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_13",
+              "p2_line_14",
+              "p2_table_2_row_1_cell_3",
+              "p2_table_2_row_1_cell_1",
+              "p2_table_2_row_5_cell_3",
+              "p2_table_2_row_5_cell_1"
+            ],
+            "quotes": [
+              "2、拟增持金额：公司部分董事、高级管理人员拟合计增持金额不低于人民",
+              "币310万元，拟增持股份的金额情况如下：",
+              "拟增持金额下限（万元）",
+              "姓名",
+              "25",
+              "金 锐"
+            ],
+            "table_location": "正文 / 正文 / 1 / 1 / 5 / 5",
+            "status": "原文候选"
+          },
+          "holding_before": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_2_cell_3",
+              "p2_table_1_row_1_cell_3",
+              "p2_table_1_row_2_cell_1",
+              "p2_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "0",
+              "截至目前持股数（股）",
+              "金 锐",
+              "姓名"
+            ],
+            "table_location": "2 / 1 / 2 / 1",
+            "status": "原文候选"
+          },
+          "holding_after": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "holding_ratio_before": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_2_cell_4",
+              "p2_table_1_row_1_cell_4",
+              "p2_table_1_row_2_cell_1",
+              "p2_table_1_row_1_cell_1",
+              "p2_table_1_row_1_cell_3"
+            ],
+            "quotes": [
+              "0.0000%",
+              "占公司总股本比例",
+              "金 锐",
+              "姓名",
+              "截至目前持股数（股）"
+            ],
+            "table_location": "2 / 1 / 2 / 1 / 1",
+            "status": "原文候选"
+          },
+          "holding_ratio_after": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "event_status": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "counterparty": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          }
+        }
+      },
+      {
+        "event_type": "增持",
+        "subject_name": "张晓鹏",
+        "subject_role": "副总裁",
+        "direction": "增加",
+        "change_method": "集中竞价、大宗交易",
+        "shares": null,
+        "shares_raw": null,
+        "change_ratio": null,
+        "ratio_denominator": null,
+        "date_raw": "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后顺延实施并及时披露。",
+        "date_start": null,
+        "date_end": null,
+        "date_kind": "条件日期",
+        "price": null,
+        "amount": null,
+        "currency": "CNY",
+        "holding_before": 0.0,
+        "holding_after": null,
+        "holding_ratio_before": 0.0,
+        "holding_ratio_after": null,
+        "event_status": "拟发生",
+        "counterparty": null,
+        "record_id": "source-plan-p2_table_2_row_6_cell_3",
+        "null_reasons": {
+          "event_type": null,
+          "subject_name": null,
+          "subject_role": null,
+          "direction": null,
+          "change_method": null,
+          "shares": "该主体仅披露拟增持金额下限，未披露确定交易股数；当前持股不能替代",
+          "shares_raw": "个人计划表仅列金额下限，未披露计划股数原文",
+          "change_ratio": "没有该个人确定增持股数及变动比例，不使用当前持股比例",
+          "ratio_denominator": "没有个人当次变动比例，持股表总股本分母不作该空值依据",
+          "date_raw": null,
+          "date_start": "披露日起相对期限并有窗口期及停牌顺延，没有确定开始交易日期",
+          "date_end": "相对六个月期限且停牌可能顺延，不能推算确定终止日期",
+          "date_kind": null,
+          "price": "计划明确不设价格区间，未披露确定成交价格",
+          "amount": "个人拟增持金额下限不是确定成交金额；界限及原文另存planned_bounds",
+          "currency": null,
+          "holding_before": null,
+          "holding_after": "计划尚未实施，未披露增持后持股数量",
+          "holding_ratio_before": null,
+          "holding_ratio_after": "计划尚未实施，未披露增持后持股比例",
+          "event_status": null,
+          "counterparty": "拟通过公开市场等方式增持，未披露该个人具体交易对方"
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "subject_name": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_2_row_6_cell_1",
+              "p2_table_2_row_1_cell_1"
+            ],
+            "quotes": [
+              "张晓鹏",
+              "姓名"
+            ],
+            "table_location": "6 / 1",
+            "status": "原文候选"
+          },
+          "subject_role": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_3_cell_2",
+              "p2_table_1_row_1_cell_2",
+              "p2_table_1_row_3_cell_1",
+              "p2_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "副总裁",
+              "职务",
+              "张晓鹏",
+              "姓名"
+            ],
+            "table_location": "3 / 1 / 3 / 1",
+            "status": "原文候选"
+          },
+          "direction": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "change_method": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_27",
+              "p2_line_28"
+            ],
+            "quotes": [
+              "4、拟增持方式：通过深圳证券交易所允许的方式，包括但不限于集中竞价、",
+              "大宗交易等直接或间接方式。"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "shares": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "shares_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "change_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "ratio_denominator": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_29",
+              "p2_line_30",
+              "p2_line_31"
+            ],
+            "quotes": [
+              "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期",
+              "不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后",
+              "顺延实施并及时披露。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "date_start": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_end": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_kind": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_29",
+              "p2_line_30",
+              "p2_line_31"
+            ],
+            "quotes": [
+              "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期",
+              "不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后",
+              "顺延实施并及时披露。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "price": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "currency": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_13",
+              "p2_line_14",
+              "p2_table_2_row_1_cell_3",
+              "p2_table_2_row_1_cell_1",
+              "p2_table_2_row_6_cell_3",
+              "p2_table_2_row_6_cell_1"
+            ],
+            "quotes": [
+              "2、拟增持金额：公司部分董事、高级管理人员拟合计增持金额不低于人民",
+              "币310万元，拟增持股份的金额情况如下：",
+              "拟增持金额下限（万元）",
+              "姓名",
+              "25",
+              "张晓鹏"
+            ],
+            "table_location": "正文 / 正文 / 1 / 1 / 6 / 6",
+            "status": "原文候选"
+          },
+          "holding_before": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_3_cell_3",
+              "p2_table_1_row_1_cell_3",
+              "p2_table_1_row_3_cell_1",
+              "p2_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "0",
+              "截至目前持股数（股）",
+              "张晓鹏",
+              "姓名"
+            ],
+            "table_location": "3 / 1 / 3 / 1",
+            "status": "原文候选"
+          },
+          "holding_after": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "holding_ratio_before": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_3_cell_4",
+              "p2_table_1_row_1_cell_4",
+              "p2_table_1_row_3_cell_1",
+              "p2_table_1_row_1_cell_1",
+              "p2_table_1_row_1_cell_3"
+            ],
+            "quotes": [
+              "0.0000%",
+              "占公司总股本比例",
+              "张晓鹏",
+              "姓名",
+              "截至目前持股数（股）"
+            ],
+            "table_location": "3 / 1 / 3 / 1 / 1",
+            "status": "原文候选"
+          },
+          "holding_ratio_after": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "event_status": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "counterparty": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          }
+        }
+      },
+      {
+        "event_type": "增持",
+        "subject_name": "金戈",
+        "subject_role": "副总裁",
+        "direction": "增加",
+        "change_method": "集中竞价、大宗交易",
+        "shares": null,
+        "shares_raw": null,
+        "change_ratio": null,
+        "ratio_denominator": null,
+        "date_raw": "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后顺延实施并及时披露。",
+        "date_start": null,
+        "date_end": null,
+        "date_kind": "条件日期",
+        "price": null,
+        "amount": null,
+        "currency": "CNY",
+        "holding_before": 0.0,
+        "holding_after": null,
+        "holding_ratio_before": 0.0,
+        "holding_ratio_after": null,
+        "event_status": "拟发生",
+        "counterparty": null,
+        "record_id": "source-plan-p2_table_2_row_7_cell_3",
+        "null_reasons": {
+          "event_type": null,
+          "subject_name": null,
+          "subject_role": null,
+          "direction": null,
+          "change_method": null,
+          "shares": "该主体仅披露拟增持金额下限，未披露确定交易股数；当前持股不能替代",
+          "shares_raw": "个人计划表仅列金额下限，未披露计划股数原文",
+          "change_ratio": "没有该个人确定增持股数及变动比例，不使用当前持股比例",
+          "ratio_denominator": "没有个人当次变动比例，持股表总股本分母不作该空值依据",
+          "date_raw": null,
+          "date_start": "披露日起相对期限并有窗口期及停牌顺延，没有确定开始交易日期",
+          "date_end": "相对六个月期限且停牌可能顺延，不能推算确定终止日期",
+          "date_kind": null,
+          "price": "计划明确不设价格区间，未披露确定成交价格",
+          "amount": "个人拟增持金额下限不是确定成交金额；界限及原文另存planned_bounds",
+          "currency": null,
+          "holding_before": null,
+          "holding_after": "计划尚未实施，未披露增持后持股数量",
+          "holding_ratio_before": null,
+          "holding_ratio_after": "计划尚未实施，未披露增持后持股比例",
+          "event_status": null,
+          "counterparty": "拟通过公开市场等方式增持，未披露该个人具体交易对方"
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "subject_name": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_2_row_7_cell_1",
+              "p2_table_2_row_1_cell_1"
+            ],
+            "quotes": [
+              "金 戈",
+              "姓名"
+            ],
+            "table_location": "7 / 1",
+            "status": "原文候选"
+          },
+          "subject_role": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_4_cell_2",
+              "p2_table_1_row_1_cell_2",
+              "p2_table_1_row_4_cell_1",
+              "p2_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "副总裁",
+              "职务",
+              "金 戈",
+              "姓名"
+            ],
+            "table_location": "4 / 1 / 4 / 1",
+            "status": "原文候选"
+          },
+          "direction": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "change_method": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_27",
+              "p2_line_28"
+            ],
+            "quotes": [
+              "4、拟增持方式：通过深圳证券交易所允许的方式，包括但不限于集中竞价、",
+              "大宗交易等直接或间接方式。"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "shares": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "shares_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "change_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "ratio_denominator": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_29",
+              "p2_line_30",
+              "p2_line_31"
+            ],
+            "quotes": [
+              "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期",
+              "不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后",
+              "顺延实施并及时披露。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "date_start": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_end": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_kind": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_29",
+              "p2_line_30",
+              "p2_line_31"
+            ],
+            "quotes": [
+              "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期",
+              "不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后",
+              "顺延实施并及时披露。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "price": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "currency": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_13",
+              "p2_line_14",
+              "p2_table_2_row_1_cell_3",
+              "p2_table_2_row_1_cell_1",
+              "p2_table_2_row_7_cell_3",
+              "p2_table_2_row_7_cell_1"
+            ],
+            "quotes": [
+              "2、拟增持金额：公司部分董事、高级管理人员拟合计增持金额不低于人民",
+              "币310万元，拟增持股份的金额情况如下：",
+              "拟增持金额下限（万元）",
+              "姓名",
+              "25",
+              "金 戈"
+            ],
+            "table_location": "正文 / 正文 / 1 / 1 / 7 / 7",
+            "status": "原文候选"
+          },
+          "holding_before": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_4_cell_3",
+              "p2_table_1_row_1_cell_3",
+              "p2_table_1_row_4_cell_1",
+              "p2_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "0",
+              "截至目前持股数（股）",
+              "金 戈",
+              "姓名"
+            ],
+            "table_location": "4 / 1 / 4 / 1",
+            "status": "原文候选"
+          },
+          "holding_after": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "holding_ratio_before": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_4_cell_4",
+              "p2_table_1_row_1_cell_4",
+              "p2_table_1_row_4_cell_1",
+              "p2_table_1_row_1_cell_1",
+              "p2_table_1_row_1_cell_3"
+            ],
+            "quotes": [
+              "0.0000%",
+              "占公司总股本比例",
+              "金 戈",
+              "姓名",
+              "截至目前持股数（股）"
+            ],
+            "table_location": "4 / 1 / 4 / 1 / 1",
+            "status": "原文候选"
+          },
+          "holding_ratio_after": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "event_status": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "counterparty": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          }
+        }
+      },
+      {
+        "event_type": "增持",
+        "subject_name": "史晓明",
+        "subject_role": "副总裁",
+        "direction": "增加",
+        "change_method": "集中竞价、大宗交易",
+        "shares": null,
+        "shares_raw": null,
+        "change_ratio": null,
+        "ratio_denominator": null,
+        "date_raw": "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后顺延实施并及时披露。",
+        "date_start": null,
+        "date_end": null,
+        "date_kind": "条件日期",
+        "price": null,
+        "amount": null,
+        "currency": "CNY",
+        "holding_before": 27.0,
+        "holding_after": null,
+        "holding_ratio_before": 1e-08,
+        "holding_ratio_after": null,
+        "event_status": "拟发生",
+        "counterparty": null,
+        "record_id": "source-plan-p2_table_2_row_8_cell_3",
+        "null_reasons": {
+          "event_type": null,
+          "subject_name": null,
+          "subject_role": null,
+          "direction": null,
+          "change_method": null,
+          "shares": "该主体仅披露拟增持金额下限，未披露确定交易股数；当前持股不能替代",
+          "shares_raw": "个人计划表仅列金额下限，未披露计划股数原文",
+          "change_ratio": "没有该个人确定增持股数及变动比例，不使用当前持股比例",
+          "ratio_denominator": "没有个人当次变动比例，持股表总股本分母不作该空值依据",
+          "date_raw": null,
+          "date_start": "披露日起相对期限并有窗口期及停牌顺延，没有确定开始交易日期",
+          "date_end": "相对六个月期限且停牌可能顺延，不能推算确定终止日期",
+          "date_kind": null,
+          "price": "计划明确不设价格区间，未披露确定成交价格",
+          "amount": "个人拟增持金额下限不是确定成交金额；界限及原文另存planned_bounds",
+          "currency": null,
+          "holding_before": null,
+          "holding_after": "计划尚未实施，未披露增持后持股数量",
+          "holding_ratio_before": null,
+          "holding_ratio_after": "计划尚未实施，未披露增持后持股比例",
+          "event_status": null,
+          "counterparty": "拟通过公开市场等方式增持，未披露该个人具体交易对方"
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "subject_name": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_2_row_8_cell_1",
+              "p2_table_2_row_1_cell_1"
+            ],
+            "quotes": [
+              "史晓明",
+              "姓名"
+            ],
+            "table_location": "8 / 1",
+            "status": "原文候选"
+          },
+          "subject_role": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_5_cell_2",
+              "p2_table_1_row_1_cell_2",
+              "p2_table_1_row_5_cell_1",
+              "p2_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "副总裁",
+              "职务",
+              "史晓明",
+              "姓名"
+            ],
+            "table_location": "5 / 1 / 5 / 1",
+            "status": "原文候选"
+          },
+          "direction": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "change_method": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_27",
+              "p2_line_28"
+            ],
+            "quotes": [
+              "4、拟增持方式：通过深圳证券交易所允许的方式，包括但不限于集中竞价、",
+              "大宗交易等直接或间接方式。"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "shares": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "shares_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "change_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "ratio_denominator": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_29",
+              "p2_line_30",
+              "p2_line_31"
+            ],
+            "quotes": [
+              "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期",
+              "不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后",
+              "顺延实施并及时披露。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "date_start": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_end": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_kind": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_29",
+              "p2_line_30",
+              "p2_line_31"
+            ],
+            "quotes": [
+              "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期",
+              "不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后",
+              "顺延实施并及时披露。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "price": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "currency": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_13",
+              "p2_line_14",
+              "p2_table_2_row_1_cell_3",
+              "p2_table_2_row_1_cell_1",
+              "p2_table_2_row_8_cell_3",
+              "p2_table_2_row_8_cell_1"
+            ],
+            "quotes": [
+              "2、拟增持金额：公司部分董事、高级管理人员拟合计增持金额不低于人民",
+              "币310万元，拟增持股份的金额情况如下：",
+              "拟增持金额下限（万元）",
+              "姓名",
+              "25",
+              "史晓明"
+            ],
+            "table_location": "正文 / 正文 / 1 / 1 / 8 / 8",
+            "status": "原文候选"
+          },
+          "holding_before": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_5_cell_3",
+              "p2_table_1_row_1_cell_3",
+              "p2_table_1_row_5_cell_1",
+              "p2_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "27",
+              "截至目前持股数（股）",
+              "史晓明",
+              "姓名"
+            ],
+            "table_location": "5 / 1 / 5 / 1",
+            "status": "原文候选"
+          },
+          "holding_after": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "holding_ratio_before": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_5_cell_4",
+              "p2_table_1_row_1_cell_4",
+              "p2_table_1_row_5_cell_1",
+              "p2_table_1_row_1_cell_1",
+              "p2_table_1_row_1_cell_3"
+            ],
+            "quotes": [
+              "0.000001%",
+              "占公司总股本比例",
+              "史晓明",
+              "姓名",
+              "截至目前持股数（股）"
+            ],
+            "table_location": "5 / 1 / 5 / 1 / 1",
+            "status": "原文候选"
+          },
+          "holding_ratio_after": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "event_status": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "counterparty": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          }
+        }
+      },
+      {
+        "event_type": "增持",
+        "subject_name": "李爽",
+        "subject_role": "财务总监",
+        "direction": "增加",
+        "change_method": "集中竞价、大宗交易",
+        "shares": null,
+        "shares_raw": null,
+        "change_ratio": null,
+        "ratio_denominator": null,
+        "date_raw": "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后顺延实施并及时披露。",
+        "date_start": null,
+        "date_end": null,
+        "date_kind": "条件日期",
+        "price": null,
+        "amount": null,
+        "currency": "CNY",
+        "holding_before": 0.0,
+        "holding_after": null,
+        "holding_ratio_before": 0.0,
+        "holding_ratio_after": null,
+        "event_status": "拟发生",
+        "counterparty": null,
+        "record_id": "source-plan-p2_table_2_row_9_cell_3",
+        "null_reasons": {
+          "event_type": null,
+          "subject_name": null,
+          "subject_role": null,
+          "direction": null,
+          "change_method": null,
+          "shares": "该主体仅披露拟增持金额下限，未披露确定交易股数；当前持股不能替代",
+          "shares_raw": "个人计划表仅列金额下限，未披露计划股数原文",
+          "change_ratio": "没有该个人确定增持股数及变动比例，不使用当前持股比例",
+          "ratio_denominator": "没有个人当次变动比例，持股表总股本分母不作该空值依据",
+          "date_raw": null,
+          "date_start": "披露日起相对期限并有窗口期及停牌顺延，没有确定开始交易日期",
+          "date_end": "相对六个月期限且停牌可能顺延，不能推算确定终止日期",
+          "date_kind": null,
+          "price": "计划明确不设价格区间，未披露确定成交价格",
+          "amount": "个人拟增持金额下限不是确定成交金额；界限及原文另存planned_bounds",
+          "currency": null,
+          "holding_before": null,
+          "holding_after": "计划尚未实施，未披露增持后持股数量",
+          "holding_ratio_before": null,
+          "holding_ratio_after": "计划尚未实施，未披露增持后持股比例",
+          "event_status": null,
+          "counterparty": "拟通过公开市场等方式增持，未披露该个人具体交易对方"
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "subject_name": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_2_row_9_cell_1",
+              "p2_table_2_row_1_cell_1"
+            ],
+            "quotes": [
+              "李 爽",
+              "姓名"
+            ],
+            "table_location": "9 / 1",
+            "status": "原文候选"
+          },
+          "subject_role": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_6_cell_2",
+              "p2_table_1_row_1_cell_2",
+              "p2_table_1_row_6_cell_1",
+              "p2_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "财务总监",
+              "职务",
+              "李 爽",
+              "姓名"
+            ],
+            "table_location": "6 / 1 / 6 / 1",
+            "status": "原文候选"
+          },
+          "direction": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "change_method": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_27",
+              "p2_line_28"
+            ],
+            "quotes": [
+              "4、拟增持方式：通过深圳证券交易所允许的方式，包括但不限于集中竞价、",
+              "大宗交易等直接或间接方式。"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "shares": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "shares_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "change_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "ratio_denominator": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_29",
+              "p2_line_30",
+              "p2_line_31"
+            ],
+            "quotes": [
+              "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期",
+              "不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后",
+              "顺延实施并及时披露。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "date_start": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_end": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "date_kind": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_29",
+              "p2_line_30",
+              "p2_line_31"
+            ],
+            "quotes": [
+              "5、增持计划实施的期限：自增持计划公告披露之日起不超过6个月，窗口期",
+              "不进行增持。增持计划实施期间，如遇公司股票停牌，增持计划将在股票复牌后",
+              "顺延实施并及时披露。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "price": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "currency": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_13",
+              "p2_line_14",
+              "p2_table_2_row_1_cell_3",
+              "p2_table_2_row_1_cell_1",
+              "p2_table_2_row_9_cell_3",
+              "p2_table_2_row_9_cell_1"
+            ],
+            "quotes": [
+              "2、拟增持金额：公司部分董事、高级管理人员拟合计增持金额不低于人民",
+              "币310万元，拟增持股份的金额情况如下：",
+              "拟增持金额下限（万元）",
+              "姓名",
+              "25",
+              "李 爽"
+            ],
+            "table_location": "正文 / 正文 / 1 / 1 / 9 / 9",
+            "status": "原文候选"
+          },
+          "holding_before": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_6_cell_3",
+              "p2_table_1_row_1_cell_3",
+              "p2_table_1_row_6_cell_1",
+              "p2_table_1_row_1_cell_1"
+            ],
+            "quotes": [
+              "0",
+              "截至目前持股数（股）",
+              "李 爽",
+              "姓名"
+            ],
+            "table_location": "6 / 1 / 6 / 1",
+            "status": "原文候选"
+          },
+          "holding_after": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "holding_ratio_before": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_table_1_row_6_cell_4",
+              "p2_table_1_row_1_cell_4",
+              "p2_table_1_row_6_cell_1",
+              "p2_table_1_row_1_cell_1",
+              "p2_table_1_row_1_cell_3"
+            ],
+            "quotes": [
+              "0.0000%",
+              "占公司总股本比例",
+              "李 爽",
+              "姓名",
+              "截至目前持股数（股）"
+            ],
+            "table_location": "6 / 1 / 6 / 1 / 1",
+            "status": "原文候选"
+          },
+          "holding_ratio_after": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "event_status": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_3"
+            ],
+            "quotes": [
+              "关于董事、高级管理人员增持公司股份计划的公告"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "counterparty": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          }
+        }
+      }
+    ]
+  },
+  "source_trace": [
+    {
+      "record_id": "source-plan-p2_table_2_row_2_cell_3",
+      "transaction_anchor": "p2_table_2_row_2_cell_3",
+      "origin": "AI_source_rule_plan_candidate_not_raw_model",
+      "physical_name_cell": "p2_table_2_row_2_cell_1"
+    },
+    {
+      "record_id": "source-plan-p2_table_2_row_3_cell_3",
+      "transaction_anchor": "p2_table_2_row_3_cell_3",
+      "origin": "AI_source_rule_plan_candidate_not_raw_model",
+      "physical_name_cell": "p2_table_2_row_3_cell_1"
+    },
+    {
+      "record_id": "source-plan-p2_table_2_row_4_cell_3",
+      "transaction_anchor": "p2_table_2_row_4_cell_3",
+      "origin": "AI_source_rule_plan_candidate_not_raw_model",
+      "physical_name_cell": "p2_table_2_row_4_cell_1"
+    },
+    {
+      "record_id": "source-plan-p2_table_2_row_5_cell_3",
+      "transaction_anchor": "p2_table_2_row_5_cell_3",
+      "origin": "AI_source_rule_plan_candidate_not_raw_model",
+      "physical_name_cell": "p2_table_2_row_5_cell_1"
+    },
+    {
+      "record_id": "source-plan-p2_table_2_row_6_cell_3",
+      "transaction_anchor": "p2_table_2_row_6_cell_3",
+      "origin": "AI_source_rule_plan_candidate_not_raw_model",
+      "physical_name_cell": "p2_table_2_row_6_cell_1"
+    },
+    {
+      "record_id": "source-plan-p2_table_2_row_7_cell_3",
+      "transaction_anchor": "p2_table_2_row_7_cell_3",
+      "origin": "AI_source_rule_plan_candidate_not_raw_model",
+      "physical_name_cell": "p2_table_2_row_7_cell_1"
+    },
+    {
+      "record_id": "source-plan-p2_table_2_row_8_cell_3",
+      "transaction_anchor": "p2_table_2_row_8_cell_3",
+      "origin": "AI_source_rule_plan_candidate_not_raw_model",
+      "physical_name_cell": "p2_table_2_row_8_cell_1"
+    },
+    {
+      "record_id": "source-plan-p2_table_2_row_9_cell_3",
+      "transaction_anchor": "p2_table_2_row_9_cell_3",
+      "origin": "AI_source_rule_plan_candidate_not_raw_model",
+      "physical_name_cell": "p2_table_2_row_9_cell_1"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "review_flags": [],
+    "business_exceptions": [],
+    "business_quality_accepted": false,
+    "source_proof_exceptions_v1420": [
+      {
+        "field": "currency",
+        "record_id": "source-plan-p2_table_2_row_2_cell_3",
+        "reason": "原文明确拟增持人民币，计划金额币种已证实；不表示实际成交价款"
+      },
+      {
+        "field": "currency",
+        "record_id": "source-plan-p2_table_2_row_3_cell_3",
+        "reason": "原文明确拟增持人民币，计划金额币种已证实；不表示实际成交价款"
+      },
+      {
+        "field": "currency",
+        "record_id": "source-plan-p2_table_2_row_4_cell_3",
+        "reason": "原文明确拟增持人民币，计划金额币种已证实；不表示实际成交价款"
+      },
+      {
+        "field": "currency",
+        "record_id": "source-plan-p2_table_2_row_5_cell_3",
+        "reason": "原文明确拟增持人民币，计划金额币种已证实；不表示实际成交价款"
+      },
+      {
+        "field": "currency",
+        "record_id": "source-plan-p2_table_2_row_6_cell_3",
+        "reason": "原文明确拟增持人民币，计划金额币种已证实；不表示实际成交价款"
+      },
+      {
+        "field": "currency",
+        "record_id": "source-plan-p2_table_2_row_7_cell_3",
+        "reason": "原文明确拟增持人民币，计划金额币种已证实；不表示实际成交价款"
+      },
+      {
+        "field": "currency",
+        "record_id": "source-plan-p2_table_2_row_8_cell_3",
+        "reason": "原文明确拟增持人民币，计划金额币种已证实；不表示实际成交价款"
+      },
+      {
+        "field": "currency",
+        "record_id": "source-plan-p2_table_2_row_9_cell_3",
+        "reason": "原文明确拟增持人民币，计划金额币种已证实；不表示实际成交价款"
+      },
+      {
+        "old_message": "holding_ratio_before: 前后表头与数据列不对应",
+        "source_relations": [
+          {
+            "relation": "same_page",
+            "ids": [
+              "p1_table_1_row_2_cell_4",
+              "p1_table_1_row_1_cell_4",
+              "p1_table_1_row_2_cell_1",
+              "p1_table_1_row_1_cell_1",
+              "p1_table_1_row_1_cell_3"
+            ]
+          },
+          {
+            "relation": "same_page",
+            "ids": [
+              "p1_table_1_row_3_cell_4",
+              "p1_table_1_row_1_cell_4",
+              "p1_table_1_row_3_cell_1",
+              "p1_table_1_row_1_cell_1",
+              "p1_table_1_row_1_cell_3"
+            ]
+          },
+          {
+            "relation": "same_page",
+            "ids": [
+              "p1_table_1_row_4_cell_4",
+              "p1_table_1_row_1_cell_4",
+              "p1_table_1_row_4_cell_1",
+              "p1_table_1_row_1_cell_1",
+              "p1_table_1_row_1_cell_3"
+            ]
+          },
+          {
+            "relation": "same_page",
+            "ids": [
+              "p2_table_1_row_2_cell_4",
+              "p2_table_1_row_1_cell_4",
+              "p2_table_1_row_2_cell_1",
+              "p2_table_1_row_1_cell_1",
+              "p2_table_1_row_1_cell_3"
+            ]
+          },
+          {
+            "relation": "same_page",
+            "ids": [
+              "p2_table_1_row_3_cell_4",
+              "p2_table_1_row_1_cell_4",
+              "p2_table_1_row_3_cell_1",
+              "p2_table_1_row_1_cell_1",
+              "p2_table_1_row_1_cell_3"
+            ]
+          },
+          {
+            "relation": "same_page",
+            "ids": [
+              "p2_table_1_row_4_cell_4",
+              "p2_table_1_row_1_cell_4",
+              "p2_table_1_row_4_cell_1",
+              "p2_table_1_row_1_cell_1",
+              "p2_table_1_row_1_cell_3"
+            ]
+          },
+          {
+            "relation": "same_page",
+            "ids": [
+              "p2_table_1_row_5_cell_4",
+              "p2_table_1_row_1_cell_4",
+              "p2_table_1_row_5_cell_1",
+              "p2_table_1_row_1_cell_1",
+              "p2_table_1_row_1_cell_3"
+            ]
+          },
+          {
+            "relation": "same_page",
+            "ids": [
+              "p2_table_1_row_6_cell_4",
+              "p2_table_1_row_1_cell_4",
+              "p2_table_1_row_6_cell_1",
+              "p2_table_1_row_1_cell_1",
+              "p2_table_1_row_1_cell_3"
+            ]
+          }
+        ],
+        "reason": "新增严格源关系证明，保留原校验报告；未放宽单位和主体要求"
+      }
+    ],
+    "source_proofs_v1422": [],
+    "business_issues_v1424": [],
+    "source_proofs_v1424": [],
+    "issues": [],
+    "error_counts": {
+      "format": 0,
+      "evidence": 0,
+      "business": 0
+    }
+  },
+  "valid": true,
+  "errors": [],
+  "source_changes": [
+    {
+      "record_id": "source-plan-p2_table_2_row_2_cell_3",
+      "field": "currency",
+      "before": null,
+      "after": "CNY",
+      "reason": "拟合计增持人民币条款直接引出该个人计划表；续行人民币拼接并绑定本行姓名/金额表头，不从万元推定币种",
+      "source_ids": [
+        "p2_line_13",
+        "p2_line_14",
+        "p2_table_2_row_1_cell_3",
+        "p2_table_2_row_1_cell_1",
+        "p2_table_2_row_2_cell_3",
+        "p2_table_2_row_2_cell_1"
+      ]
+    },
+    {
+      "record_id": "source-plan-p2_table_2_row_3_cell_3",
+      "field": "currency",
+      "before": null,
+      "after": "CNY",
+      "reason": "拟合计增持人民币条款直接引出该个人计划表；续行人民币拼接并绑定本行姓名/金额表头，不从万元推定币种",
+      "source_ids": [
+        "p2_line_13",
+        "p2_line_14",
+        "p2_table_2_row_1_cell_3",
+        "p2_table_2_row_1_cell_1",
+        "p2_table_2_row_3_cell_3",
+        "p2_table_2_row_3_cell_1"
+      ]
+    },
+    {
+      "record_id": "source-plan-p2_table_2_row_4_cell_3",
+      "field": "currency",
+      "before": null,
+      "after": "CNY",
+      "reason": "拟合计增持人民币条款直接引出该个人计划表；续行人民币拼接并绑定本行姓名/金额表头，不从万元推定币种",
+      "source_ids": [
+        "p2_line_13",
+        "p2_line_14",
+        "p2_table_2_row_1_cell_3",
+        "p2_table_2_row_1_cell_1",
+        "p2_table_2_row_4_cell_3",
+        "p2_table_2_row_4_cell_1"
+      ]
+    },
+    {
+      "record_id": "source-plan-p2_table_2_row_5_cell_3",
+      "field": "currency",
+      "before": null,
+      "after": "CNY",
+      "reason": "拟合计增持人民币条款直接引出该个人计划表；续行人民币拼接并绑定本行姓名/金额表头，不从万元推定币种",
+      "source_ids": [
+        "p2_line_13",
+        "p2_line_14",
+        "p2_table_2_row_1_cell_3",
+        "p2_table_2_row_1_cell_1",
+        "p2_table_2_row_5_cell_3",
+        "p2_table_2_row_5_cell_1"
+      ]
+    },
+    {
+      "record_id": "source-plan-p2_table_2_row_6_cell_3",
+      "field": "currency",
+      "before": null,
+      "after": "CNY",
+      "reason": "拟合计增持人民币条款直接引出该个人计划表；续行人民币拼接并绑定本行姓名/金额表头，不从万元推定币种",
+      "source_ids": [
+        "p2_line_13",
+        "p2_line_14",
+        "p2_table_2_row_1_cell_3",
+        "p2_table_2_row_1_cell_1",
+        "p2_table_2_row_6_cell_3",
+        "p2_table_2_row_6_cell_1"
+      ]
+    },
+    {
+      "record_id": "source-plan-p2_table_2_row_7_cell_3",
+      "field": "currency",
+      "before": null,
+      "after": "CNY",
+      "reason": "拟合计增持人民币条款直接引出该个人计划表；续行人民币拼接并绑定本行姓名/金额表头，不从万元推定币种",
+      "source_ids": [
+        "p2_line_13",
+        "p2_line_14",
+        "p2_table_2_row_1_cell_3",
+        "p2_table_2_row_1_cell_1",
+        "p2_table_2_row_7_cell_3",
+        "p2_table_2_row_7_cell_1"
+      ]
+    },
+    {
+      "record_id": "source-plan-p2_table_2_row_8_cell_3",
+      "field": "currency",
+      "before": "CNY",
+      "after": "CNY",
+      "reason": "拟合计增持人民币条款直接引出该个人计划表；续行人民币拼接并绑定本行姓名/金额表头，不从万元推定币种",
+      "source_ids": [
+        "p2_line_13",
+        "p2_line_14",
+        "p2_table_2_row_1_cell_3",
+        "p2_table_2_row_1_cell_1",
+        "p2_table_2_row_8_cell_3",
+        "p2_table_2_row_8_cell_1"
+      ]
+    },
+    {
+      "record_id": "source-plan-p2_table_2_row_9_cell_3",
+      "field": "currency",
+      "before": "CNY",
+      "after": "CNY",
+      "reason": "拟合计增持人民币条款直接引出该个人计划表；续行人民币拼接并绑定本行姓名/金额表头，不从万元推定币种",
+      "source_ids": [
+        "p2_line_13",
+        "p2_line_14",
+        "p2_table_2_row_1_cell_3",
+        "p2_table_2_row_1_cell_1",
+        "p2_table_2_row_9_cell_3",
+        "p2_table_2_row_9_cell_1"
+      ]
+    }
+  ],
+  "same_value_reference_changes": [],
+  "additional_disclosures": {
+    "planned_bounds": [
+      {
+        "record_id": "source-plan-p2_table_2_row_2_cell_3",
+        "kind": "lower_bound",
+        "value": 1000000.0,
+        "currency": "CNY",
+        "source_ids": [
+          "p2_table_2_row_2_cell_3",
+          "p2_table_2_row_1_cell_3",
+          "p2_table_2_row_2_cell_1",
+          "p2_table_2_row_1_cell_1"
+        ],
+        "quotes": [
+          "100",
+          "拟增持金额下限（万元）",
+          "张 锋",
+          "姓名"
+        ]
+      },
+      {
+        "record_id": "source-plan-p2_table_2_row_3_cell_3",
+        "kind": "lower_bound",
+        "value": 200000.0,
+        "currency": "CNY",
+        "source_ids": [
+          "p2_table_2_row_3_cell_3",
+          "p2_table_2_row_1_cell_3",
+          "p2_table_2_row_3_cell_1",
+          "p2_table_2_row_1_cell_1"
+        ],
+        "quotes": [
+          "20",
+          "拟增持金额下限（万元）",
+          "车汉澍",
+          "姓名"
+        ]
+      },
+      {
+        "record_id": "source-plan-p2_table_2_row_4_cell_3",
+        "kind": "lower_bound",
+        "value": 650000.0,
+        "currency": "CNY",
+        "source_ids": [
+          "p2_table_2_row_4_cell_3",
+          "p2_table_2_row_1_cell_3",
+          "p2_table_2_row_4_cell_1",
+          "p2_table_2_row_1_cell_1"
+        ],
+        "quotes": [
+          "65",
+          "拟增持金额下限（万元）",
+          "张翼飞",
+          "姓名"
+        ]
+      },
+      {
+        "record_id": "source-plan-p2_table_2_row_5_cell_3",
+        "kind": "lower_bound",
+        "value": 250000.0,
+        "currency": "CNY",
+        "source_ids": [
+          "p2_table_2_row_5_cell_3",
+          "p2_table_2_row_1_cell_3",
+          "p2_table_2_row_5_cell_1",
+          "p2_table_2_row_1_cell_1"
+        ],
+        "quotes": [
+          "25",
+          "拟增持金额下限（万元）",
+          "金 锐",
+          "姓名"
+        ]
+      },
+      {
+        "record_id": "source-plan-p2_table_2_row_6_cell_3",
+        "kind": "lower_bound",
+        "value": 250000.0,
+        "currency": "CNY",
+        "source_ids": [
+          "p2_table_2_row_6_cell_3",
+          "p2_table_2_row_1_cell_3",
+          "p2_table_2_row_6_cell_1",
+          "p2_table_2_row_1_cell_1"
+        ],
+        "quotes": [
+          "25",
+          "拟增持金额下限（万元）",
+          "张晓鹏",
+          "姓名"
+        ]
+      },
+      {
+        "record_id": "source-plan-p2_table_2_row_7_cell_3",
+        "kind": "lower_bound",
+        "value": 250000.0,
+        "currency": "CNY",
+        "source_ids": [
+          "p2_table_2_row_7_cell_3",
+          "p2_table_2_row_1_cell_3",
+          "p2_table_2_row_7_cell_1",
+          "p2_table_2_row_1_cell_1"
+        ],
+        "quotes": [
+          "25",
+          "拟增持金额下限（万元）",
+          "金 戈",
+          "姓名"
+        ]
+      },
+      {
+        "record_id": "source-plan-p2_table_2_row_8_cell_3",
+        "kind": "lower_bound",
+        "value": 250000.0,
+        "currency": "CNY",
+        "source_ids": [
+          "p2_table_2_row_8_cell_3",
+          "p2_table_2_row_1_cell_3",
+          "p2_table_2_row_8_cell_1",
+          "p2_table_2_row_1_cell_1"
+        ],
+        "quotes": [
+          "25",
+          "拟增持金额下限（万元）",
+          "史晓明",
+          "姓名"
+        ]
+      },
+      {
+        "record_id": "source-plan-p2_table_2_row_9_cell_3",
+        "kind": "lower_bound",
+        "value": 250000.0,
+        "currency": "CNY",
+        "source_ids": [
+          "p2_table_2_row_9_cell_3",
+          "p2_table_2_row_1_cell_3",
+          "p2_table_2_row_9_cell_1",
+          "p2_table_2_row_1_cell_1"
+        ],
+        "quotes": [
+          "25",
+          "拟增持金额下限（万元）",
+          "李 爽",
+          "姓名"
+        ]
+      }
+    ],
+    "plan_currency_relation": {
+      "currency": "CNY",
+      "source_ids": [
+        "p2_line_13",
+        "p2_line_14",
+        "p2_table_2_row_1_cell_3",
+        "p2_table_2_row_1_cell_1"
+      ],
+      "quotes": [
+        "2、拟增持金额：公司部分董事、高级管理人员拟合计增持金额不低于人民",
+        "币310万元，拟增持股份的金额情况如下：",
+        "拟增持金额下限（万元）",
+        "姓名"
+      ],
+      "personal_rows": [
+        "张锋",
+        "车汉澍",
+        "张翼飞",
+        "金锐",
+        "张晓鹏",
+        "金戈",
+        "史晓明",
+        "李爽"
+      ],
+      "actual_amount_still_null": true
+    }
+  },
+  "unresolved": [],
+  "prior_unresolved_preserved": [
+    {
+      "record_id": "source-plan-p2_table_2_row_6_cell_3",
+      "field": "currency",
+      "status": "insufficient_evidence",
+      "reason": "个人行未直接标注币种，虽表头含万元但无法唯一裁定该行币种归属",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    },
+    {
+      "record_id": "source-plan-p2_table_2_row_7_cell_3",
+      "field": "currency",
+      "status": "insufficient_evidence",
+      "reason": "个人行未直接标注币种，虽表头含万元但无法唯一裁定该行币种归属",
+      "source_refs": [],
+      "proposed_value": null,
+      "evidence": []
+    }
+  ],
+  "prior_source_unresolved_preserved": [],
+  "old_final_sha256": "7e0cf527925385b0333477f13e41820ad214e21d9d03a8998b2886dd2f7dfcce",
+  "human_review": false,
+  "independent_accuracy": false,
+  "origin": "AI原页源关系裁定；不是新模型原始抽取输出",
+  "coverage_findings": [],
+  "field_reviews": [],
+  "failed_parts": [],
+  "scope_reviews": []
+}

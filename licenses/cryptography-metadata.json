@@ -1,0 +1,14 @@
+{
+  "Name": "cryptography",
+  "Version": "50.0.1",
+  "License": null,
+  "License-Expression": "Apache-2.0 OR BSD-3-Clause",
+  "Home-page": null,
+  "source_urls": [
+    "changelog, https://cryptography.io/en/latest/changelog/",
+    "documentation, https://cryptography.io/",
+    "homepage, https://github.com/pyca/cryptography",
+    "issues, https://github.com/pyca/cryptography/issues",
+    "source, https://github.com/pyca/cryptography/"
+  ]
+}

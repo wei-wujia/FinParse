@@ -1,0 +1,136 @@
+{
+  "version": "1.6.41",
+  "port": 8896,
+  "reports": {
+    "business_evidence": "reports/business-evidence-review.json",
+    "acceptance": "reports/release-acceptance.json",
+    "target_model": "reports/target-model-v1620.json",
+    "generalization": "reports/generalization-live-v1621.json",
+    "live_revalidation": "reports/live-revalidation.json",
+    "program_replay": "reports/program-replay-runs.json",
+    "new_observation": "reports/new-announcement-observation.json",
+    "new_observation_program": "reports/new-observation-program-replays.json"
+  },
+  "groups": [
+    {
+      "key": "core_current",
+      "report": "reports/engineering-v1616.json",
+      "scope": "31份核心训练范围",
+      "stage": "源规则候选"
+    },
+    {
+      "key": "stress_current",
+      "report": "reports/stress-convergence-v1616.json",
+      "scope": "100份压力训练范围",
+      "stage": "源规则候选"
+    },
+    {
+      "key": "complex_new_program",
+      "report": "reports/complex-training-live-v1612-replay-v1616.json",
+      "scope": "新6份复杂训练范围",
+      "stage": "已有真实响应程序回放"
+    },
+    {
+      "key": "complex_old_program",
+      "report": "reports/complex-training-live-v1611-replay-v1616.json",
+      "scope": "旧6份复杂训练范围",
+      "stage": "已有真实响应程序回放"
+    },
+    {
+      "key": "complex_new_original",
+      "report": "reports/complex-training-live-v1612.json",
+      "scope": "新6份复杂训练范围",
+      "stage": "原真实模型流程历史登记"
+    },
+    {
+      "key": "complex_old_original",
+      "report": "reports/complex-training-live-v1611.json",
+      "scope": "旧6份复杂训练范围",
+      "stage": "原真实模型流程历史登记"
+    },
+    {
+      "key": "complex_live_current",
+      "report": "reports/complex-training-live-v1619-currency-v2.json",
+      "scope": "本版6份复杂训练范围",
+      "stage": "源位置提示及币种空值优先第二轮；原生成、模型修复与程序分别列示"
+    },
+    {
+      "key": "complex_live_guidance_v1",
+      "report": "reports/complex-training-live-v1619.json",
+      "scope": "同6份复杂训练范围",
+      "stage": "本版源位置提示首轮；不与第二轮或历史范围相加"
+    },
+    {
+      "key": "complex_live_previous_v1616",
+      "report": "reports/complex-training-live-v1616.json",
+      "scope": "历史6份复杂训练范围",
+      "stage": "v1.6.16真实复验；历史原始成绩保持"
+    },
+    {
+      "key": "complex_live_target_current",
+      "report": "reports/target-model-v1620.json",
+      "scope": "1份华侨城训练公告",
+      "stage": "完整引用链约束真实复验；不与历史六份合并计分"
+    },
+    {
+      "key": "complex_live_generalization_current",
+      "report": "reports/generalization-live-v1621.json",
+      "scope": "8份不同模板训练公告",
+      "stage": "训练范围开发泛化复验；原始模型、引用修复、模型修复及程序分别记录"
+    },
+    {
+      "key": "complex_generalization_program_current",
+      "report": "reports/generalization-program-replay-v1621.json",
+      "scope": "同8份不同模板训练公告",
+      "stage": "3份已有响应程序回放加5份原轮次候选；不计原始模型或独立质量"
+    },
+    {
+      "key": "training_expansion_current",
+      "report": "reports/development-templates.json",
+      "scope": "20份训练开发公告（原8份＋新增12份，不与压力批相加）",
+      "stage": "当前完整语义检查及源程序候选；保留上版11通过/9未通过快照，非原始模型成绩"
+    },
+    {
+      "key": "program_replay_current",
+      "report": "reports/program-replay-runs.json",
+      "scope": "20份训练开发公告；与已有训练批次重叠",
+      "stage": "新建程序回放运行；原运行保留，非原始模型成绩"
+    },
+    {
+      "key": "complex_live_revalidation_current",
+      "report": "reports/live-revalidation.json",
+      "scope": "v1.6.28历史8份训练公告真实复验",
+      "stage": "改进上下文与约束；原始模型、引用修复、限定模型修复、程序结果分别计数"
+    },
+    {
+      "key": "new_announcement_observation",
+      "report": "reports/new-announcement-observation.json",
+      "scope": "6份预先固定训练范围新公告首跑观察",
+      "stage": "保留首跑原始模型、引用修复、模型修复及程序候选；非独立质量"
+    },
+    {
+      "key": "new_observation_program",
+      "report": "reports/new-observation-program-replays.json",
+      "scope": "同6份首跑训练公告的后续程序回放",
+      "stage": "与首跑分别记录；5份通过、1份仍未通过，空值保留缺口，不证明字段完整"
+    }
+  ],
+  "legacy_groups": [
+    [
+      "shared_semantic_replay",
+      "reports/complex-training-live-v1612-replay-v1613.json"
+    ],
+    [
+      "historical_semantic_replay",
+      "reports/complex-training-live-v1611-replay-v1613.json"
+    ],
+    [
+      "core_source_rules_v1613",
+      "reports/engineering-v1613.json"
+    ],
+    [
+      "stress_source_v1613",
+      "reports/stress-convergence-v1613.json"
+    ]
+  ]
+}

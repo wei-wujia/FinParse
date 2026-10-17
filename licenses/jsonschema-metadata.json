@@ -1,0 +1,16 @@
+{
+  "Name": "jsonschema",
+  "Version": "4.26.0",
+  "License": null,
+  "License-Expression": "MIT",
+  "Home-page": null,
+  "source_urls": [
+    "Homepage, https://github.com/python-jsonschema/jsonschema",
+    "Documentation, https://python-jsonschema.readthedocs.io/",
+    "Issues, https://github.com/python-jsonschema/jsonschema/issues/",
+    "Funding, https://github.com/sponsors/Julian",
+    "Tidelift, https://tidelift.com/subscription/pkg/pypi-jsonschema?utm_source=pypi-jsonschema&utm_medium=referral&utm_campaign=pypi-link",
+    "Changelog, https://github.com/python-jsonschema/jsonschema/blob/main/CHANGELOG.rst",
+    "Source, https://github.com/python-jsonschema/jsonschema"
+  ]
+}

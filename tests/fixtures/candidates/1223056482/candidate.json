@@ -1,0 +1,1403 @@
+{
+  "version": "1.4.29",
+  "time": "2026-10-06T05:09:08.296304+00:00",
+  "announcement_id": "1223056482",
+  "doc_type": "bid",
+  "payload": {
+    "scope_label": "目标公告",
+    "scope_reason": "公告同时明确披露同一核心项目的既有中标事实与本次拟出资。保留原文明示的既有中标，不将其日期改为本次出资日期；投资额不作中标金额。较早日期不能单独证明已经在其他公告披露，是否首次披露未核实。",
+    "events": [
+      {
+        "event_type": "正式中标",
+        "project_name": "南京江宁滨江经济开发区暨新材料产业园生态环境导向开发(EOD)项目社会投资人+工程总承包+运营(F+EPC+O)",
+        "tenderer": "南京江宁滨江经济开发区管理委员会",
+        "winning_entity": "山东省路桥集团有限公司（牵头方）联合体",
+        "event_status": "已中标",
+        "amount": null,
+        "currency": null,
+        "amount_scope": null,
+        "amount_raw": null,
+        "company_amount": null,
+        "company_amount_raw": "中标工程建安费15.14亿元、中标设计费0.40亿元",
+        "consortium_members": "山东省路桥集团有限公司、山东高速生态环境集团有限公司、中铁二十五局集团有限公司、浙江慕安私募基金管理有限公司、山东省交通规划设计院集团有限公司、中节能(湖州)科技城投资建设发展有限公司、中工武大设计集团有限公司",
+        "consortium_share_ratio": null,
+        "announcement_date": "2025-04-10",
+        "notification_date": "2024-10-22",
+        "duration_raw": "合作期限为25年，其中建设期5年，运营期20年",
+        "project_identifier": null,
+        "conditions_raw": null,
+        "record_id": "part1-bid_2025_19_001",
+        "null_reasons": {
+          "event_type": null,
+          "project_name": null,
+          "tenderer": null,
+          "winning_entity": null,
+          "event_status": null,
+          "amount": "引用为项目总投资及建设投资构成，未披露唯一中标总金额；投资额不能当中标额",
+          "currency": "中标费用条款未直接明示币种，不依据万元/亿元或投资条款推定",
+          "amount_scope": "仅披露投资规模，不能确立中标总金额或其口径；投资原文另存money_components",
+          "amount_raw": "仅披露投资规模，不能确立中标总金额或其口径；投资原文另存money_components",
+          "company_amount": "原文分列工程建安费和设计费两个组成金额，没有单一公司总中标额；不求和、不只取其中一项",
+          "company_amount_raw": null,
+          "consortium_members": null,
+          "consortium_share_ratio": "公告未披露联合体各成员方的股权比例或份额比例，仅披露了公司子公司的中标金额，无法确定联合体份额比例。",
+          "announcement_date": null,
+          "notification_date": null,
+          "duration_raw": null,
+          "project_identifier": "公告未披露项目编号或招标编号，仅有项目名称。",
+          "conditions_raw": "本次国资审核针对出资关联交易，未明确披露原中标条件"
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_19",
+              "p1_line_20"
+            ],
+            "quotes": [
+              "2024 年 10 月 22 日，路桥集团作为牵头方的联合体被确定为南京 EOD 项目",
+              "中标方，其中公司子公司中标工程建安费 15.14 亿元、中标设计费 0.40 亿元。"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "project_name": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_8",
+              "p1_line_9",
+              "p1_line_10",
+              "p1_line_11"
+            ],
+            "quotes": [
+              "京江宁滨江经济开发区暨新材料产业园生态环境导向开发(EOD)项目社会投资",
+              "人+工程总承包+运营(F+EPC+O)招标文件》（以下简称“《招标文件》”），公",
+              "开选聘南京江宁滨江经济开发区暨新材料产业园生态环境导向开发(EOD)项目",
+              "社会投资人+工程总承包+运营(F+EPC+O)（以下简称“南京 EOD 项目”或“本项"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "tenderer": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_7"
+            ],
+            "quotes": [
+              "（一）2024 年 9 月，招标人南京江宁滨江经济开发区管理委员会发布《南"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "winning_entity": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_13",
+              "p1_line_14",
+              "p1_line_15",
+              "p1_line_16",
+              "p1_line_17",
+              "p1_line_18",
+              "p1_line_19"
+            ],
+            "quotes": [
+              "司”）子公司山东省路桥集团有限公司（以下简称“路桥集团”）牵头组建联",
+              "合体共同参与投标，成员方为山东高速生态环境集团有限公司（以下简称“生",
+              "态环境集团”）、中铁二十五局集团有限公司、浙江慕安私募基金管理有限公",
+              "司（以下简称“慕安基金”）、山东省交通规划设计院集团有限公司、中节能(湖",
+              "州)科技城投资建设发展有限公司及公司子公司中工武大设计集团有限公司（以",
+              "下简称“中工武大”）。",
+              "2024 年 10 月 22 日，路桥集团作为牵头方的联合体被确定为南京 EOD 项目"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "event_status": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_19"
+            ],
+            "quotes": [
+              "2024 年 10 月 22 日，路桥集团作为牵头方的联合体被确定为南京 EOD 项目"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "原文候选"
+          },
+          "currency": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "原文候选"
+          },
+          "amount_scope": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "原文候选"
+          },
+          "amount_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "原文候选"
+          },
+          "company_amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "原文候选"
+          },
+          "company_amount_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_20"
+            ],
+            "quotes": [
+              "中标方，其中公司子公司中标工程建安费 15.14 亿元、中标设计费 0.40 亿元。"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "consortium_members": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_13",
+              "p1_line_14",
+              "p1_line_15",
+              "p1_line_16",
+              "p1_line_17",
+              "p1_line_18"
+            ],
+            "quotes": [
+              "司”）子公司山东省路桥集团有限公司（以下简称“路桥集团”）牵头组建联",
+              "合体共同参与投标，成员方为山东高速生态环境集团有限公司（以下简称“生",
+              "态环境集团”）、中铁二十五局集团有限公司、浙江慕安私募基金管理有限公",
+              "司（以下简称“慕安基金”）、山东省交通规划设计院集团有限公司、中节能(湖",
+              "州)科技城投资建设发展有限公司及公司子公司中工武大设计集团有限公司（以",
+              "下简称“中工武大”）。"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "consortium_share_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "announcement_date": {
+            "page": [
+              21
+            ],
+            "block_ids": [
+              "p21_line_22"
+            ],
+            "quotes": [
+              "2025 年 4 月 10 日"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "notification_date": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_19"
+            ],
+            "quotes": [
+              "2024 年 10 月 22 日，路桥集团作为牵头方的联合体被确定为南京 EOD 项目"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "duration_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_19"
+            ],
+            "quotes": [
+              "万元。本项目合作期限为 25 年，其中建设期 5 年，运营期 20 年。"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "project_identifier": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "conditions_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "原文候选"
+          }
+        }
+      }
+    ]
+  },
+  "source_trace": [
+    {
+      "record_id": "part1-bid_2025_19_001",
+      "transaction_anchor": "p1_line_19",
+      "evidence_method": "仅展开模型所选区块；不补造缺失引用",
+      "business_values_unchanged": true,
+      "part": 1,
+      "source_record_id": "bid_2025_19_001"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "review_flags": [],
+    "business_exceptions": [],
+    "business_quality_accepted": false,
+    "business_issues_v1424": [],
+    "source_proofs_v1424": [],
+    "issues": [],
+    "error_counts": {
+      "format": 0,
+      "evidence": 0,
+      "business": 0
+    }
+  },
+  "valid": true,
+  "errors": [],
+  "source_changes": [
+    {
+      "field": "scope_label/events",
+      "before": {
+        "scope_label": "目标公告",
+        "events": 1
+      },
+      "after": {
+        "scope_label": "目标公告",
+        "events": 0
+      },
+      "reason": "公告同时明确披露同一核心项目的既有中标事实与本次拟出资。保留原文明示的既有中标，不将其日期改为本次出资日期；投资额不作中标金额。较早日期不能单独证明已经在其他公告披露，是否首次披露未核实。",
+      "source_ids": [
+        "p1_line_19",
+        "p1_line_20",
+        "p1_line_21",
+        "p1_line_22",
+        "p1_line_23",
+        "p1_line_24",
+        "p2_line_1",
+        "p2_line_2",
+        "p2_line_3",
+        "p2_line_4"
+      ]
+    },
+    {
+      "record_id": "part1-bid_2025_19_001",
+      "field": "conditions_raw",
+      "before": "尚需履行国有资产管理部门的审核程序",
+      "after": null,
+      "reason": "所引国资审核程序针对本次出资关联交易，不是原中标的条件；原文另存投资事项",
+      "source_ids": []
+    },
+    {
+      "record_id": "part1-bid_2025_19_001",
+      "field": "currency",
+      "before": "CNY",
+      "after": null,
+      "reason": "中标费用条款仅列亿元，未明示币种；不借用项目投资或注册资本币种",
+      "source_ids": []
+    },
+    {
+      "record_id": "part1-bid_2025_19_001",
+      "field": "announcement_date",
+      "before": null,
+      "after": "2025-04-10",
+      "reason": "PDF最后一页明确公告落款日期；平台发布时间另存，不替代中标日期",
+      "source_ids": [
+        "p21_line_22"
+      ]
+    }
+  ],
+  "same_value_reference_changes": [],
+  "additional_disclosures": {
+    "money_components": [
+      {
+        "field": "amount",
+        "before": 4591600700,
+        "original_evidence": {
+          "page": [
+            2
+          ],
+          "block_ids": [
+            "p2_line_16",
+            "p2_line_17",
+            "p2_line_18",
+            "p2_line_19"
+          ],
+          "quotes": [
+            "大路，规划用地面积约 3.82km²。项目总投资约为 459,160.07 万元，其中建设",
+            "投资 423,777.32 万元（工程费用 318,791.99 万元，工程建设其他费用 84,138.26",
+            "万元，预备费 20,847.07 万元），铺底流动资金 157 万元，建设期利息 35,255.75",
+            "万元。本项目合作期限为 25 年，其中建设期 5 年，运营期 20 年。"
+          ],
+          "table_location": "p2:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c",
+          "status": "模型选择引用/程序原文复制"
+        }
+      },
+      {
+        "field": "company_amount",
+        "before": 1514000000,
+        "original_evidence": {
+          "page": [
+            1
+          ],
+          "block_ids": [
+            "p1_line_19",
+            "p1_line_20"
+          ],
+          "quotes": [
+            "2024 年 10 月 22 日，路桥集团作为牵头方的联合体被确定为南京 EOD 项目",
+            "中标方，其中公司子公司中标工程建安费 15.14 亿元、中标设计费 0.40 亿元。"
+          ],
+          "table_location": "正文 / 正文",
+          "status": "原文候选"
+        }
+      }
+    ],
+    "historical_bid_disclosures": {
+      "payload": {
+        "scope_label": "目标公告",
+        "scope_reason": "分块源锚点合并；范围及跨块字段关联仍需业务复核",
+        "events": [
+          {
+            "event_type": "正式中标",
+            "project_name": "南京江宁滨江经济开发区暨新材料产业园生态环境导向开发(EOD)项目社会投资人+工程总承包+运营(F+EPC+O)",
+            "tenderer": "南京江宁滨江经济开发区管理委员会",
+            "winning_entity": "山东省路桥集团有限公司（牵头方）联合体",
+            "event_status": "已中标",
+            "amount": null,
+            "currency": "CNY",
+            "amount_scope": null,
+            "amount_raw": null,
+            "company_amount": null,
+            "company_amount_raw": "中标工程建安费15.14亿元、中标设计费0.40亿元",
+            "consortium_members": "山东省路桥集团有限公司、山东高速生态环境集团有限公司、中铁二十五局集团有限公司、浙江慕安私募基金管理有限公司、山东省交通规划设计院集团有限公司、中节能(湖州)科技城投资建设发展有限公司、中工武大设计集团有限公司",
+            "consortium_share_ratio": null,
+            "announcement_date": null,
+            "notification_date": "2024-10-22",
+            "duration_raw": "合作期限为25年，其中建设期5年，运营期20年",
+            "project_identifier": null,
+            "conditions_raw": "尚需履行国有资产管理部门的审核程序",
+            "record_id": "part1-bid_2025_19_001",
+            "null_reasons": {
+              "event_type": null,
+              "project_name": null,
+              "tenderer": null,
+              "winning_entity": null,
+              "event_status": null,
+              "amount": "引用为项目总投资及建设投资构成，未披露唯一中标总金额；投资额不能当中标额",
+              "currency": null,
+              "amount_scope": "仅披露投资规模，不能确立中标总金额或其口径；投资原文另存money_components",
+              "amount_raw": "仅披露投资规模，不能确立中标总金额或其口径；投资原文另存money_components",
+              "company_amount": "原文分列工程建安费和设计费两个组成金额，没有单一公司总中标额；不求和、不只取其中一项",
+              "company_amount_raw": null,
+              "consortium_members": null,
+              "consortium_share_ratio": "公告未披露联合体各成员方的股权比例或份额比例，仅披露了公司子公司的中标金额，无法确定联合体份额比例。",
+              "announcement_date": "公告未披露公告日期，仅披露证券代码和公告编号，无具体日期。",
+              "notification_date": null,
+              "duration_raw": null,
+              "project_identifier": "公告未披露项目编号或招标编号，仅有项目名称。",
+              "conditions_raw": null
+            },
+            "evidence": {
+              "event_type": {
+                "page": [
+                  1
+                ],
+                "block_ids": [
+                  "p1_line_19",
+                  "p1_line_20"
+                ],
+                "quotes": [
+                  "2024 年 10 月 22 日，路桥集团作为牵头方的联合体被确定为南京 EOD 项目",
+                  "中标方，其中公司子公司中标工程建安费 15.14 亿元、中标设计费 0.40 亿元。"
+                ],
+                "table_location": "p1:t正文:r:c / p1:t正文:r:c",
+                "status": "模型选择引用/程序原文复制"
+              },
+              "project_name": {
+                "page": [
+                  1
+                ],
+                "block_ids": [
+                  "p1_line_8",
+                  "p1_line_9",
+                  "p1_line_10",
+                  "p1_line_11"
+                ],
+                "quotes": [
+                  "京江宁滨江经济开发区暨新材料产业园生态环境导向开发(EOD)项目社会投资",
+                  "人+工程总承包+运营(F+EPC+O)招标文件》（以下简称“《招标文件》”），公",
+                  "开选聘南京江宁滨江经济开发区暨新材料产业园生态环境导向开发(EOD)项目",
+                  "社会投资人+工程总承包+运营(F+EPC+O)（以下简称“南京 EOD 项目”或“本项"
+                ],
+                "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+                "status": "模型选择引用/程序原文复制"
+              },
+              "tenderer": {
+                "page": [
+                  1
+                ],
+                "block_ids": [
+                  "p1_line_7"
+                ],
+                "quotes": [
+                  "（一）2024 年 9 月，招标人南京江宁滨江经济开发区管理委员会发布《南"
+                ],
+                "table_location": "p1:t正文:r:c",
+                "status": "模型选择引用/程序原文复制"
+              },
+              "winning_entity": {
+                "page": [
+                  1
+                ],
+                "block_ids": [
+                  "p1_line_13",
+                  "p1_line_14",
+                  "p1_line_15",
+                  "p1_line_16",
+                  "p1_line_17",
+                  "p1_line_18",
+                  "p1_line_19"
+                ],
+                "quotes": [
+                  "司”）子公司山东省路桥集团有限公司（以下简称“路桥集团”）牵头组建联",
+                  "合体共同参与投标，成员方为山东高速生态环境集团有限公司（以下简称“生",
+                  "态环境集团”）、中铁二十五局集团有限公司、浙江慕安私募基金管理有限公",
+                  "司（以下简称“慕安基金”）、山东省交通规划设计院集团有限公司、中节能(湖",
+                  "州)科技城投资建设发展有限公司及公司子公司中工武大设计集团有限公司（以",
+                  "下简称“中工武大”）。",
+                  "2024 年 10 月 22 日，路桥集团作为牵头方的联合体被确定为南京 EOD 项目"
+                ],
+                "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+                "status": "模型选择引用/程序原文复制"
+              },
+              "event_status": {
+                "page": [
+                  1
+                ],
+                "block_ids": [
+                  "p1_line_19"
+                ],
+                "quotes": [
+                  "2024 年 10 月 22 日，路桥集团作为牵头方的联合体被确定为南京 EOD 项目"
+                ],
+                "table_location": "p1:t正文:r:c",
+                "status": "模型选择引用/程序原文复制"
+              },
+              "amount": {
+                "page": [],
+                "block_ids": [],
+                "quotes": [],
+                "table_location": "",
+                "status": "原文候选"
+              },
+              "currency": {
+                "page": [
+                  2
+                ],
+                "block_ids": [
+                  "p2_line_16",
+                  "p2_line_17",
+                  "p2_line_18",
+                  "p2_line_19"
+                ],
+                "quotes": [
+                  "大路，规划用地面积约 3.82km²。项目总投资约为 459,160.07 万元，其中建设",
+                  "投资 423,777.32 万元（工程费用 318,791.99 万元，工程建设其他费用 84,138.26",
+                  "万元，预备费 20,847.07 万元），铺底流动资金 157 万元，建设期利息 35,255.75",
+                  "万元。本项目合作期限为 25 年，其中建设期 5 年，运营期 20 年。"
+                ],
+                "table_location": "p2:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c",
+                "status": "模型选择引用/程序原文复制"
+              },
+              "amount_scope": {
+                "page": [],
+                "block_ids": [],
+                "quotes": [],
+                "table_location": "",
+                "status": "原文候选"
+              },
+              "amount_raw": {
+                "page": [],
+                "block_ids": [],
+                "quotes": [],
+                "table_location": "",
+                "status": "原文候选"
+              },
+              "company_amount": {
+                "page": [],
+                "block_ids": [],
+                "quotes": [],
+                "table_location": "",
+                "status": "原文候选"
+              },
+              "company_amount_raw": {
+                "page": [
+                  1
+                ],
+                "block_ids": [
+                  "p1_line_20"
+                ],
+                "quotes": [
+                  "中标方，其中公司子公司中标工程建安费 15.14 亿元、中标设计费 0.40 亿元。"
+                ],
+                "table_location": "p1:t正文:r:c",
+                "status": "模型选择引用/程序原文复制"
+              },
+              "consortium_members": {
+                "page": [
+                  1
+                ],
+                "block_ids": [
+                  "p1_line_13",
+                  "p1_line_14",
+                  "p1_line_15",
+                  "p1_line_16",
+                  "p1_line_17",
+                  "p1_line_18"
+                ],
+                "quotes": [
+                  "司”）子公司山东省路桥集团有限公司（以下简称“路桥集团”）牵头组建联",
+                  "合体共同参与投标，成员方为山东高速生态环境集团有限公司（以下简称“生",
+                  "态环境集团”）、中铁二十五局集团有限公司、浙江慕安私募基金管理有限公",
+                  "司（以下简称“慕安基金”）、山东省交通规划设计院集团有限公司、中节能(湖",
+                  "州)科技城投资建设发展有限公司及公司子公司中工武大设计集团有限公司（以",
+                  "下简称“中工武大”）。"
+                ],
+                "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+                "status": "模型选择引用/程序原文复制"
+              },
+              "consortium_share_ratio": {
+                "page": [],
+                "block_ids": [],
+                "quotes": [],
+                "table_location": "",
+                "status": "缺失"
+              },
+              "announcement_date": {
+                "page": [],
+                "block_ids": [],
+                "quotes": [],
+                "table_location": "",
+                "status": "缺失"
+              },
+              "notification_date": {
+                "page": [
+                  1
+                ],
+                "block_ids": [
+                  "p1_line_19"
+                ],
+                "quotes": [
+                  "2024 年 10 月 22 日，路桥集团作为牵头方的联合体被确定为南京 EOD 项目"
+                ],
+                "table_location": "p1:t正文:r:c",
+                "status": "模型选择引用/程序原文复制"
+              },
+              "duration_raw": {
+                "page": [
+                  2
+                ],
+                "block_ids": [
+                  "p2_line_19"
+                ],
+                "quotes": [
+                  "万元。本项目合作期限为 25 年，其中建设期 5 年，运营期 20 年。"
+                ],
+                "table_location": "p2:t正文:r:c",
+                "status": "模型选择引用/程序原文复制"
+              },
+              "project_identifier": {
+                "page": [],
+                "block_ids": [],
+                "quotes": [],
+                "table_location": "",
+                "status": "缺失"
+              },
+              "conditions_raw": {
+                "page": [
+                  2
+                ],
+                "block_ids": [
+                  "p2_line_5"
+                ],
+                "quotes": [
+                  "需提交公司股东大会审议，尚需履行国有资产管理部门的审核程序。"
+                ],
+                "table_location": "p2:t正文:r:c",
+                "status": "模型选择引用/程序原文复制"
+              }
+            }
+          }
+        ]
+      },
+      "source_trace": [
+        {
+          "record_id": "part1-bid_2025_19_001",
+          "transaction_anchor": "p1_line_19",
+          "evidence_method": "仅展开模型所选区块；不补造缺失引用",
+          "business_values_unchanged": true,
+          "part": 1,
+          "source_record_id": "bid_2025_19_001"
+        }
+      ],
+      "status": "历史披露视图，未计为本次新中标",
+      "policy": {
+        "policy": "focal_project_disclosed_bid_v1429_r2",
+        "historical_bid_date": "2024-10-22",
+        "announcement_year": 2025,
+        "current_matter": "拟出资及关联交易审议",
+        "scope_label": "目标公告",
+        "events_current_bid": 0,
+        "disclosed_focal_bid_events": 1,
+        "reason": "公告同时明确披露同一核心项目的既有中标事实与本次拟出资。保留原文明示的既有中标，不将其日期改为本次出资日期；投资额不作中标金额。较早日期不能单独证明已经在其他公告披露，是否首次披露未核实。",
+        "source_ids": [
+          "p1_line_19",
+          "p1_line_20",
+          "p1_line_21",
+          "p1_line_22",
+          "p1_line_23",
+          "p1_line_24",
+          "p2_line_1",
+          "p2_line_2",
+          "p2_line_3",
+          "p2_line_4"
+        ],
+        "quotes": [
+          "2024 年 10 月 22 日，路桥集团作为牵头方的联合体被确定为南京 EOD 项目",
+          "中标方，其中公司子公司中标工程建安费 15.14 亿元、中标设计费 0.40 亿元。",
+          "为积极响应本项目招标文件，路桥集团拟以自有资金或指定第三方出资",
+          "34,839.23 万元，与联合体成员生态环境集团、慕安基金以增资形式入股本项目",
+          "省级 EOD 库申报实施主体南京江南循环经济投资发展有限公司（以下简称 “南",
+          "京江南循环经济公司”、“项目公司”）。",
+          "（二）上述联合体出资方中生态环境集团与本公司同属本公司控股股东山",
+          "东高速集团有限公司（以下简称“高速集团”）控制下的关联方，本次出资构",
+          "成关联交易，已经公司第十届董事会第八次会议审议通过，关联董事马宁先生",
+          "回避表决。公司独立董事已召开专门会议同意上述关联交易事项。本次交易无"
+        ],
+        "scope_is_for": "公告披露的核心项目中标事实；当前拟出资另存，明确区分发生与披露日期"
+      }
+    },
+    "current_matter_scope": {
+      "policy": "focal_project_disclosed_bid_v1429_r2",
+      "historical_bid_date": "2024-10-22",
+      "announcement_year": 2025,
+      "current_matter": "拟出资及关联交易审议",
+      "scope_label": "目标公告",
+      "events_current_bid": 0,
+      "disclosed_focal_bid_events": 1,
+      "reason": "公告同时明确披露同一核心项目的既有中标事实与本次拟出资。保留原文明示的既有中标，不将其日期改为本次出资日期；投资额不作中标金额。较早日期不能单独证明已经在其他公告披露，是否首次披露未核实。",
+      "source_ids": [
+        "p1_line_19",
+        "p1_line_20",
+        "p1_line_21",
+        "p1_line_22",
+        "p1_line_23",
+        "p1_line_24",
+        "p2_line_1",
+        "p2_line_2",
+        "p2_line_3",
+        "p2_line_4"
+      ],
+      "quotes": [
+        "2024 年 10 月 22 日，路桥集团作为牵头方的联合体被确定为南京 EOD 项目",
+        "中标方，其中公司子公司中标工程建安费 15.14 亿元、中标设计费 0.40 亿元。",
+        "为积极响应本项目招标文件，路桥集团拟以自有资金或指定第三方出资",
+        "34,839.23 万元，与联合体成员生态环境集团、慕安基金以增资形式入股本项目",
+        "省级 EOD 库申报实施主体南京江南循环经济投资发展有限公司（以下简称 “南",
+        "京江南循环经济公司”、“项目公司”）。",
+        "（二）上述联合体出资方中生态环境集团与本公司同属本公司控股股东山",
+        "东高速集团有限公司（以下简称“高速集团”）控制下的关联方，本次出资构",
+        "成关联交易，已经公司第十届董事会第八次会议审议通过，关联董事马宁先生",
+        "回避表决。公司独立董事已召开专门会议同意上述关联交易事项。本次交易无"
+      ],
+      "scope_is_for": "公告披露的核心项目中标事实；当前拟出资另存，明确区分发生与披露日期"
+    }
+  },
+  "unresolved": [],
+  "prior_unresolved_preserved": [
+    {
+      "coverage_finding": {
+        "kind": "missing_event",
+        "reason": "公告中提及中标南京EOD项目，但未提供中标金额或中标日期等具体中标事件信息，仅描述项目总投资及出资安排。",
+        "source_refs": [
+          "B0003",
+          "B0115"
+        ],
+        "evidence": [
+          {
+            "block_id": "p1_line_3",
+            "page": 1,
+            "bbox": [
+              70.104,
+              139.65199999999993,
+              528.57704,
+              161.61199999999997
+            ],
+            "quote": "关于中标南京 EOD 项目并出资的关联交易公告"
+          },
+          {
+            "block_id": "p7_line_19",
+            "page": 7,
+            "bbox": [
+              87.504,
+              586.4496399999999,
+              539.72728,
+              600.48964
+            ],
+            "quote": "本项目总投资 459,160.07 万元，其中建设投资 423,777.32 万元，铺底流"
+          }
+        ],
+        "disposition": "unresolved",
+        "disposition_reason": "没有足够源依据关闭；原提示及错误保留。"
+      }
+    },
+    {
+      "coverage_finding": {
+        "kind": "missing_event",
+        "reason": "公告涉及关联交易出资，但未明确具体交易金额或股权变动比例，仅描述增资扩股计划。",
+        "source_refs": [
+          "B0128",
+          "B0130"
+        ],
+        "evidence": [
+          {
+            "block_id": "p8_line_7",
+            "page": 8,
+            "bbox": [
+              87.504,
+              250.42964000000006,
+              539.7092799999999,
+              264.46964
+            ],
+            "quote": "南京江南循环经济投资发展有限公司现注册资本金 10,000 万元（已实缴"
+          },
+          {
+            "block_id": "p8_line_9",
+            "page": 8,
+            "bbox": [
+              59.544,
+              306.46964,
+              539.4349599999998,
+              320.50964
+            ],
+            "quote": "例分别以货币出资方式对其增资至 69,000 万元，南京滨江投资发展有限公司占"
+          }
+        ],
+        "disposition": "unresolved",
+        "disposition_reason": "没有足够源依据关闭；原提示及错误保留。"
+      }
+    },
+    {
+      "coverage_finding": {
+        "kind": "missing_event",
+        "reason": "公告标题提及中标南京EOD项目，但文本中未提供中标金额、中标日期、中标主体等关键信息，无法构建中标事件。",
+        "source_refs": [
+          "B0003"
+        ],
+        "evidence": [
+          {
+            "block_id": "p1_line_3",
+            "page": 1,
+            "bbox": [
+              70.104,
+              139.65199999999993,
+              528.57704,
+              161.61199999999997
+            ],
+            "quote": "关于中标南京 EOD 项目并出资的关联交易公告"
+          }
+        ],
+        "disposition": "unresolved",
+        "disposition_reason": "没有足够源依据关闭；原提示及错误保留。"
+      }
+    },
+    {
+      "coverage_finding": {
+        "kind": "missing_event",
+        "reason": "公告涉及出资关联交易，但文本中仅有公司章程的出资计划，未明确实际出资行为及金额，无法确认出资事件。",
+        "source_refs": [
+          "B0165",
+          "B0166",
+          "B0167",
+          "B0168",
+          "B0169",
+          "B0170",
+          "B0171",
+          "B0172",
+          "B0173",
+          "B0174",
+          "B0175",
+          "B0176",
+          "B0177",
+          "B0178",
+          "B0179",
+          "B0180",
+          "B0181",
+          "B0182",
+          "B0183",
+          "B0184",
+          "B0185",
+          "B0186",
+          "B0187",
+          "B0188",
+          "B0189",
+          "B0190",
+          "B0191",
+          "B0192"
+        ],
+        "evidence": [
+          {
+            "block_id": "p16_line_8",
+            "page": 16,
+            "bbox": [
+              87.504,
+              278.38964,
+              360.5818399999999,
+              292.42963999999995
+            ],
+            "quote": "1. 股东名称、出资额、出资时间、出资方式"
+          },
+          {
+            "block_id": "p16_line_9",
+            "page": 16,
+            "bbox": [
+              145.22,
+              311.102,
+              193.436,
+              323.102
+            ],
+            "quote": "出资数额"
+          },
+          {
+            "block_id": "p16_line_10",
+            "page": 16,
+            "bbox": [
+              74.064,
+              318.90199999999993,
+              521.596,
+              330.90199999999993
+            ],
+            "quote": "股东名称 出资比例 出资时间 出资方式"
+          },
+          {
+            "block_id": "p16_line_11",
+            "page": 16,
+            "bbox": [
+              145.22,
+              326.7019999999999,
+              193.436,
+              338.70199999999994
+            ],
+            "quote": "（万元）"
+          },
+          {
+            "block_id": "p16_line_12",
+            "page": 16,
+            "bbox": [
+              266.09,
+              361.86199999999997,
+              462.19,
+              373.86199999999997
+            ],
+            "quote": "首笔注册资金 17,391.30 万元，于《增"
+          },
+          {
+            "block_id": "p16_line_13",
+            "page": 16,
+            "bbox": [
+              68.184,
+              377.462,
+              468.43,
+              389.462
+            ],
+            "quote": "南京滨江投 资扩股协议》签订完成后 30 日内到位；"
+          },
+          {
+            "block_id": "p16_line_14",
+            "page": 16,
+            "bbox": [
+              68.184,
+              393.06199999999995,
+              521.5,
+              405.06199999999995
+            ],
+            "quote": "资发展有限 24,000 34.78% 剩余注册资本金 6,608.70 万元，根据 货币出资"
+          },
+          {
+            "block_id": "p16_line_15",
+            "page": 16,
+            "bbox": [
+              86.184,
+              408.662,
+              461.14,
+              420.662
+            ],
+            "quote": "公司 项目实施进度和贷款审批要求于 2025"
+          },
+          {
+            "block_id": "p16_line_16",
+            "page": 16,
+            "bbox": [
+              266.09,
+              424.26199999999994,
+              434.11,
+              436.26199999999994
+            ],
+            "quote": "年 12 月 31 日前分别实缴到位。"
+          },
+          {
+            "block_id": "p16_line_17",
+            "page": 16,
+            "bbox": [
+              266.09,
+              459.082,
+              462.19,
+              471.082
+            ],
+            "quote": "首笔注册资金 18,499.26 万元，于《增"
+          },
+          {
+            "block_id": "p16_line_18",
+            "page": 16,
+            "bbox": [
+              68.184,
+              466.88199999999995,
+              128.184,
+              478.88199999999995
+            ],
+            "quote": "山东省路桥"
+          },
+          {
+            "block_id": "p16_line_19",
+            "page": 16,
+            "bbox": [
+              266.09,
+              474.68199999999996,
+              468.43,
+              486.68199999999996
+            ],
+            "quote": "资扩股协议》签订完成后 30 日内到位；"
+          },
+          {
+            "block_id": "p16_line_20",
+            "page": 16,
+            "bbox": [
+              68.184,
+              482.48199999999997,
+              128.184,
+              494.48199999999997
+            ],
+            "quote": "集团有限公"
+          },
+          {
+            "block_id": "p16_line_21",
+            "page": 16,
+            "bbox": [
+              151.34,
+              490.282,
+              521.5,
+              502.282
+            ],
+            "quote": "25,530 37% 剩余注册资本金 7,030.74 万元，根据 货币出资"
+          },
+          {
+            "block_id": "p16_line_22",
+            "page": 16,
+            "bbox": [
+              68.184,
+              498.082,
+              128.184,
+              510.082
+            ],
+            "quote": "司或其委托"
+          },
+          {
+            "block_id": "p16_line_23",
+            "page": 16,
+            "bbox": [
+              266.09,
+              505.88199999999995,
+              461.14,
+              517.882
+            ],
+            "quote": "项目实施进度和贷款审批要求于 2025"
+          },
+          {
+            "block_id": "p16_line_24",
+            "page": 16,
+            "bbox": [
+              74.184,
+              513.682,
+              122.184,
+              525.682
+            ],
+            "quote": "的出资方"
+          },
+          {
+            "block_id": "p16_line_25",
+            "page": 16,
+            "bbox": [
+              266.09,
+              521.482,
+              434.11,
+              533.482
+            ],
+            "quote": "年 12 月 31 日前分别实缴到位。"
+          },
+          {
+            "block_id": "p16_line_26",
+            "page": 16,
+            "bbox": [
+              266.09,
+              562.5219999999999,
+              462.31,
+              574.5219999999999
+            ],
+            "quote": "首笔注册资金 13,999.44 万元，于《增"
+          },
+          {
+            "block_id": "p16_line_27",
+            "page": 16,
+            "bbox": [
+              68.184,
+              578.122,
+              468.43,
+              590.122
+            ],
+            "quote": "山东高速生 资扩股协议》签订完成后 30 日内到位；"
+          },
+          {
+            "block_id": "p16_line_28",
+            "page": 16,
+            "bbox": [
+              68.184,
+              593.722,
+              521.5,
+              605.722
+            ],
+            "quote": "态环境集团 19,320 28% 剩余注册资本金 5,320.56 万元，根据 货币出资"
+          },
+          {
+            "block_id": "p16_line_29",
+            "page": 16,
+            "bbox": [
+              74.184,
+              609.352,
+              461.14,
+              621.352
+            ],
+            "quote": "有限公司 项目实施进度和贷款审批要求于 2025"
+          },
+          {
+            "block_id": "p16_line_30",
+            "page": 16,
+            "bbox": [
+              266.09,
+              624.952,
+              434.11,
+              636.952
+            ],
+            "quote": "年 12 月 31 日前分别实缴到位。"
+          },
+          {
+            "block_id": "p16_line_31",
+            "page": 16,
+            "bbox": [
+              266.09,
+              665.992,
+              461.11,
+              677.992
+            ],
+            "quote": "首笔注册资金 110 万元，于《增资扩"
+          },
+          {
+            "block_id": "p16_line_32",
+            "page": 16,
+            "bbox": [
+              68.184,
+              681.592,
+              462.42999999999995,
+              693.592
+            ],
+            "quote": "浙江慕安私 股协议》签订完成后 30 日内到位；剩"
+          },
+          {
+            "block_id": "p16_line_33",
+            "page": 16,
+            "bbox": [
+              68.184,
+              697.192,
+              521.5,
+              709.192
+            ],
+            "quote": "募基金管理 150 0.22% 余注册资本金 40 万元，根据项目实施 货币出资"
+          },
+          {
+            "block_id": "p16_line_34",
+            "page": 16,
+            "bbox": [
+              74.184,
+              712.7919999999999,
+              458.14,
+              724.7919999999999
+            ],
+            "quote": "有限公司 进度和贷款审批要求于 2025 年 12 月"
+          },
+          {
+            "block_id": "p16_line_35",
+            "page": 16,
+            "bbox": [
+              266.09,
+              728.3919999999999,
+              389.09,
+              740.3919999999999
+            ],
+            "quote": "31 日前分别实缴到位。"
+          }
+        ],
+        "disposition": "unresolved",
+        "disposition_reason": "没有足够源依据关闭；原提示及错误保留。"
+      }
+    },
+    {
+      "coverage_finding": {
+        "kind": "scope_error",
+        "reason": "提供的文本片段主要涉及投资协议的违约责任、退出机制及公司章程，与中标事件的核心要素（如中标金额、中标时间）不匹配，可能属于公告的附属部分。",
+        "source_refs": [
+          "B0015",
+          "B0025",
+          "B0065",
+          "B0164"
+        ],
+        "evidence": [
+          {
+            "block_id": "p7_line_10",
+            "page": 7,
+            "bbox": [
+              87.624,
+              334.42963999999995,
+              214.09631999999996,
+              348.46963999999997
+            ],
+            "quote": "（一）《投资协议》"
+          },
+          {
+            "block_id": "p11_line_20",
+            "page": 11,
+            "bbox": [
+              87.504,
+              614.4396399999999,
+              199.56727999999998,
+              628.47964
+            ],
+            "quote": "8.2 具体违约责任"
+          },
+          {
+            "block_id": "p13_line_10",
+            "page": 13,
+            "bbox": [
+              87.504,
+              334.42963999999995,
+              157.57363999999998,
+              348.46963999999997
+            ],
+            "quote": "9.退出机制"
+          },
+          {
+            "block_id": "p16_line_7",
+            "page": 16,
+            "bbox": [
+              87.624,
+              250.42964000000006,
+              214.09631999999996,
+              264.46964
+            ],
+            "quote": "（二）《公司章程》"
+          }
+        ],
+        "disposition": "unresolved",
+        "disposition_reason": "没有足够源依据关闭；原提示及错误保留。"
+      }
+    },
+    {
+      "coverage_finding": {
+        "kind": "missing_event",
+        "reason": "公告未披露中标金额、项目投资总额、公司出资额等关键交易数据，无法提取具体交易事件。",
+        "source_refs": [
+          "B0003",
+          "B0007",
+          "B0013"
+        ],
+        "evidence": [
+          {
+            "block_id": "p1_line_3",
+            "page": 1,
+            "bbox": [
+              70.104,
+              139.65199999999993,
+              528.57704,
+              161.61199999999997
+            ],
+            "quote": "关于中标南京 EOD 项目并出资的关联交易公告"
+          },
+          {
+            "block_id": "p1_line_7",
+            "page": 1,
+            "bbox": [
+              87.504,
+              257.62964,
+              539.39276,
+              271.66963999999996
+            ],
+            "quote": "（一）2024 年 9 月，招标人南京江宁滨江经济开发区管理委员会发布《南"
+          },
+          {
+            "block_id": "p1_line_13",
+            "page": 1,
+            "bbox": [
+              59.544,
+              425.62963999999994,
+              539.2627200000004,
+              439.66963999999996
+            ],
+            "quote": "司”）子公司山东省路桥集团有限公司（以下简称“路桥集团”）牵头组建联"
+          }
+        ],
+        "disposition": "unresolved",
+        "disposition_reason": "没有足够源依据关闭；原提示及错误保留。"
+      }
+    },
+    {
+      "coverage_finding": {
+        "kind": "scope_error",
+        "reason": "公告中包含大量与交易无关的公司章程内容（如股东会职权、董事会规则等），可能干扰事件提取。",
+        "source_refs": [
+          "B0021",
+          "B0040"
+        ],
+        "evidence": [
+          {
+            "block_id": "p17_line_7",
+            "page": 17,
+            "bbox": [
+              87.504,
+              212.59964000000002,
+              535.7372799999999,
+              226.63963999999999
+            ],
+            "quote": "（1）选举和更换董事，决定有关董事的报酬事项；（2）审议批准董事会"
+          },
+          {
+            "block_id": "p17_line_26",
+            "page": 17,
+            "bbox": [
+              87.504,
+              744.75564,
+              143.66,
+              758.7956399999999
+            ],
+            "quote": "3.董事会"
+          }
+        ],
+        "disposition": "unresolved",
+        "disposition_reason": "没有足够源依据关闭；原提示及错误保留。"
+      }
+    },
+    {
+      "coverage_finding": {
+        "kind": "ambiguous_scope",
+        "reason": "公告中提及联合体中标，但未明确联合体各成员的具体出资比例或金额，无法确定公司份额。",
+        "source_refs": [
+          "B0013",
+          "B0085"
+        ],
+        "evidence": [
+          {
+            "block_id": "p1_line_13",
+            "page": 1,
+            "bbox": [
+              59.544,
+              425.62963999999994,
+              539.2627200000004,
+              439.66963999999996
+            ],
+            "quote": "司”）子公司山东省路桥集团有限公司（以下简称“路桥集团”）牵头组建联"
+          },
+          {
+            "block_id": "p19_line_12",
+            "page": 19,
+            "bbox": [
+              59.544,
+              390.46963999999997,
+              539.2627200000004,
+              404.50964
+            ],
+            "quote": "增强综合实力和市场竞争力，符合公司利益与长远发展目标。本项目采用联合"
+          }
+        ],
+        "disposition": "unresolved",
+        "disposition_reason": "没有足够源依据关闭；原提示及错误保留。"
+      }
+    }
+  ],
+  "prior_source_unresolved_preserved": [
+    {
+      "kind": "retrospective_bid_vs_current_investment",
+      "reason": "公告标题同时称中标并出资；中标日早于本公告年份。本轮保留原文明示中标披露视图，不认作新发生中标；需要统一历史事件范围政策后才能完全验收",
+      "source_ids": [
+        "p1_line_3",
+        "p1_line_6",
+        "p1_line_19"
+      ]
+    }
+  ],
+  "old_final_sha256": "0b493f748b34c11d0660bd7fc7d97c9caf7710274b0d4f47203ca26f504e1cc0",
+  "human_review": false,
+  "independent_accuracy": false,
+  "origin": "AI原页源关系裁定；不是新模型原始抽取输出",
+  "coverage_findings": [],
+  "field_reviews": [],
+  "failed_parts": [],
+  "scope_reviews": []
+}

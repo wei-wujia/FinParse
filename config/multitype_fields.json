@@ -1,0 +1,291 @@
+{
+  "version": "1.4.0",
+  "dictionaries": {
+    "bid": {
+      "event_type": [
+        "enum",
+        [
+          "候选中标",
+          "正式中标",
+          "入围",
+          "中选",
+          "合同签订",
+          "中标更正"
+        ]
+      ],
+      "project_name": [
+        "string",
+        null
+      ],
+      "tenderer": [
+        "string",
+        null
+      ],
+      "winning_entity": [
+        "string",
+        null
+      ],
+      "event_status": [
+        "enum",
+        [
+          "候选",
+          "已中标",
+          "入围",
+          "已签约",
+          "更正",
+          "待复核"
+        ]
+      ],
+      "amount": [
+        "number",
+        null
+      ],
+      "currency": [
+        "enum",
+        [
+          "CNY",
+          "USD",
+          "EUR",
+          "HKD",
+          "其他"
+        ]
+      ],
+      "amount_scope": [
+        "enum",
+        [
+          "项目总额",
+          "联合体总额",
+          "公司份额",
+          "标段金额",
+          "合同金额",
+          "待复核"
+        ]
+      ],
+      "amount_raw": [
+        "string",
+        null
+      ],
+      "company_amount": [
+        "number",
+        null
+      ],
+      "company_amount_raw": [
+        "string",
+        null
+      ],
+      "consortium_members": [
+        "string",
+        null
+      ],
+      "consortium_share_ratio": [
+        "ratio",
+        null
+      ],
+      "announcement_date": [
+        "date",
+        null
+      ],
+      "notification_date": [
+        "date",
+        null
+      ],
+      "duration_raw": [
+        "string",
+        null
+      ],
+      "project_identifier": [
+        "string",
+        null
+      ],
+      "conditions_raw": [
+        "string",
+        null
+      ]
+    },
+    "equity": {
+      "event_type": [
+        "enum",
+        [
+          "增持",
+          "减持",
+          "协议转让",
+          "司法划转",
+          "其他股份变动"
+        ]
+      ],
+      "subject_name": [
+        "string",
+        null
+      ],
+      "subject_role": [
+        "string",
+        null
+      ],
+      "direction": [
+        "enum",
+        [
+          "增加",
+          "减少",
+          "转让",
+          "受让",
+          "其他"
+        ]
+      ],
+      "change_method": [
+        "string",
+        null
+      ],
+      "shares": [
+        "number",
+        null
+      ],
+      "shares_raw": [
+        "string",
+        null
+      ],
+      "change_ratio": [
+        "ratio",
+        null
+      ],
+      "ratio_denominator": [
+        "enum",
+        [
+          "公司总股本",
+          "股东持股",
+          "流通股本",
+          "待复核"
+        ]
+      ],
+      "date_raw": [
+        "string",
+        null
+      ],
+      "date_start": [
+        "date",
+        null
+      ],
+      "date_end": [
+        "date",
+        null
+      ],
+      "date_kind": [
+        "enum",
+        [
+          "确定日期",
+          "区间",
+          "条件日期",
+          "多日期",
+          "缺失",
+          "待复核"
+        ]
+      ],
+      "price": [
+        "number",
+        null
+      ],
+      "amount": [
+        "number",
+        null
+      ],
+      "currency": [
+        "enum",
+        [
+          "CNY",
+          "USD",
+          "EUR",
+          "HKD",
+          "其他"
+        ]
+      ],
+      "holding_before": [
+        "number",
+        null
+      ],
+      "holding_after": [
+        "number",
+        null
+      ],
+      "holding_ratio_before": [
+        "ratio",
+        null
+      ],
+      "holding_ratio_after": [
+        "ratio",
+        null
+      ],
+      "event_status": [
+        "enum",
+        [
+          "拟发生",
+          "进行中",
+          "已发生",
+          "已完成",
+          "未实施",
+          "待复核"
+        ]
+      ],
+      "counterparty": [
+        "string",
+        null
+      ]
+    }
+  },
+  "labels": {
+    "event_type": "事件类型",
+    "project_name": "项目名称",
+    "tenderer": "招标人",
+    "winning_entity": "中标主体",
+    "event_status": "事件状态",
+    "amount": "金额（币种原单位）",
+    "currency": "币种",
+    "amount_scope": "金额口径",
+    "amount_raw": "金额原文",
+    "company_amount": "公司份额金额",
+    "company_amount_raw": "公司金额原文",
+    "consortium_members": "联合体成员",
+    "consortium_share_ratio": "联合体份额",
+    "announcement_date": "公告日期",
+    "notification_date": "通知日期",
+    "duration_raw": "期限原文",
+    "project_identifier": "项目编号",
+    "conditions_raw": "条件原文",
+    "subject_name": "变动主体",
+    "subject_role": "主体身份",
+    "direction": "变动方向",
+    "change_method": "变动方式",
+    "shares": "变动股数（股）",
+    "shares_raw": "股数原文",
+    "change_ratio": "变动比例",
+    "ratio_denominator": "比例分母",
+    "date_raw": "时间原文",
+    "date_start": "起始日期",
+    "date_end": "结束日期",
+    "date_kind": "日期类别",
+    "price": "价格",
+    "holding_before": "变动前持股（股）",
+    "holding_after": "变动后持股（股）",
+    "holding_ratio_before": "变动前持股比例",
+    "holding_ratio_after": "变动后持股比例",
+    "counterparty": "交易对方",
+    "shareholder_name": "股东名称",
+    "shareholder_role": "股东身份",
+    "pledged_shares": "本次股数（股）",
+    "pledge_start_date": "起始日期",
+    "pledge_end_date": "到期或解除日期",
+    "is_supplementary_pledge": "是否补充质押",
+    "is_extension": "是否展期",
+    "shareholder_holding_ratio": "占股东持股比例",
+    "total_share_capital_ratio": "占总股本比例",
+    "cumulative_pledged_shares": "累计质押股数",
+    "cumulative_holding_ratio": "累计占持股比例",
+    "cumulative_total_capital_ratio": "累计占总股本比例",
+    "pledgee": "质权人",
+    "pledge_purpose": "质押用途",
+    "financing_amount": "融资金额（元）",
+    "pledge_start_date_raw": "起始日期原文",
+    "pledge_end_date_raw": "到期日期原文",
+    "pledge_start_date_kind": "起始日期类别",
+    "pledge_end_date_kind": "到期日期类别"
+  },
+  "notes": "逐个实际项目或原表独立交易行标注，重复行保留，合计行不新增事件。非目标允许零事件。\n数值单位：股数统一为股，比例0到1，金额按原币种主单位；人民币万元转换为元、亿元转换为元，不做汇率换算。\n每一非空字段须有区块ID、页码和逐字引文，空值注明不适用、未披露或证据不足，并解释依据。\n中标：候选不等于正式中标；框架金额不等于实际收入；联合体总额不等于公司份额。没有明确原文，不分摊金额，不推算公司金额。\n股权变动：拟减持上限不等于实际减持数量；计划、实施、完成分开。持股数累计行不作交易。协议转让涉及谁增加或减少须按主体分别辨识。\n条件日期保留原文，标准日期为null；日期区间保留两端。9999年只照录，业务含义保留复核。更正前后不作为两笔新交易。\n标注属于开发样本候选，不能作为独立双人标注或独立测试成绩。"
+}

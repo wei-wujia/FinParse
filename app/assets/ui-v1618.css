@@ -1,0 +1,21 @@
+/* v1.6.18: stable result columns and batch records without sideways scrolling. */
+#view-results .type-badge { border: 0; }
+.table-scroll .results-table { table-layout: fixed; width: 100%; min-width: 720px; }
+.results-table .result-col-type { width: 98px; }
+.results-table .result-col-status { width: 110px; }
+.results-table .result-col-events { width: 50px; }
+.results-table .result-col-date { width: 108px; }
+.results-table .result-col-action { width: 74px; }
+.results-table .doc-title { min-width: 0; max-width: 100%; }
+.batch-table { overflow: visible; }
+.batch-table table { min-width: 0; width: 100%; }
+.batch-table td { white-space: normal; overflow-wrap: anywhere; }
+@media (max-width: 1100px) {
+ .batch-table table, .batch-table tbody, .batch-table tr { display: block; width: 100%; }
+ .batch-table thead { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+ .batch-table tbody { display: grid; gap: 12px; }
+ .batch-table tr { border: 1px solid #e1e8f0; border-radius: 8px; padding: 7px 10px; box-sizing: border-box; }
+ .batch-table td { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 10px; min-width: 0; padding: 5px 0; border: 0; }
+ .batch-table td::before { content: attr(data-label); color: #52677b; font-weight: 500; }
+ .batch-table td > * { min-width: 0; }
+}

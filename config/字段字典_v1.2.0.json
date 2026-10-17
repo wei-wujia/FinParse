@@ -1,0 +1,66 @@
+{
+  "version": "1.2.0",
+  "frozen_on": "2026-09-27",
+  "document_fields": {
+    "announcement_id": "巨潮资讯公告ID，字符串",
+    "announcement_title": "公告原始标题",
+    "announcement_date": "YYYY-MM-DD",
+    "security_code": "六位证券代码字符串",
+    "listed_company": "上市公司简称或全称"
+  },
+  "event_fields": {
+    "event_type": "新增质押/解除质押/补充质押/再质押/质押展期或延期购回/司法冻结、拍卖后解除质押",
+    "shareholder_name": "公告表格中的股东名称原文",
+    "shareholder_role": "枚举或null；复合是/否列不能细分身份；身份冲突待复核。兼具控股股东和实际控制人归一为组合枚举。",
+    "pledged_shares": "统一换算为股，整数；解除事件表示解除数量",
+    "pledge_start_date": "唯一、有效日期转YYYY-MM-DD；多日期/条件/缺失为null，不取第一天代替多笔日期。",
+    "pledge_end_date": "唯一有效日期或null。解除事件取实际解除日；展期事件取展期后到期日；其他取约定到期日。；9999-01-01为有效公历日期，照录但标记业务含义待核，不推定为无期限。",
+    "is_supplementary_pledge": "true/false/null；没有披露不等于false。",
+    "is_extension": "事件为质押展期或延期购回时true，否则false；保留类型证据。",
+    "shareholder_holding_ratio": "本次交易数量占该股东所持股份比例，0-1小数",
+    "total_share_capital_ratio": "本次交易数量占上市公司总股本比例，0-1小数",
+    "cumulative_pledged_shares": "公告披露日累计质押数量，统一为股",
+    "cumulative_holding_ratio": "累计质押占股东持股比例，0-1小数",
+    "cumulative_total_capital_ratio": "累计质押占公司总股本比例，0-1小数",
+    "pledgee": "质权人原文",
+    "pledge_purpose": "质押用途原文",
+    "financing_amount": "人民币元或null。无币种依据不得换算；本规则基线未实现该字段提取。",
+    "event_status": "已发生/拟发生/历史/待复核；更正前内容进入historical_events，不参与当前事件评测。",
+    "pledge_start_date_raw": "日期单元格原始文本（去布局空白），不得缩写多日期。",
+    "pledge_end_date_raw": "原文到期或解除条件（去布局空白），不得把条件日期虚构成ISO日期。",
+    "pledge_start_date_kind": "确定日期/多日期/条件日期/缺失/无效日期。",
+    "pledge_end_date_kind": "确定日期/多日期/条件日期/缺失/无效日期；多日期包含日期区间，标准日期为null。"
+  },
+  "event_types": [
+    "新增质押",
+    "解除质押",
+    "补充质押",
+    "再质押",
+    "质押展期或延期购回",
+    "司法冻结、拍卖后解除质押"
+  ],
+  "shareholder_roles": [
+    "控股股东",
+    "实际控制人",
+    "控股股东及实际控制人",
+    "控股股东一致行动人",
+    "一致行动人",
+    "第一大股东",
+    "持股5%以上股东",
+    "其他"
+  ],
+  "evidence": "页码/区块ID/逐字引文/表格位置。非空业务字段须有可解析证据；证据存在不等于语义正确。",
+  "granularity": "一名股东的一行交易一条记录；合计行排除；不把历史和拟发生交易混作已发生。",
+  "cumulative": "公告披露日、该股东本次变动后的累计，不是全体股东合计。只按同名或文内显式简称关联。",
+  "verified_on": "2026-09-27",
+  "identity_priority": [
+    "控股股东及实际控制人",
+    "控股股东",
+    "实际控制人",
+    "控股股东一致行动人",
+    "一致行动人",
+    "第一大股东",
+    "持股5%以上股东",
+    "其他"
+  ]
+}

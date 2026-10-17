@@ -1,0 +1,10 @@
+{
+  "Name": "pycparser",
+  "Version": "3.0",
+  "License": null,
+  "License-Expression": "BSD-3-Clause",
+  "Home-page": null,
+  "source_urls": [
+    "Homepage, https://github.com/eliben/pycparser"
+  ]
+}

@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="application-name" content="FinParse" />
+    <meta name="description" content="FinParse金融公告智能结构化系统" />
+    <title>FinParse · 公告处理</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20256%20256%22%3E%3Cstyle%3E%40media%28prefers-color-scheme%3Adark%29%7B.primary%7Bfill%3A%23FFFFFF%7D%7D%3C%2Fstyle%3E%0A%20%20%3Cpath%20class%3D%22primary%22%20fill%3D%22%2317364D%22%20d%3D%22M28%2028H181L209%2056Q228%2075%20228%20102V118Q228%20145%20209%20164L181%20192H124V232H88V156H164Q192%20156%20192%20116V104Q192%2064%20164%2064H28Z%22%2F%3E%0A%20%20%3Cpath%20class%3D%22primary%22%20fill%3D%22%2317364D%22%20d%3D%22M28%2088H157V124H28Z%22%2F%3E%0A%20%20%3Cpath%20fill%3D%22%2342BCB5%22%20d%3D%22M28%20180L64%20156V198L28%20222Z%22%2F%3E%0A%3C%2Fsvg%3E%0A" />
+    <link rel="stylesheet" href="/assets/styles.css" />
+    <link rel="stylesheet" href="/assets/auth.css" />
+    <link rel="stylesheet" href="/assets/result-repairs.css" />
+    <script src="/assets/auth.js" defer></script>
+    <script src="/assets/ui-model.js" defer></script>
+    <script src="/assets/workbench-core.js" defer></script>
+    <script src="/assets/process-tasks.js" defer></script>
+    <script src="/assets/result-review.js" defer></script>
+    <script src="/assets/result-repairs.js" defer></script>
+    <script defer src="/assets/audit.js"></script>
+    <script src="/assets/app.js" defer></script>
+    <script src="/assets/reliability.js" defer></script>
+    
+    <script src="/assets/retrieval.js" defer></script>
+    
+    <script defer src="/assets/quality.js"></script>
+    
+    <script src="/assets/ui-workbench.js" defer></script>
+    
+  </head>
+  <body>
+    <svg
+      class="svg-library"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <defs>
+        <symbol id="i-grid" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="7" height="7" rx="1.5" />
+          <rect x="14" y="3" width="7" height="7" rx="1.5" />
+          <rect x="3" y="14" width="7" height="7" rx="1.5" />
+          <rect x="14" y="14" width="7" height="7" rx="1.5" />
+        </symbol>
+        <symbol id="i-file" viewBox="0 0 24 24">
+          <path
+            d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h5"
+          />
+        </symbol>
+        <symbol id="i-tasks" viewBox="0 0 24 24">
+          <path
+            d="m3 6 2 2 3-4M11 6h10M3 13l2 2 3-4M11 13h10M4 20h4M11 20h10"
+          />
+        </symbol>
+        <symbol id="i-review" viewBox="0 0 24 24">
+          <path d="M4 4h16v16H4zM10 4v16M13 8h4M13 12h4M13 16h3" />
+        </symbol>
+        <symbol id="i-audit" viewBox="0 0 24 24">
+          <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8M3 3v5h5M12 7v5l4 2" />
+        </symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24">
+          <path d="m12 3 8 3v6c0 5-8 9-8 9S4 17 4 12V6zM8 12l3 3 5-6" />
+        </symbol>
+        <symbol id="i-upload" viewBox="0 0 24 24">
+          <path
+            d="M12 16V3m-5 5 5-5 5 5M4 15v5a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"
+          />
+        </symbol>
+        <symbol id="i-search" viewBox="0 0 24 24">
+          <circle cx="10.5" cy="10.5" r="6.5" />
+          <path d="m16 16 5 5" />
+        </symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24">
+          <path d="M4 12h16m-6-6 6 6-6 6" />
+        </symbol>
+        <symbol id="i-back" viewBox="0 0 24 24">
+          <path d="M20 12H4m6-6-6 6 6 6" />
+        </symbol>
+        <symbol id="i-down" viewBox="0 0 24 24">
+          <path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5" />
+        </symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </symbol>
+        <symbol id="i-check" viewBox="0 0 24 24">
+          <path d="m5 12 4 4L19 6" />
+        </symbol>
+        <symbol id="i-close" viewBox="0 0 24 24">
+          <path d="m6 6 12 12M18 6 6 18" />
+        </symbol>
+      </defs>
+    </svg>
+    <button
+      id="navOverlay"
+      class="nav-overlay"
+      aria-label="关闭功能导航"
+      hidden
+    ></button>
+    <aside id="sidebar" class="sidebar" aria-label="功能导航">
+      <a
+        class="brand"
+        href="#/process"
+        aria-label="FinParse 金融公告智能结构化系统"
+        title="FinParse 金融公告智能结构化系统"
+        ><span class="brand-mark" aria-hidden="true"
+          ><svg class="brand-logo" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <path fill="currentColor" d="M28 28H181L209 56Q228 75 228 102V118Q228 145 209 164L181 192H124V232H88V156H164Q192 156 192 116V104Q192 64 164 64H28Z"/>
+  <path fill="currentColor" d="M28 88H157V124H28Z"/>
+  <path fill="#42BCB5" d="M28 180L64 156V198L28 222Z"/>
+</svg></span
+        ><span class="brand-text"
+          ><span class="brand-name"><span class="brand-wordmark">FinParse</span></span></span><small class="brand-caption">金融公告智能结构化系统</small
+        ></a
+      >
+      <nav>
+        <a href="#/process" data-nav="process" title="公告处理"
+          ><svg><use href="#i-file" /></svg><span>公告处理</span
+          ><span class="nav-chevron">›</span></a
+        ><a href="#/tasks" data-nav="tasks" title="任务中心"
+          ><svg><use href="#i-tasks" /></svg><span>任务中心</span
+          ><span id="navTaskCount" class="nav-count" hidden></span></a
+        ><a href="#/results" data-nav="results" title="结果审阅"
+          ><svg><use href="#i-review" /></svg><span>结果审阅</span></a
+        ><a href="#/quality" data-nav="quality" title="质量记录"
+          ><svg><use href="#i-shield" /></svg><span>质量记录</span></a
+        ><a href="#/audit" data-nav="audit" title="操作审计"
+          ><svg><use href="#i-audit" /></svg><span>操作审计</span></a
+        >
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="runtime-label">
+          <span class="status-dot"></span><span>本地 CPU 工作空间</span>
+        </div>
+        <button id="runtimeToggle" class="runtime-button" title="查看运行状态">
+          查看运行状态 <span>↗</span>
+        </button>
+        <div class="sidebar-version">
+          <span>v1.6.41</span><span>Windows · ONNX</span>
+        </div>
+      </div>
+    </aside>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button
+            id="menuToggle"
+            class="icon-button mobile-menu"
+            aria-label="展开功能导航"
+            aria-expanded="false"
+          >
+            <svg><use href="#i-menu" /></svg></button
+          ><span class="topbar-crumb"
+            >工作空间 <span>/</span>
+            <strong id="pageCrumb">公告处理</strong></span
+          >
+        </div>
+        <div class="topbar-right">
+          <span class="local-tag"><span class="status-dot"></span>本地服务</span
+          ><span class="version-tag">v1.6.41</span>
+        </div>
+      </header>
+      <main>
+        <section
+          id="view-process"
+          class="view"
+          aria-labelledby="processHeading"
+        >
+          <div class="page-heading">
+            <div><h1 id="processHeading">公告处理</h1></div>
+            <a class="button secondary" href="#/tasks"
+              >查看任务 <svg><use href="#i-arrow" /></svg
+            ></a>
+          </div>
+          <div class="process-stat-strip" aria-label="公告处理概览">
+            <div class="process-stat">
+              <span>可处理公告</span><strong id="catalogCount">—</strong>
+            </div>
+            <div class="process-stat">
+              <span>进行中任务</span><strong id="runningCount">—</strong>
+            </div>
+            <div class="process-stat">
+              <span>有结果的公告</span><strong id="resultCount">—</strong>
+            </div>
+          </div>
+          <div class="process-grid">
+            <div class="panel upload-panel">
+              <div class="panel-title">
+                <h2>登记公告</h2>
+                <span class="step-number">01</span>
+              </div>
+              <label class="control-label" for="uploadType">分类方式</label
+              ><select id="uploadType">
+                <option value="auto" selected>自动识别公告类型（推荐）</option>
+                <option value="pledge">股权质押</option>
+                <option value="bid">中标</option>
+                <option value="equity">股权变动</option>
+              </select>
+              <div
+                id="dropzone"
+                class="dropzone"
+                role="button"
+                tabindex="0"
+                aria-label="选择或拖入PDF文件"
+              >
+                <span class="upload-icon"
+                  ><svg><use href="#i-upload" /></svg></span
+                ><strong>将 PDF 拖到这里</strong
+                ><span>或点击选择文件，支持多份公告</span
+                ><small>每份不超过 25 MB · 最多 80 页</small>
+              </div>
+              <input
+                id="files"
+                type="file"
+                accept=".pdf,application/pdf"
+                multiple
+                hidden
+                aria-label="选择PDF文件"
+              />
+              <div
+                id="uploadQueue"
+                class="upload-queue"
+              ></div>
+              <div id="uploadNotices" class="upload-notices" role="status" aria-live="polite" aria-atomic="false" aria-label="导入提示"></div>
+              <button id="upload" class="button primary full-width" disabled>
+                <svg><use href="#i-upload" /></svg>登记所选 PDF
+              </button>
+            </div>
+            <div class="panel registry-panel">
+              <div class="panel-title">
+                <div><h2>已登记公告</h2></div>
+                <span class="step-number">02</span>
+              </div>
+              <div class="toolbar registry-filters">
+                <div class="searchbox">
+                  <svg><use href="#i-search" /></svg
+                  ><input
+                    id="docSearch"
+                    type="search"
+                    placeholder="搜索公司、标题或公告 ID"
+                    aria-label="搜索已登记公告"
+                  />
+                </div>
+                <select id="docTypeFilter" aria-label="筛选登记公告类型">
+                  <option value="">全部类型</option>
+                  <option value="unclassified">类型待确认</option>
+                  <option value="pledge">股权质押</option>
+                  <option value="bid">中标</option>
+                  <option value="equity">股权变动</option>
+                </select>
+                <select id="docSourceFilter" aria-label="筛选登记公告来源">
+                  <option value="">全部来源</option>
+                  <option value="train">训练样本</option>
+                  <option value="validation">验证样本</option>
+                  <option value="uploaded">本地上传</option>
+                </select>
+              </div>
+              <div class="process-operation">
+                <div class="process-actions">
+                  <div class="selection-summary">
+                    已选 <strong id="selectedCount">0</strong> 份
+                    <button id="clearSelected" class="text-button">清空</button>
+                  </div>
+                  <div class="run-controls">
+                    <select id="mode" aria-label="处理模式">
+                      <option value="ocr_rules">规则抽取（含OCR）</option>
+                      <option value="rules">规则抽取（仅文本）</option>
+                      <option value="ocr_llm_live">AI模型抽取</option></select
+                    ><button id="run" class="button primary" disabled>
+                      开始处理 <svg><use href="#i-arrow" /></svg>
+                    </button>
+                  </div>
+                </div>
+                <div id="modeHelp" class="mode-help"></div>
+              </div>
+              <div class="table-scroll registry-table">
+                <table>
+                  <thead>
+                    <tr>
+                      <th class="check-col">
+                        <input
+                          id="selectVisible"
+                          type="checkbox"
+                          aria-label="选择本页全部公告"
+                        />
+                      </th>
+                      <th>公告 / 公司</th>
+                      <th class="type-col">类型</th>
+                      <th>来源</th>
+                      <th class="delete-col">删除</th>
+                    </tr>
+                  </thead>
+                  <tbody id="docs"></tbody>
+                </table>
+              </div>
+              <div class="table-footer">
+                <span id="docRange">正在读取公告…</span>
+                <div class="pagination">
+                  <button
+                    id="docPrev"
+                    class="icon-button"
+                    aria-label="上一页公告"
+                  >
+                    ‹</button
+                  ><span id="docPage">1 / 1</span
+                  ><button
+                    id="docNext"
+                    class="icon-button"
+                    aria-label="下一页公告"
+                  >
+                    ›
+                  </button>
+                </div>
+              </div>
+              <div
+                id="processMessage"
+                class="inline-message"
+                role="status"
+                hidden
+              ></div>
+            </div>
+          </div>
+          <div class="boundary-strip">
+            <a href="#/quality">查看质量边界 →</a>
+          </div>
+        </section>
+        <section
+          id="view-tasks"
+          class="view"
+          aria-labelledby="tasksHeading"
+          hidden
+        >
+          <div class="page-heading">
+            <div><h1 id="tasksHeading">任务中心</h1></div>
+            <a href="#/process" class="button primary"
+              >新建处理任务 <svg><use href="#i-arrow" /></svg
+            ></a>
+          </div>
+          <div class="panel">
+            <div class="toolbar task-toolbar">
+              <div class="searchbox">
+                <svg><use href="#i-search" /></svg
+                ><input
+                  id="taskSearch"
+                  type="search"
+                  placeholder="搜索任务或公告 ID"
+                  aria-label="搜索任务"
+                />
+              </div>
+              <select id="taskStatus" aria-label="筛选任务状态">
+                <option value="">全部状态</option>
+                <option value="running">处理中</option>
+                <option value="completed">处理完成</option>
+                <option value="attention">处理未完成</option></select
+              >
+              <select id="taskMode" aria-label="筛选任务抽取方式">
+                <option value="">全部抽取方式</option>
+                <option value="ocr_rules">规则抽取（含OCR）</option>
+                <option value="rules">规则抽取（仅文本）</option>
+                <option value="ocr_llm_live">AI模型抽取</option>
+              </select>
+              <select id="taskScope" aria-label="筛选任务范围">
+                <option value="formal">正式任务</option>
+                <option value="historical_test">历史测试任务</option>
+                <option value="all">全部任务</option>
+              </select>
+              <span id="taskTotal" class="muted"></span>
+            </div>
+            <p id="taskScopeNote" class="task-scope-note"></p>
+            <div id="jobs" class="job-list"></div>
+            <div class="table-footer">
+              <span id="taskRange"></span>
+              <div class="pagination">
+                <button
+                  id="taskPrev"
+                  class="icon-button"
+                  aria-label="上一页任务"
+                >
+                  ‹</button
+                ><span id="taskPage">1 / 1</span
+                ><button
+                  id="taskNext"
+                  class="icon-button"
+                  aria-label="下一页任务"
+                >
+                  ›
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section
+          id="view-results"
+          class="view"
+          aria-labelledby="resultsHeading"
+          hidden
+        >
+          <div id="resultIndex">
+            <div class="page-heading">
+              <div><h1 id="resultsHeading">结果审阅</h1></div>
+            </div>
+            <div class="panel">
+              <div class="toolbar results-toolbar">
+                <div class="searchbox">
+                  <svg><use href="#i-search" /></svg
+                  ><input
+                    id="resultSearch"
+                    type="search"
+                    placeholder="搜索公司、标题或公告 ID"
+                    aria-label="搜索结果"
+                  />
+                </div>
+                <select id="resultType" aria-label="筛选结果公告类型">
+                  <option value="">全部类型</option>
+                  <option value="pledge">股权质押</option>
+                  <option value="bid">中标</option>
+                  <option value="equity">股权变动</option></select
+                ><select id="resultStatus" aria-label="筛选结果状态">
+                  <option value="">全部状态</option>
+                  <option value="completed">处理完成</option>
+                  <option value="quality_failed">质量未通过</option>
+                  <option value="partial_failure">部分失败</option>
+                  <option value="failed">处理失败</option>
+                  <option value="historical">历史 AI 核验</option></select
+                ><select id="resultMode" aria-label="筛选结果处理方式">
+                  <option value="preferred">最新非模拟运行</option>
+                  <option value="">全部处理方式</option>
+                  <option value="ocr_llm_live">AI模型抽取</option>
+                  <option value="ocr_rules">规则抽取（含OCR）</option>
+                  <option value="rules">规则抽取（仅文本）</option>
+                  <option value="ocr_llm">流程模拟（测试）</option>
+                  <option value="historical">历史 AI 核验</option>
+                </select>
+              </div>
+              <div class="table-scroll">
+                <table class="results-table">
+ <colgroup><col class="result-col-document"><col class="result-col-type"><col class="result-col-status"><col class="result-col-events"><col class="result-col-date"><col class="result-col-action"></colgroup>
+                  <thead>
+                    <tr>
+                      <th>公告 / 公司</th>
+                      <th>类型</th>
+                      <th>处理状态</th>
+                      <th>事件</th>
+                      <th>更新时间</th>
+                      <th>操作</th>
+                    </tr>
+                  </thead>
+                  <tbody id="resultRows"></tbody>
+                </table>
+              </div>
+              <div class="table-footer">
+                <span id="resultRange"></span>
+                <div class="pagination">
+                  <button
+                    id="resultPrev"
+                    class="icon-button"
+                    aria-label="上一页结果"
+                  >
+                    ‹</button
+                  ><span id="resultPage">1 / 1</span
+                  ><button
+                    id="resultNext"
+                    class="icon-button"
+                    aria-label="下一页结果"
+                  >
+                    ›
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="reviewWorkspace" class="review-workspace" hidden>
+            <div class="review-topline">
+              <a href="#/results" class="text-button back-link"
+                ><svg><use href="#i-back" /></svg>返回结果列表</a
+              >
+            </div>
+            <div class="review-summary">
+              <div class="review-header">
+                <div class="document-heading">
+                  <div id="reviewTags" class="row"></div>
+                  <h1 id="reviewTitle">读取结果…</h1>
+                  <p id="reviewMeta" class="muted"></p>
+                  <button
+                    id="titleToggle"
+                    class="title-toggle"
+                    type="button"
+                    aria-expanded="false"
+                  >
+                    展开完整标题
+                  </button>
+                </div>
+                <div class="export-actions">
+                  <a id="jsonlink" class="button secondary" hidden
+                    ><svg><use href="#i-down" /></svg>JSON</a
+                  ><a id="excellink" class="button secondary" hidden
+                    ><svg><use href="#i-down" /></svg>Excel</a
+                  ><a
+                    id="historyExport"
+                    class="button secondary"
+                    href="/files/history/核验阶段对照_v1.4.29.xlsx"
+                    hidden
+                    >历史阶段汇总</a
+                  >
+                </div>
+              </div>
+              <div class="review-controls">
+                <label
+                  >运行历史<select
+                    id="runHistory"
+                    aria-label="选择运行历史"
+                  ></select></label
+                ><label
+                  >结果阶段<select
+                    id="stage"
+                    aria-label="选择结果阶段"
+                  ></select></label
+                ><button
+                  id="compareToggle"
+                  class="button secondary"
+                  aria-pressed="false"
+                >
+                  原始与最终对比</button
+                ><button id="resetSplit" class="text-button">重置分栏</button>
+              </div>
+            </div>
+            <div
+              id="reviewStatusLine"
+              class="review-statusline"
+              role="status"
+              hidden
+            ></div>
+            <details id="reviewChecks" class="review-checks" hidden>
+              <summary>检查与处理详情</summary>
+              <div id="reviewChecksContent" class="review-checks-content">
+                <div
+                  id="resultNotice"
+                  class="result-notice"
+                  role="status"
+                ></div>
+                <div id="scopeSummary" class="scope-summary"></div>
+              </div>
+            </details>
+            <div id="reviewFailure" class="empty-state" hidden></div>
+            <div id="reviewBody" hidden>
+              <div class="review-mobile-tabs">
+                <button data-review-tab="fields" class="active">
+                  结构化字段</button
+                ><button data-review-tab="original">公告原文</button>
+              </div>
+              <div id="reviewSplit" class="review-split">
+                <section
+                  id="fieldPane"
+                  class="panel field-pane"
+                  aria-label="结构化字段"
+                >
+                  <div class="pane-heading">
+                    <h2>结构化字段</h2>
+                    <span id="fieldCount" class="muted"></span>
+                  </div>
+                  <div class="event-bar">
+                    <label for="event">当前事件</label
+                    ><select id="event" aria-label="选择事件"></select>
+                  </div>
+                  <div id="compareBar" class="compare-bar" hidden>
+                    <label for="compareEvent">原始版本事件</label
+                    ><select
+                      id="compareEvent"
+                      aria-label="选择用于对比的原始事件"
+                    ></select>
+                    <p id="compareHint"></p>
+                  </div>
+                  <div id="fieldsScroll" class="fields-scroll">
+                    <table class="fields-table">
+                      <thead id="fieldsHead"></thead>
+                      <tbody id="fields"></tbody>
+                    </table>
+                  </div>
+                  <div id="evidencePanel" class="evidence-panel" hidden>
+                    <div class="evidence-title">
+                      <span>原文证据</span
+                      ><span id="evidenceSource" class="muted"></span>
+                    </div>
+                    <div id="evidencePages" class="evidence-pages"></div>
+                    <blockquote id="quote"></blockquote>
+                    <details id="evidenceDetails" hidden>
+                      <summary>查看来源与修复记录</summary>
+                      <pre id="evidenceTrace"></pre>
+                    </details>
+                  </div>
+                </section>
+                <div
+                  id="splitHandle"
+                  class="split-handle"
+                  role="separator"
+                  aria-label="调整字段与原文分栏宽度"
+                  aria-orientation="vertical"
+                  aria-valuemin="30"
+                  aria-valuemax="65"
+                  aria-valuenow="40"
+                  tabindex="0"
+                >
+                  <span></span>
+                </div>
+                <section
+                  id="originalPane"
+                  class="panel original-pane"
+                  aria-label="公告原文"
+                >
+                  <div class="pane-heading">
+                    <h2>公告原文</h2>
+                    <span id="pageSource" class="muted"></span>
+                  </div>
+                  <div class="pdf-toolbar">
+                    <div class="pagination">
+                      <button
+                        id="prev"
+                        class="icon-button"
+                        aria-label="上一页原文"
+                      >
+                        ‹</button
+                      ><label class="page-jump"
+                        ><input
+                          id="pageInput"
+                          type="number"
+                          min="1"
+                          value="1"
+                          aria-label="原文页码"
+                        /><span id="pageTotal">/ —</span></label
+                      ><button
+                        id="next"
+                        class="icon-button"
+                        aria-label="下一页原文"
+                      >
+                        ›
+                      </button>
+                    </div>
+                    <div class="zoom-tools">
+                      <button
+                        id="zoomOut"
+                        class="icon-button"
+                        aria-label="缩小原文"
+                      >
+                        −</button
+                      ><span id="zoomLabel">适合宽度</span
+                      ><button
+                        id="zoomIn"
+                        class="icon-button"
+                        aria-label="放大原文"
+                      >
+                        ＋</button
+                      ><button id="fitWidth" class="text-button">
+                        适合宽度
+                      </button>
+                    </div>
+                  </div>
+                  <div id="pageViewport" class="page-viewport">
+                    <div id="imageState" class="image-state" role="status">
+                      选择结果后查看原文
+                    </div>
+                    <div id="imagebox" class="imagebox" hidden>
+                      <img id="pageImage" alt="公告原文页" />
+                    </div>
+                  </div>
+                  <div class="original-footer">
+                    <span id="pageNo">—</span
+                    ><span>橙色框为所选字段的引用区块</span>
+                  </div>
+                </section>
+              </div>
+              <details class="technical-detail">
+                <summary>处理详情、原始 JSON 与修复追溯</summary>
+                <pre id="detail"></pre>
+              </details>
+            </div>
+          </div>
+        </section>
+        <section
+          id="view-quality"
+          class="view"
+          aria-labelledby="qualityHeading"
+          hidden
+        >
+          <div class="page-heading">
+            <div><h1 id="qualityHeading">质量记录</h1></div>
+          </div>
+          <div class="quality-tabs" role="tablist" aria-label="质量记录分区">
+            <button
+              id="quality-tab-overview"
+              role="tab"
+              aria-selected="true"
+              aria-controls="qualityOverview"
+              data-quality-tab="overview"
+            >
+              当前概览</button
+            ><button
+              id="quality-tab-pending"
+              role="tab"
+              aria-selected="false"
+              aria-controls="qualityPending"
+              data-quality-tab="pending"
+              tabindex="-1"
+            >
+              待处理问题</button
+            ><button
+              id="quality-tab-history"
+              role="tab"
+              aria-selected="false"
+              aria-controls="qualityHistory"
+              data-quality-tab="history"
+              tabindex="-1"
+            >
+              历史记录</button
+            ><button
+              id="quality-tab-usage"
+              role="tab"
+              aria-selected="false"
+              aria-controls="qualityUsage"
+              data-quality-tab="usage"
+              tabindex="-1"
+            >
+              运行与用量
+            </button>
+          </div>
+          <div id="qualityMetrics"></div>
+          <div
+            id="qualityOverview"
+            class="quality-section"
+            role="tabpanel"
+            aria-labelledby="quality-tab-overview"
+          ></div>
+          <div
+            id="qualityPending"
+            class="quality-section"
+            role="tabpanel"
+            aria-labelledby="quality-tab-pending"
+            hidden
+          ></div>
+          <div
+            id="qualityHistory"
+            class="quality-section"
+            role="tabpanel"
+            aria-labelledby="quality-tab-history"
+            hidden
+          >
+            <details class="panel history-records">
+              <summary>历史问题状态与来源</summary>
+              <div>
+                <div class="toolbar">
+                  <div class="searchbox">
+                    <input
+                      id="issueSearch"
+                      type="search"
+                      placeholder="搜索问题、范围或原因"
+                      aria-label="搜索质量记录"
+                    />
+                  </div>
+                  <select id="issueStatus" aria-label="筛选质量记录状态">
+                    <option value="">全部状态</option></select
+                  ><span id="issueTotal" class="muted"></span>
+                </div>
+                <div id="issues" class="issue-list"></div>
+              </div>
+            </details>
+          </div>
+          <div
+            id="qualityUsage"
+            class="quality-section"
+            role="tabpanel"
+            aria-labelledby="quality-tab-usage"
+            hidden
+          ></div>
+        </section>
+        <section id="view-audit" class="view" aria-labelledby="auditHeading" hidden>
+          <div class="page-heading"><div><h1 id="auditHeading">操作审计</h1></div><a id="auditExport" class="button secondary" href="/api/audit/export" target="_blank" rel="noopener">导出记录</a></div>
+          <div class="panel">
+            <div class="toolbar audit-filters">
+              <div class="searchbox"><input id="auditSearch" type="search" placeholder="搜索文件名、公告ID或原因" aria-label="搜索审计记录"></div>
+              <select id="auditAction" aria-label="筛选操作"><option value="">全部操作</option><option value="upload">上传登记</option><option value="delete">删除公告</option><option value="classify">人工分类</option><option value="process">创建任务</option><option value="resume">续跑任务</option><option value="retry">重试解析</option><option value="index">建立索引</option></select>
+              <select id="auditOutcome" aria-label="筛选操作结果"><option value="">全部结果</option><option value="success">成功</option><option value="denied">已拒绝</option><option value="failed">失败</option><option value="started">尚无完成记录</option></select>
+              <button id="auditRefresh" class="button secondary" type="button">刷新</button>
+            </div>
+            <div id="auditStatus" class="audit-status" role="status"></div>
+            <div class="table-scroll"><table class="audit-table"><thead><tr><th>时间</th><th>操作</th><th>对象与结果说明</th><th>结果</th><th>详情</th></tr></thead><tbody id="auditRows"></tbody></table></div>
+            <div class="table-footer"><span id="auditRange"></span><div class="pagination"><button id="auditPrev" type="button" aria-label="审计上一页">‹</button><span id="auditPage"></span><button id="auditNext" type="button" aria-label="审计下一页">›</button></div></div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <dialog id="auditDetailDialog" class="runtime-dialog">
+      <div class="panel-title"><h2>操作详情</h2><button type="button" class="button secondary" onclick="document.getElementById('auditDetailDialog').close()">关闭</button></div>
+      <pre id="auditDetailContent"></pre>
+    </dialog>
+    <dialog id="deleteDocumentDialog" class="runtime-dialog">
+      <h2>删除本地上传公告</h2>
+      <p id="deleteDocumentName"></p>
+      <p class="help-text">从已登记列表移出，不再用于新任务；原PDF、历史结果和审计记录保留。重新上传同一PDF可恢复登记。</p>
+      <div class="row"><button type="button" class="button secondary" onclick="document.getElementById('deleteDocumentDialog').close()">取消</button><button type="button" class="button primary" id="confirmDeleteDocument">确认删除</button></div>
+    </dialog>
+    <dialog id="runtimeDialog" class="runtime-dialog">
+      <div class="panel-title">
+        <h2>运行状态</h2>
+        <button id="closeRuntime" class="icon-button" aria-label="关闭运行状态">
+          <svg><use href="#i-close" /></svg>
+        </button>
+      </div>
+      <div id="runtimeInfo"></div>
+    </dialog>
+    <div id="toast" class="toast" role="status" hidden></div>
+    <script defer src="/assets/closure.js"></script>
+    <script src="/assets/triage.js"></script>
+  </body>
+</html>

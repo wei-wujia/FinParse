@@ -1,0 +1,8 @@
+{
+  "Name": "protobuf",
+  "Version": "7.36.2",
+  "License": "3-Clause BSD License",
+  "License-Expression": null,
+  "Home-page": "https://developers.google.com/protocol-buffers/",
+  "source_urls": null
+}

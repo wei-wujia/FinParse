@@ -1,0 +1,16 @@
+{
+  "Name": "referencing",
+  "Version": "0.37.0",
+  "License": null,
+  "License-Expression": "MIT",
+  "Home-page": null,
+  "source_urls": [
+    "Documentation, https://referencing.readthedocs.io/",
+    "Homepage, https://github.com/python-jsonschema/referencing",
+    "Issues, https://github.com/python-jsonschema/referencing/issues/",
+    "Funding, https://github.com/sponsors/Julian",
+    "Tidelift, https://tidelift.com/subscription/pkg/pypi-referencing?utm_source=pypi-referencing&utm_medium=referral&utm_campaign=pypi-link",
+    "Changelog, https://referencing.readthedocs.io/en/stable/changes/",
+    "Source, https://github.com/python-jsonschema/referencing"
+  ]
+}

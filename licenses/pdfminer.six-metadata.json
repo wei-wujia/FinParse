@@ -1,0 +1,10 @@
+{
+  "Name": "pdfminer.six",
+  "Version": "20260107",
+  "License": null,
+  "License-Expression": "MIT",
+  "Home-page": null,
+  "source_urls": [
+    "Homepage, https://github.com/pdfminer/pdfminer.six"
+  ]
+}

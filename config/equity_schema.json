@@ -1,0 +1,1281 @@
+{
+  "type": "object",
+  "properties": {
+    "scope_label": {
+      "type": "string",
+      "enum": [
+        "目标公告",
+        "相关但非目标公告",
+        "待复核"
+      ]
+    },
+    "scope_reason": {
+      "type": "string"
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "event_type": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "增持",
+              "减持",
+              "协议转让",
+              "司法划转",
+              "其他股份变动",
+              null
+            ]
+          },
+          "subject_name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "subject_role": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "direction": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "增加",
+              "减少",
+              "转让",
+              "受让",
+              "其他",
+              null
+            ]
+          },
+          "change_method": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "shares": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "shares_raw": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "change_ratio": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 1
+          },
+          "ratio_denominator": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "公司总股本",
+              "股东持股",
+              "流通股本",
+              "待复核",
+              null
+            ]
+          },
+          "date_raw": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "date_start": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "date_end": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "date_kind": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "确定日期",
+              "区间",
+              "条件日期",
+              "多日期",
+              "缺失",
+              "待复核",
+              null
+            ]
+          },
+          "price": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "amount": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "currency": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "CNY",
+              "USD",
+              "EUR",
+              "HKD",
+              "其他",
+              null
+            ]
+          },
+          "holding_before": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "holding_after": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "holding_ratio_before": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 1
+          },
+          "holding_ratio_after": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 1
+          },
+          "event_status": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "拟发生",
+              "进行中",
+              "已发生",
+              "已完成",
+              "未实施",
+              "待复核",
+              null
+            ]
+          },
+          "counterparty": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "record_id": {
+            "type": "string"
+          },
+          "null_reasons": {
+            "type": "object",
+            "properties": {
+              "event_type": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "subject_name": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "subject_role": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "direction": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "change_method": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "shares": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "shares_raw": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "change_ratio": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "ratio_denominator": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "date_raw": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "date_start": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "date_end": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "date_kind": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "price": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "amount": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "currency": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "holding_before": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "holding_after": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "holding_ratio_before": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "holding_ratio_after": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "event_status": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "counterparty": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "event_type",
+              "subject_name",
+              "subject_role",
+              "direction",
+              "change_method",
+              "shares",
+              "shares_raw",
+              "change_ratio",
+              "ratio_denominator",
+              "date_raw",
+              "date_start",
+              "date_end",
+              "date_kind",
+              "price",
+              "amount",
+              "currency",
+              "holding_before",
+              "holding_after",
+              "holding_ratio_before",
+              "holding_ratio_after",
+              "event_status",
+              "counterparty"
+            ],
+            "additionalProperties": false
+          },
+          "evidence": {
+            "type": "object",
+            "properties": {
+              "event_type": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "subject_name": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "subject_role": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "direction": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "change_method": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "shares": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "shares_raw": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "change_ratio": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "ratio_denominator": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "date_raw": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "date_start": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "date_end": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "date_kind": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "price": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "amount": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "currency": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "holding_before": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "holding_after": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "holding_ratio_before": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "holding_ratio_after": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "event_status": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              },
+              "counterparty": {
+                "type": "object",
+                "properties": {
+                  "page": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "block_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "quotes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "table_location": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "page",
+                  "block_ids",
+                  "quotes",
+                  "table_location",
+                  "status"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "event_type",
+              "subject_name",
+              "subject_role",
+              "direction",
+              "change_method",
+              "shares",
+              "shares_raw",
+              "change_ratio",
+              "ratio_denominator",
+              "date_raw",
+              "date_start",
+              "date_end",
+              "date_kind",
+              "price",
+              "amount",
+              "currency",
+              "holding_before",
+              "holding_after",
+              "holding_ratio_before",
+              "holding_ratio_after",
+              "event_status",
+              "counterparty"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "event_type",
+          "subject_name",
+          "subject_role",
+          "direction",
+          "change_method",
+          "shares",
+          "shares_raw",
+          "change_ratio",
+          "ratio_denominator",
+          "date_raw",
+          "date_start",
+          "date_end",
+          "date_kind",
+          "price",
+          "amount",
+          "currency",
+          "holding_before",
+          "holding_after",
+          "holding_ratio_before",
+          "holding_ratio_after",
+          "event_status",
+          "counterparty",
+          "record_id",
+          "null_reasons",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "scope_label",
+    "scope_reason",
+    "events"
+  ],
+  "additionalProperties": false
+}

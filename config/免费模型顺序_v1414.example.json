@@ -1,0 +1,22 @@
+{
+  "version": "1.4.14",
+  "automatic_free_fallback": true,
+  "base_url": "",
+  "approved_base_url": "",
+  "models": [
+    {
+      "model": "qwen3.7-flash-2026-07-15",
+      "free_stop_enabled": false,
+      "expiry": "",
+      "remaining_tokens": null,
+      "status": "requires_local_configuration"
+    },
+    {
+      "model": "qwen3.7-flash",
+      "free_stop_enabled": false,
+      "expiry": "",
+      "remaining_tokens": null,
+      "status": "requires_local_configuration"
+    }
+  ]
+}

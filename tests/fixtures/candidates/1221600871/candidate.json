@@ -1,0 +1,3180 @@
+{
+  "version": "1.4.28",
+  "time": "2026-10-06T01:40:29.831347+00:00",
+  "announcement_id": "1221600871",
+  "doc_type": "bid",
+  "payload": {
+    "scope_label": "目标公告",
+    "scope_reason": "逐个产品/标包组的直接金额条款记录；同条款多包无各包金额时保留组，不均分或复制总金额",
+    "events": [
+      {
+        "event_type": "候选中标",
+        "project_name": "国家电网有限公司2024年第六十一批采购（特高压项目第五次设备招标采购） / 换流阀（SG2482-1024-12201包3）",
+        "tenderer": "国家电网有限公司",
+        "winning_entity": "许继电气股份有限公司",
+        "event_status": "候选",
+        "amount": 1085718700.0,
+        "currency": "CNY",
+        "amount_scope": "公司份额",
+        "amount_raw": "108,571.87万元",
+        "company_amount": 1085718700.0,
+        "company_amount_raw": "108,571.87万元",
+        "consortium_members": null,
+        "consortium_share_ratio": null,
+        "announcement_date": "2024-11-02",
+        "notification_date": null,
+        "duration_raw": null,
+        "project_identifier": "0711-24OTL11312047",
+        "conditions_raw": "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公司及其相关代理机构发出的中标通知书，是否收到公示中相关中标项目的中标通知书存在不确定性。",
+        "record_id": "source-product-p1_line_15",
+        "null_reasons": {
+          "event_type": null,
+          "project_name": null,
+          "tenderer": null,
+          "winning_entity": null,
+          "event_status": null,
+          "amount": null,
+          "currency": null,
+          "amount_scope": null,
+          "amount_raw": null,
+          "company_amount": null,
+          "company_amount_raw": null,
+          "consortium_members": "公告未提及联合体，不适用",
+          "consortium_share_ratio": "公告未提及联合体，不适用",
+          "announcement_date": null,
+          "notification_date": "公告明确尚未收到中标通知书，未披露通知日期",
+          "duration_raw": "公告未披露项目工期或合同期限",
+          "project_identifier": null,
+          "conditions_raw": null
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_7",
+              "p1_line_8",
+              "p1_line_13",
+              "p1_line_14"
+            ],
+            "quotes": [
+              "了“国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招标采",
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "根据国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招",
+              "标采购）（招标编号：0711-24OTL11312047）推荐的中标候选人公示，公司预计"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "project_name": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_14",
+              "p1_line_15",
+              "p1_line_16",
+              "p1_line_7",
+              "p1_line_13"
+            ],
+            "quotes": [
+              "标采购）（招标编号：0711-24OTL11312047）推荐的中标候选人公示，公司预计",
+              "中标该项目换流阀（分标编号：SG2482-1024-12201 包 3）金额约 108,571.87",
+              "万元，测量装置（分标编号：SG2482-1004-12201 包 1、包 3）金额约 5,762.55",
+              "了“国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招标采",
+              "根据国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招"
+            ],
+            "table_location": "正文 / 正文 / 正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "tenderer": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_6",
+              "p1_line_7"
+            ],
+            "quotes": [
+              "近日，国家电网有限公司电子商务平台（https://ecp.sgcc.com.cn）发布",
+              "了“国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招标采"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "winning_entity": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_14",
+              "p1_line_15",
+              "p1_line_16"
+            ],
+            "quotes": [
+              "标采购）（招标编号：0711-24OTL11312047）推荐的中标候选人公示，公司预计",
+              "中标该项目换流阀（分标编号：SG2482-1024-12201 包 3）金额约 108,571.87",
+              "万元，测量装置（分标编号：SG2482-1004-12201 包 1、包 3）金额约 5,762.55"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "event_status": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_8",
+              "p2_line_8"
+            ],
+            "quotes": [
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_14",
+              "p1_line_15",
+              "p1_line_16"
+            ],
+            "quotes": [
+              "标采购）（招标编号：0711-24OTL11312047）推荐的中标候选人公示，公司预计",
+              "中标该项目换流阀（分标编号：SG2482-1024-12201 包 3）金额约 108,571.87",
+              "万元，测量装置（分标编号：SG2482-1004-12201 包 1、包 3）金额约 5,762.55"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "currency": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_15",
+              "p1_line_16",
+              "p1_line_17",
+              "p1_line_18",
+              "p1_line_21"
+            ],
+            "quotes": [
+              "中标该项目换流阀（分标编号：SG2482-1024-12201 包 3）金额约 108,571.87",
+              "万元，测量装置（分标编号：SG2482-1004-12201 包 1、包 3）金额约 5,762.55",
+              "万元，二次设备（直流工程）（分标编号：SG2482-1101-12206 包 3）金额约 783.41",
+              "万元；公司子公司许继电源有限公司预计中标该项目二次设备（直流工程）（分",
+              "SG2482-1016-12101 包 1）金额约 378.66 万元。"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount_scope": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_14",
+              "p1_line_15",
+              "p1_line_16"
+            ],
+            "quotes": [
+              "标采购）（招标编号：0711-24OTL11312047）推荐的中标候选人公示，公司预计",
+              "中标该项目换流阀（分标编号：SG2482-1024-12201 包 3）金额约 108,571.87",
+              "万元，测量装置（分标编号：SG2482-1004-12201 包 1、包 3）金额约 5,762.55"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "amount_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_14",
+              "p1_line_15",
+              "p1_line_16"
+            ],
+            "quotes": [
+              "标采购）（招标编号：0711-24OTL11312047）推荐的中标候选人公示，公司预计",
+              "中标该项目换流阀（分标编号：SG2482-1024-12201 包 3）金额约 108,571.87",
+              "万元，测量装置（分标编号：SG2482-1004-12201 包 1、包 3）金额约 5,762.55"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "company_amount": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_14",
+              "p1_line_15",
+              "p1_line_16"
+            ],
+            "quotes": [
+              "标采购）（招标编号：0711-24OTL11312047）推荐的中标候选人公示，公司预计",
+              "中标该项目换流阀（分标编号：SG2482-1024-12201 包 3）金额约 108,571.87",
+              "万元，测量装置（分标编号：SG2482-1004-12201 包 1、包 3）金额约 5,762.55"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "company_amount_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_14",
+              "p1_line_15",
+              "p1_line_16"
+            ],
+            "quotes": [
+              "标采购）（招标编号：0711-24OTL11312047）推荐的中标候选人公示，公司预计",
+              "中标该项目换流阀（分标编号：SG2482-1024-12201 包 3）金额约 108,571.87",
+              "万元，测量装置（分标编号：SG2482-1004-12201 包 1、包 3）金额约 5,762.55"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "consortium_members": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "consortium_share_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "announcement_date": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_13"
+            ],
+            "quotes": [
+              "2024 年 11 月 2 日"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "notification_date": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "duration_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "project_identifier": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_14"
+            ],
+            "quotes": [
+              "标采购）（招标编号：0711-24OTL11312047）推荐的中标候选人公示，公司预计"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "conditions_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_8",
+              "p2_line_9",
+              "p2_line_10"
+            ],
+            "quotes": [
+              "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公",
+              "司及其相关代理机构发出的中标通知书，是否收到公示中相关中标项目的中标通",
+              "知书存在不确定性。敬请广大投资者谨慎决策，注意投资风险。"
+            ],
+            "table_location": "p2:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          }
+        }
+      },
+      {
+        "event_type": "候选中标",
+        "project_name": "国家电网有限公司2024年第六十一批采购（特高压项目第五次设备招标采购） / 测量装置（SG2482-1004-12201包1、包3）",
+        "tenderer": "国家电网有限公司",
+        "winning_entity": "许继电气股份有限公司",
+        "event_status": "候选",
+        "amount": 57625500.0,
+        "currency": "CNY",
+        "amount_scope": "公司份额",
+        "amount_raw": "5,762.55万元",
+        "company_amount": 57625500.0,
+        "company_amount_raw": "5,762.55万元",
+        "consortium_members": null,
+        "consortium_share_ratio": null,
+        "announcement_date": "2024-11-02",
+        "notification_date": null,
+        "duration_raw": null,
+        "project_identifier": "0711-24OTL11312047",
+        "conditions_raw": "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公司及其相关代理机构发出的中标通知书，是否收到公示中相关中标项目的中标通知书存在不确定性。",
+        "record_id": "source-product-p1_line_16",
+        "null_reasons": {
+          "event_type": null,
+          "project_name": null,
+          "tenderer": null,
+          "winning_entity": null,
+          "event_status": null,
+          "amount": null,
+          "currency": null,
+          "amount_scope": null,
+          "amount_raw": null,
+          "company_amount": null,
+          "company_amount_raw": null,
+          "consortium_members": "公告未提及联合体，不适用",
+          "consortium_share_ratio": "公告未提及联合体，不适用",
+          "announcement_date": null,
+          "notification_date": "公告明确尚未收到中标通知书，未披露通知日期",
+          "duration_raw": "公告未披露项目工期或合同期限",
+          "project_identifier": null,
+          "conditions_raw": null
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_7",
+              "p1_line_8",
+              "p1_line_13",
+              "p1_line_14"
+            ],
+            "quotes": [
+              "了“国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招标采",
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "根据国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招",
+              "标采购）（招标编号：0711-24OTL11312047）推荐的中标候选人公示，公司预计"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "project_name": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_16",
+              "p1_line_17",
+              "p1_line_7",
+              "p1_line_13"
+            ],
+            "quotes": [
+              "万元，测量装置（分标编号：SG2482-1004-12201 包 1、包 3）金额约 5,762.55",
+              "万元，二次设备（直流工程）（分标编号：SG2482-1101-12206 包 3）金额约 783.41",
+              "了“国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招标采",
+              "根据国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招"
+            ],
+            "table_location": "正文 / 正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "tenderer": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_6",
+              "p1_line_7"
+            ],
+            "quotes": [
+              "近日，国家电网有限公司电子商务平台（https://ecp.sgcc.com.cn）发布",
+              "了“国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招标采"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "winning_entity": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_16",
+              "p1_line_17"
+            ],
+            "quotes": [
+              "万元，测量装置（分标编号：SG2482-1004-12201 包 1、包 3）金额约 5,762.55",
+              "万元，二次设备（直流工程）（分标编号：SG2482-1101-12206 包 3）金额约 783.41"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "event_status": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_8",
+              "p2_line_8"
+            ],
+            "quotes": [
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_16",
+              "p1_line_17"
+            ],
+            "quotes": [
+              "万元，测量装置（分标编号：SG2482-1004-12201 包 1、包 3）金额约 5,762.55",
+              "万元，二次设备（直流工程）（分标编号：SG2482-1101-12206 包 3）金额约 783.41"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "currency": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_15",
+              "p1_line_16",
+              "p1_line_17",
+              "p1_line_18",
+              "p1_line_21"
+            ],
+            "quotes": [
+              "中标该项目换流阀（分标编号：SG2482-1024-12201 包 3）金额约 108,571.87",
+              "万元，测量装置（分标编号：SG2482-1004-12201 包 1、包 3）金额约 5,762.55",
+              "万元，二次设备（直流工程）（分标编号：SG2482-1101-12206 包 3）金额约 783.41",
+              "万元；公司子公司许继电源有限公司预计中标该项目二次设备（直流工程）（分",
+              "SG2482-1016-12101 包 1）金额约 378.66 万元。"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount_scope": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_16",
+              "p1_line_17"
+            ],
+            "quotes": [
+              "万元，测量装置（分标编号：SG2482-1004-12201 包 1、包 3）金额约 5,762.55",
+              "万元，二次设备（直流工程）（分标编号：SG2482-1101-12206 包 3）金额约 783.41"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "amount_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_16",
+              "p1_line_17"
+            ],
+            "quotes": [
+              "万元，测量装置（分标编号：SG2482-1004-12201 包 1、包 3）金额约 5,762.55",
+              "万元，二次设备（直流工程）（分标编号：SG2482-1101-12206 包 3）金额约 783.41"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "company_amount": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_16",
+              "p1_line_17"
+            ],
+            "quotes": [
+              "万元，测量装置（分标编号：SG2482-1004-12201 包 1、包 3）金额约 5,762.55",
+              "万元，二次设备（直流工程）（分标编号：SG2482-1101-12206 包 3）金额约 783.41"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "company_amount_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_16",
+              "p1_line_17"
+            ],
+            "quotes": [
+              "万元，测量装置（分标编号：SG2482-1004-12201 包 1、包 3）金额约 5,762.55",
+              "万元，二次设备（直流工程）（分标编号：SG2482-1101-12206 包 3）金额约 783.41"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "consortium_members": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "consortium_share_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "announcement_date": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_13"
+            ],
+            "quotes": [
+              "2024 年 11 月 2 日"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "notification_date": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "duration_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "project_identifier": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_14"
+            ],
+            "quotes": [
+              "标采购）（招标编号：0711-24OTL11312047）推荐的中标候选人公示，公司预计"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "conditions_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_8",
+              "p2_line_9",
+              "p2_line_10"
+            ],
+            "quotes": [
+              "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公",
+              "司及其相关代理机构发出的中标通知书，是否收到公示中相关中标项目的中标通",
+              "知书存在不确定性。敬请广大投资者谨慎决策，注意投资风险。"
+            ],
+            "table_location": "p2:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          }
+        }
+      },
+      {
+        "event_type": "候选中标",
+        "project_name": "国家电网有限公司2024年第六十一批采购（特高压项目第五次设备招标采购） / 二次设备(直流工程)（SG2482-1101-12206包3）",
+        "tenderer": "国家电网有限公司",
+        "winning_entity": "许继电气股份有限公司",
+        "event_status": "候选",
+        "amount": 7834100.0,
+        "currency": "CNY",
+        "amount_scope": "公司份额",
+        "amount_raw": "783.41万元",
+        "company_amount": 7834100.0,
+        "company_amount_raw": "783.41万元",
+        "consortium_members": null,
+        "consortium_share_ratio": null,
+        "announcement_date": "2024-11-02",
+        "notification_date": null,
+        "duration_raw": null,
+        "project_identifier": "0711-24OTL11312047",
+        "conditions_raw": "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公司及其相关代理机构发出的中标通知书，是否收到公示中相关中标项目的中标通知书存在不确定性。",
+        "record_id": "source-product-p1_line_17",
+        "null_reasons": {
+          "event_type": null,
+          "project_name": null,
+          "tenderer": null,
+          "winning_entity": null,
+          "event_status": null,
+          "amount": null,
+          "currency": null,
+          "amount_scope": null,
+          "amount_raw": null,
+          "company_amount": null,
+          "company_amount_raw": null,
+          "consortium_members": "公告未提及联合体，不适用",
+          "consortium_share_ratio": "公告未提及联合体，不适用",
+          "announcement_date": null,
+          "notification_date": "公告明确尚未收到中标通知书，未披露通知日期",
+          "duration_raw": "公告未披露项目工期或合同期限",
+          "project_identifier": null,
+          "conditions_raw": null
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_7",
+              "p1_line_8",
+              "p1_line_13",
+              "p1_line_14"
+            ],
+            "quotes": [
+              "了“国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招标采",
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "根据国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招",
+              "标采购）（招标编号：0711-24OTL11312047）推荐的中标候选人公示，公司预计"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "project_name": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_17",
+              "p1_line_18",
+              "p1_line_7",
+              "p1_line_13"
+            ],
+            "quotes": [
+              "万元，二次设备（直流工程）（分标编号：SG2482-1101-12206 包 3）金额约 783.41",
+              "万元；公司子公司许继电源有限公司预计中标该项目二次设备（直流工程）（分",
+              "了“国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招标采",
+              "根据国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招"
+            ],
+            "table_location": "正文 / 正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "tenderer": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_6",
+              "p1_line_7"
+            ],
+            "quotes": [
+              "近日，国家电网有限公司电子商务平台（https://ecp.sgcc.com.cn）发布",
+              "了“国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招标采"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "winning_entity": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_17",
+              "p1_line_18"
+            ],
+            "quotes": [
+              "万元，二次设备（直流工程）（分标编号：SG2482-1101-12206 包 3）金额约 783.41",
+              "万元；公司子公司许继电源有限公司预计中标该项目二次设备（直流工程）（分"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "event_status": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_8",
+              "p2_line_8"
+            ],
+            "quotes": [
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_17",
+              "p1_line_18"
+            ],
+            "quotes": [
+              "万元，二次设备（直流工程）（分标编号：SG2482-1101-12206 包 3）金额约 783.41",
+              "万元；公司子公司许继电源有限公司预计中标该项目二次设备（直流工程）（分"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "currency": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_15",
+              "p1_line_16",
+              "p1_line_17",
+              "p1_line_18",
+              "p1_line_21"
+            ],
+            "quotes": [
+              "中标该项目换流阀（分标编号：SG2482-1024-12201 包 3）金额约 108,571.87",
+              "万元，测量装置（分标编号：SG2482-1004-12201 包 1、包 3）金额约 5,762.55",
+              "万元，二次设备（直流工程）（分标编号：SG2482-1101-12206 包 3）金额约 783.41",
+              "万元；公司子公司许继电源有限公司预计中标该项目二次设备（直流工程）（分",
+              "SG2482-1016-12101 包 1）金额约 378.66 万元。"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount_scope": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_17",
+              "p1_line_18"
+            ],
+            "quotes": [
+              "万元，二次设备（直流工程）（分标编号：SG2482-1101-12206 包 3）金额约 783.41",
+              "万元；公司子公司许继电源有限公司预计中标该项目二次设备（直流工程）（分"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "amount_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_17",
+              "p1_line_18"
+            ],
+            "quotes": [
+              "万元，二次设备（直流工程）（分标编号：SG2482-1101-12206 包 3）金额约 783.41",
+              "万元；公司子公司许继电源有限公司预计中标该项目二次设备（直流工程）（分"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "company_amount": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_17",
+              "p1_line_18"
+            ],
+            "quotes": [
+              "万元，二次设备（直流工程）（分标编号：SG2482-1101-12206 包 3）金额约 783.41",
+              "万元；公司子公司许继电源有限公司预计中标该项目二次设备（直流工程）（分"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "company_amount_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_17",
+              "p1_line_18"
+            ],
+            "quotes": [
+              "万元，二次设备（直流工程）（分标编号：SG2482-1101-12206 包 3）金额约 783.41",
+              "万元；公司子公司许继电源有限公司预计中标该项目二次设备（直流工程）（分"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "consortium_members": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "consortium_share_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "announcement_date": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_13"
+            ],
+            "quotes": [
+              "2024 年 11 月 2 日"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "notification_date": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "duration_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "project_identifier": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_14"
+            ],
+            "quotes": [
+              "标采购）（招标编号：0711-24OTL11312047）推荐的中标候选人公示，公司预计"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "conditions_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_8",
+              "p2_line_9",
+              "p2_line_10"
+            ],
+            "quotes": [
+              "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公",
+              "司及其相关代理机构发出的中标通知书，是否收到公示中相关中标项目的中标通",
+              "知书存在不确定性。敬请广大投资者谨慎决策，注意投资风险。"
+            ],
+            "table_location": "p2:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          }
+        }
+      },
+      {
+        "event_type": "候选中标",
+        "project_name": "国家电网有限公司2024年第六十一批采购（特高压项目第五次设备招标采购） / 二次设备(直流工程)（SG2482-1101-12206包6）",
+        "tenderer": "国家电网有限公司",
+        "winning_entity": "许继电源有限公司",
+        "event_status": "候选",
+        "amount": 10661500.0,
+        "currency": "CNY",
+        "amount_scope": "公司份额",
+        "amount_raw": "1,066.15万元",
+        "company_amount": 10661500.0,
+        "company_amount_raw": "1,066.15万元",
+        "consortium_members": null,
+        "consortium_share_ratio": null,
+        "announcement_date": "2024-11-02",
+        "notification_date": null,
+        "duration_raw": null,
+        "project_identifier": "0711-24OTL11312047",
+        "conditions_raw": "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公司及其相关代理机构发出的中标通知书，是否收到公示中相关中标项目的中标通知书存在不确定性。",
+        "record_id": "source-product-p1_line_19",
+        "null_reasons": {
+          "event_type": null,
+          "project_name": null,
+          "tenderer": null,
+          "winning_entity": null,
+          "event_status": null,
+          "amount": null,
+          "currency": null,
+          "amount_scope": null,
+          "amount_raw": null,
+          "company_amount": null,
+          "company_amount_raw": null,
+          "consortium_members": "公告未提及联合体，不适用",
+          "consortium_share_ratio": "公告未提及联合体，不适用",
+          "announcement_date": null,
+          "notification_date": "公告明确尚未收到中标通知书，未披露通知日期",
+          "duration_raw": "公告未披露项目工期或合同期限",
+          "project_identifier": null,
+          "conditions_raw": null
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_7",
+              "p1_line_8",
+              "p1_line_13",
+              "p1_line_14"
+            ],
+            "quotes": [
+              "了“国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招标采",
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "根据国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招",
+              "标采购）（招标编号：0711-24OTL11312047）推荐的中标候选人公示，公司预计"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "project_name": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_18",
+              "p1_line_19",
+              "p1_line_7",
+              "p1_line_13"
+            ],
+            "quotes": [
+              "万元；公司子公司许继电源有限公司预计中标该项目二次设备（直流工程）（分",
+              "标编号：SG2482-1101-12206 包 6）金额约 1,066.15 万元；公司子公司许继德",
+              "了“国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招标采",
+              "根据国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招"
+            ],
+            "table_location": "正文 / 正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "tenderer": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_6",
+              "p1_line_7"
+            ],
+            "quotes": [
+              "近日，国家电网有限公司电子商务平台（https://ecp.sgcc.com.cn）发布",
+              "了“国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招标采"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "winning_entity": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_18",
+              "p1_line_19"
+            ],
+            "quotes": [
+              "万元；公司子公司许继电源有限公司预计中标该项目二次设备（直流工程）（分",
+              "标编号：SG2482-1101-12206 包 6）金额约 1,066.15 万元；公司子公司许继德"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "event_status": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_8",
+              "p2_line_8"
+            ],
+            "quotes": [
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_18",
+              "p1_line_19"
+            ],
+            "quotes": [
+              "万元；公司子公司许继电源有限公司预计中标该项目二次设备（直流工程）（分",
+              "标编号：SG2482-1101-12206 包 6）金额约 1,066.15 万元；公司子公司许继德"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "currency": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_15",
+              "p1_line_16",
+              "p1_line_17",
+              "p1_line_18",
+              "p1_line_21"
+            ],
+            "quotes": [
+              "中标该项目换流阀（分标编号：SG2482-1024-12201 包 3）金额约 108,571.87",
+              "万元，测量装置（分标编号：SG2482-1004-12201 包 1、包 3）金额约 5,762.55",
+              "万元，二次设备（直流工程）（分标编号：SG2482-1101-12206 包 3）金额约 783.41",
+              "万元；公司子公司许继电源有限公司预计中标该项目二次设备（直流工程）（分",
+              "SG2482-1016-12101 包 1）金额约 378.66 万元。"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount_scope": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_18",
+              "p1_line_19"
+            ],
+            "quotes": [
+              "万元；公司子公司许继电源有限公司预计中标该项目二次设备（直流工程）（分",
+              "标编号：SG2482-1101-12206 包 6）金额约 1,066.15 万元；公司子公司许继德"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "amount_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_18",
+              "p1_line_19"
+            ],
+            "quotes": [
+              "万元；公司子公司许继电源有限公司预计中标该项目二次设备（直流工程）（分",
+              "标编号：SG2482-1101-12206 包 6）金额约 1,066.15 万元；公司子公司许继德"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "company_amount": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_18",
+              "p1_line_19"
+            ],
+            "quotes": [
+              "万元；公司子公司许继电源有限公司预计中标该项目二次设备（直流工程）（分",
+              "标编号：SG2482-1101-12206 包 6）金额约 1,066.15 万元；公司子公司许继德"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "company_amount_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_18",
+              "p1_line_19"
+            ],
+            "quotes": [
+              "万元；公司子公司许继电源有限公司预计中标该项目二次设备（直流工程）（分",
+              "标编号：SG2482-1101-12206 包 6）金额约 1,066.15 万元；公司子公司许继德"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "consortium_members": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "consortium_share_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "announcement_date": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_13"
+            ],
+            "quotes": [
+              "2024 年 11 月 2 日"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "notification_date": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "duration_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "project_identifier": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_14"
+            ],
+            "quotes": [
+              "标采购）（招标编号：0711-24OTL11312047）推荐的中标候选人公示，公司预计"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "conditions_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_8",
+              "p2_line_9",
+              "p2_line_10"
+            ],
+            "quotes": [
+              "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公",
+              "司及其相关代理机构发出的中标通知书，是否收到公示中相关中标项目的中标通",
+              "知书存在不确定性。敬请广大投资者谨慎决策，注意投资风险。"
+            ],
+            "table_location": "p2:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          }
+        }
+      },
+      {
+        "event_type": "候选中标",
+        "project_name": "国家电网有限公司2024年第六十一批采购（特高压项目第五次设备招标采购） / 开关柜(交流工程)（SG2482-1016-12101包1）",
+        "tenderer": "国家电网有限公司",
+        "winning_entity": "许继德理施尔电气有限公司",
+        "event_status": "候选",
+        "amount": 3786600.0,
+        "currency": "CNY",
+        "amount_scope": "公司份额",
+        "amount_raw": "378.66万元",
+        "company_amount": 3786600.0,
+        "company_amount_raw": "378.66万元",
+        "consortium_members": null,
+        "consortium_share_ratio": null,
+        "announcement_date": "2024-11-02",
+        "notification_date": null,
+        "duration_raw": null,
+        "project_identifier": "0711-24OTL11312047",
+        "conditions_raw": "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公司及其相关代理机构发出的中标通知书，是否收到公示中相关中标项目的中标通知书存在不确定性。",
+        "record_id": "source-product-p1_line_21",
+        "null_reasons": {
+          "event_type": null,
+          "project_name": null,
+          "tenderer": null,
+          "winning_entity": null,
+          "event_status": null,
+          "amount": null,
+          "currency": null,
+          "amount_scope": null,
+          "amount_raw": null,
+          "company_amount": null,
+          "company_amount_raw": null,
+          "consortium_members": "公告未提及联合体，不适用",
+          "consortium_share_ratio": "公告未提及联合体，不适用",
+          "announcement_date": null,
+          "notification_date": "公告明确尚未收到中标通知书，未披露通知日期",
+          "duration_raw": "公告未披露项目工期或合同期限",
+          "project_identifier": null,
+          "conditions_raw": null
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_7",
+              "p1_line_8",
+              "p1_line_13",
+              "p1_line_14"
+            ],
+            "quotes": [
+              "了“国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招标采",
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "根据国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招",
+              "标采购）（招标编号：0711-24OTL11312047）推荐的中标候选人公示，公司预计"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "project_name": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_19",
+              "p1_line_20",
+              "p1_line_21",
+              "p1_line_7",
+              "p1_line_13"
+            ],
+            "quotes": [
+              "标编号：SG2482-1101-12206 包 6）金额约 1,066.15 万元；公司子公司许继德",
+              "理施尔电气有限公司预计中标该项目开关柜（交流工程）（分标编号：",
+              "SG2482-1016-12101 包 1）金额约 378.66 万元。",
+              "了“国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招标采",
+              "根据国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招"
+            ],
+            "table_location": "正文 / 正文 / 正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "tenderer": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_6",
+              "p1_line_7"
+            ],
+            "quotes": [
+              "近日，国家电网有限公司电子商务平台（https://ecp.sgcc.com.cn）发布",
+              "了“国家电网有限公司 2024 年第六十一批采购（特高压项目第五次设备招标采"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "winning_entity": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_19",
+              "p1_line_20",
+              "p1_line_21"
+            ],
+            "quotes": [
+              "标编号：SG2482-1101-12206 包 6）金额约 1,066.15 万元；公司子公司许继德",
+              "理施尔电气有限公司预计中标该项目开关柜（交流工程）（分标编号：",
+              "SG2482-1016-12101 包 1）金额约 378.66 万元。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "event_status": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_8",
+              "p2_line_8"
+            ],
+            "quotes": [
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_19",
+              "p1_line_20",
+              "p1_line_21"
+            ],
+            "quotes": [
+              "标编号：SG2482-1101-12206 包 6）金额约 1,066.15 万元；公司子公司许继德",
+              "理施尔电气有限公司预计中标该项目开关柜（交流工程）（分标编号：",
+              "SG2482-1016-12101 包 1）金额约 378.66 万元。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "currency": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_15",
+              "p1_line_16",
+              "p1_line_17",
+              "p1_line_18",
+              "p1_line_21"
+            ],
+            "quotes": [
+              "中标该项目换流阀（分标编号：SG2482-1024-12201 包 3）金额约 108,571.87",
+              "万元，测量装置（分标编号：SG2482-1004-12201 包 1、包 3）金额约 5,762.55",
+              "万元，二次设备（直流工程）（分标编号：SG2482-1101-12206 包 3）金额约 783.41",
+              "万元；公司子公司许继电源有限公司预计中标该项目二次设备（直流工程）（分",
+              "SG2482-1016-12101 包 1）金额约 378.66 万元。"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount_scope": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_19",
+              "p1_line_20",
+              "p1_line_21"
+            ],
+            "quotes": [
+              "标编号：SG2482-1101-12206 包 6）金额约 1,066.15 万元；公司子公司许继德",
+              "理施尔电气有限公司预计中标该项目开关柜（交流工程）（分标编号：",
+              "SG2482-1016-12101 包 1）金额约 378.66 万元。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "amount_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_19",
+              "p1_line_20",
+              "p1_line_21"
+            ],
+            "quotes": [
+              "标编号：SG2482-1101-12206 包 6）金额约 1,066.15 万元；公司子公司许继德",
+              "理施尔电气有限公司预计中标该项目开关柜（交流工程）（分标编号：",
+              "SG2482-1016-12101 包 1）金额约 378.66 万元。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "company_amount": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_19",
+              "p1_line_20",
+              "p1_line_21"
+            ],
+            "quotes": [
+              "标编号：SG2482-1101-12206 包 6）金额约 1,066.15 万元；公司子公司许继德",
+              "理施尔电气有限公司预计中标该项目开关柜（交流工程）（分标编号：",
+              "SG2482-1016-12101 包 1）金额约 378.66 万元。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "company_amount_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_19",
+              "p1_line_20",
+              "p1_line_21"
+            ],
+            "quotes": [
+              "标编号：SG2482-1101-12206 包 6）金额约 1,066.15 万元；公司子公司许继德",
+              "理施尔电气有限公司预计中标该项目开关柜（交流工程）（分标编号：",
+              "SG2482-1016-12101 包 1）金额约 378.66 万元。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "consortium_members": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "consortium_share_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "announcement_date": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_13"
+            ],
+            "quotes": [
+              "2024 年 11 月 2 日"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "notification_date": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "duration_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "project_identifier": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_14"
+            ],
+            "quotes": [
+              "标采购）（招标编号：0711-24OTL11312047）推荐的中标候选人公示，公司预计"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "conditions_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_8",
+              "p2_line_9",
+              "p2_line_10"
+            ],
+            "quotes": [
+              "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公",
+              "司及其相关代理机构发出的中标通知书，是否收到公示中相关中标项目的中标通",
+              "知书存在不确定性。敬请广大投资者谨慎决策，注意投资风险。"
+            ],
+            "table_location": "p2:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          }
+        }
+      },
+      {
+        "event_type": "候选中标",
+        "project_name": "国家电网有限公司2024年第七十二批采购（输变电项目第五次变电设备（含电缆）招标采购） / 继电保护和变电站计算机监控系统（SG2409-1101-11001包3、包5、包14、包24）",
+        "tenderer": "国家电网有限公司",
+        "winning_entity": "许继电气股份有限公司",
+        "event_status": "候选",
+        "amount": 78517400.0,
+        "currency": "CNY",
+        "amount_scope": "公司份额",
+        "amount_raw": "7,851.74万元",
+        "company_amount": 78517400.0,
+        "company_amount_raw": "7,851.74万元",
+        "consortium_members": null,
+        "consortium_share_ratio": null,
+        "announcement_date": "2024-11-02",
+        "notification_date": null,
+        "duration_raw": null,
+        "project_identifier": "0711-24OTL11111046",
+        "conditions_raw": "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公司及其相关代理机构发出的中标通知书，是否收到公示中相关中标项目的中标通知书存在不确定性。",
+        "record_id": "source-product-p1_line_25",
+        "null_reasons": {
+          "event_type": null,
+          "project_name": null,
+          "tenderer": null,
+          "winning_entity": null,
+          "event_status": null,
+          "amount": null,
+          "currency": null,
+          "amount_scope": null,
+          "amount_raw": null,
+          "company_amount": null,
+          "company_amount_raw": null,
+          "consortium_members": "公告未提及联合体，不适用",
+          "consortium_share_ratio": "公告未提及联合体，不适用",
+          "announcement_date": null,
+          "notification_date": "公告明确尚未收到中标通知书，未披露通知日期",
+          "duration_raw": "公告未披露项目工期或合同期限",
+          "project_identifier": null,
+          "conditions_raw": null
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_8",
+              "p1_line_9",
+              "p1_line_22",
+              "p1_line_23"
+            ],
+            "quotes": [
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "变电项目第五次变电设备（含电缆）招标采购）推荐的中标候选人公示”，许继",
+              "根据国家电网有限公司 2024 年第七十二批采购（输变电项目第五次变电设",
+              "备（含电缆）招标采购）（招标编号：0711-24OTL11111046）推荐的中标候选人"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "project_name": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_24",
+              "p1_line_25",
+              "p1_line_8",
+              "p1_line_22"
+            ],
+            "quotes": [
+              "公示，公司预计中标该项目继电保护和变电站计算机监控系统（分标编号：",
+              "SG2409-1101-11001 包 3、包 5、包 14、包 24）金额约 7,851.74 万元，开关柜",
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "根据国家电网有限公司 2024 年第七十二批采购（输变电项目第五次变电设"
+            ],
+            "table_location": "正文 / 正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "tenderer": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_6",
+              "p1_line_8"
+            ],
+            "quotes": [
+              "近日，国家电网有限公司电子商务平台（https://ecp.sgcc.com.cn）发布",
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "winning_entity": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_24",
+              "p1_line_25"
+            ],
+            "quotes": [
+              "公示，公司预计中标该项目继电保护和变电站计算机监控系统（分标编号：",
+              "SG2409-1101-11001 包 3、包 5、包 14、包 24）金额约 7,851.74 万元，开关柜"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "event_status": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_8",
+              "p2_line_8"
+            ],
+            "quotes": [
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_24",
+              "p1_line_25"
+            ],
+            "quotes": [
+              "公示，公司预计中标该项目继电保护和变电站计算机监控系统（分标编号：",
+              "SG2409-1101-11001 包 3、包 5、包 14、包 24）金额约 7,851.74 万元，开关柜"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "currency": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_25",
+              "p1_line_26",
+              "p1_line_27",
+              "p2_line_1",
+              "p2_line_3"
+            ],
+            "quotes": [
+              "SG2409-1101-11001 包 3、包 5、包 14、包 24）金额约 7,851.74 万元，开关柜",
+              "（分标编号：SG2409-1016-11001 包 1、包 17、包 24、包 25）金额约 4,143.23",
+              "万元，电抗器（分标编号：SG2409-1012-11001 包 14）金额约 1,703.70 万元，",
+              "消弧线圈（分标编号：SG2409-1013-11001 包 1）金额约 1,544.50 万元。公司",
+              "SG2409-1016-11001 包 13、包 62）金额约 1,956.77 万元。"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount_scope": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_24",
+              "p1_line_25"
+            ],
+            "quotes": [
+              "公示，公司预计中标该项目继电保护和变电站计算机监控系统（分标编号：",
+              "SG2409-1101-11001 包 3、包 5、包 14、包 24）金额约 7,851.74 万元，开关柜"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "amount_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_24",
+              "p1_line_25"
+            ],
+            "quotes": [
+              "公示，公司预计中标该项目继电保护和变电站计算机监控系统（分标编号：",
+              "SG2409-1101-11001 包 3、包 5、包 14、包 24）金额约 7,851.74 万元，开关柜"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "company_amount": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_24",
+              "p1_line_25"
+            ],
+            "quotes": [
+              "公示，公司预计中标该项目继电保护和变电站计算机监控系统（分标编号：",
+              "SG2409-1101-11001 包 3、包 5、包 14、包 24）金额约 7,851.74 万元，开关柜"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "company_amount_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_24",
+              "p1_line_25"
+            ],
+            "quotes": [
+              "公示，公司预计中标该项目继电保护和变电站计算机监控系统（分标编号：",
+              "SG2409-1101-11001 包 3、包 5、包 14、包 24）金额约 7,851.74 万元，开关柜"
+            ],
+            "table_location": "正文 / 正文",
+            "status": "原文候选"
+          },
+          "consortium_members": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "consortium_share_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "announcement_date": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_13"
+            ],
+            "quotes": [
+              "2024 年 11 月 2 日"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "notification_date": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "duration_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "project_identifier": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_23"
+            ],
+            "quotes": [
+              "备（含电缆）招标采购）（招标编号：0711-24OTL11111046）推荐的中标候选人"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "conditions_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_8",
+              "p2_line_9",
+              "p2_line_10"
+            ],
+            "quotes": [
+              "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公",
+              "司及其相关代理机构发出的中标通知书，是否收到公示中相关中标项目的中标通",
+              "知书存在不确定性。敬请广大投资者谨慎决策，注意投资风险。"
+            ],
+            "table_location": "p2:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          }
+        }
+      },
+      {
+        "event_type": "候选中标",
+        "project_name": "国家电网有限公司2024年第七十二批采购（输变电项目第五次变电设备（含电缆）招标采购） / 开关柜（SG2409-1016-11001包1、包17、包24、包25）",
+        "tenderer": "国家电网有限公司",
+        "winning_entity": "许继电气股份有限公司",
+        "event_status": "候选",
+        "amount": 41432300.0,
+        "currency": "CNY",
+        "amount_scope": "公司份额",
+        "amount_raw": "4,143.23万元",
+        "company_amount": 41432300.0,
+        "company_amount_raw": "4,143.23万元",
+        "consortium_members": null,
+        "consortium_share_ratio": null,
+        "announcement_date": "2024-11-02",
+        "notification_date": null,
+        "duration_raw": null,
+        "project_identifier": "0711-24OTL11111046",
+        "conditions_raw": "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公司及其相关代理机构发出的中标通知书，是否收到公示中相关中标项目的中标通知书存在不确定性。",
+        "record_id": "source-product-p1_line_26",
+        "null_reasons": {
+          "event_type": null,
+          "project_name": null,
+          "tenderer": null,
+          "winning_entity": null,
+          "event_status": null,
+          "amount": null,
+          "currency": null,
+          "amount_scope": null,
+          "amount_raw": null,
+          "company_amount": null,
+          "company_amount_raw": null,
+          "consortium_members": "公告未提及联合体，不适用",
+          "consortium_share_ratio": "公告未提及联合体，不适用",
+          "announcement_date": null,
+          "notification_date": "公告明确尚未收到中标通知书，未披露通知日期",
+          "duration_raw": "公告未披露项目工期或合同期限",
+          "project_identifier": null,
+          "conditions_raw": null
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_8",
+              "p1_line_9",
+              "p1_line_22",
+              "p1_line_23"
+            ],
+            "quotes": [
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "变电项目第五次变电设备（含电缆）招标采购）推荐的中标候选人公示”，许继",
+              "根据国家电网有限公司 2024 年第七十二批采购（输变电项目第五次变电设",
+              "备（含电缆）招标采购）（招标编号：0711-24OTL11111046）推荐的中标候选人"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "project_name": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_25",
+              "p1_line_26",
+              "p1_line_27",
+              "p1_line_8",
+              "p1_line_22"
+            ],
+            "quotes": [
+              "SG2409-1101-11001 包 3、包 5、包 14、包 24）金额约 7,851.74 万元，开关柜",
+              "（分标编号：SG2409-1016-11001 包 1、包 17、包 24、包 25）金额约 4,143.23",
+              "万元，电抗器（分标编号：SG2409-1012-11001 包 14）金额约 1,703.70 万元，",
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "根据国家电网有限公司 2024 年第七十二批采购（输变电项目第五次变电设"
+            ],
+            "table_location": "正文 / 正文 / 正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "tenderer": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_6",
+              "p1_line_8"
+            ],
+            "quotes": [
+              "近日，国家电网有限公司电子商务平台（https://ecp.sgcc.com.cn）发布",
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "winning_entity": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_25",
+              "p1_line_26",
+              "p1_line_27"
+            ],
+            "quotes": [
+              "SG2409-1101-11001 包 3、包 5、包 14、包 24）金额约 7,851.74 万元，开关柜",
+              "（分标编号：SG2409-1016-11001 包 1、包 17、包 24、包 25）金额约 4,143.23",
+              "万元，电抗器（分标编号：SG2409-1012-11001 包 14）金额约 1,703.70 万元，"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "event_status": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_8",
+              "p2_line_8"
+            ],
+            "quotes": [
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_25",
+              "p1_line_26",
+              "p1_line_27"
+            ],
+            "quotes": [
+              "SG2409-1101-11001 包 3、包 5、包 14、包 24）金额约 7,851.74 万元，开关柜",
+              "（分标编号：SG2409-1016-11001 包 1、包 17、包 24、包 25）金额约 4,143.23",
+              "万元，电抗器（分标编号：SG2409-1012-11001 包 14）金额约 1,703.70 万元，"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "currency": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_25",
+              "p1_line_26",
+              "p1_line_27",
+              "p2_line_1",
+              "p2_line_3"
+            ],
+            "quotes": [
+              "SG2409-1101-11001 包 3、包 5、包 14、包 24）金额约 7,851.74 万元，开关柜",
+              "（分标编号：SG2409-1016-11001 包 1、包 17、包 24、包 25）金额约 4,143.23",
+              "万元，电抗器（分标编号：SG2409-1012-11001 包 14）金额约 1,703.70 万元，",
+              "消弧线圈（分标编号：SG2409-1013-11001 包 1）金额约 1,544.50 万元。公司",
+              "SG2409-1016-11001 包 13、包 62）金额约 1,956.77 万元。"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount_scope": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_25",
+              "p1_line_26",
+              "p1_line_27"
+            ],
+            "quotes": [
+              "SG2409-1101-11001 包 3、包 5、包 14、包 24）金额约 7,851.74 万元，开关柜",
+              "（分标编号：SG2409-1016-11001 包 1、包 17、包 24、包 25）金额约 4,143.23",
+              "万元，电抗器（分标编号：SG2409-1012-11001 包 14）金额约 1,703.70 万元，"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "amount_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_25",
+              "p1_line_26",
+              "p1_line_27"
+            ],
+            "quotes": [
+              "SG2409-1101-11001 包 3、包 5、包 14、包 24）金额约 7,851.74 万元，开关柜",
+              "（分标编号：SG2409-1016-11001 包 1、包 17、包 24、包 25）金额约 4,143.23",
+              "万元，电抗器（分标编号：SG2409-1012-11001 包 14）金额约 1,703.70 万元，"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "company_amount": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_25",
+              "p1_line_26",
+              "p1_line_27"
+            ],
+            "quotes": [
+              "SG2409-1101-11001 包 3、包 5、包 14、包 24）金额约 7,851.74 万元，开关柜",
+              "（分标编号：SG2409-1016-11001 包 1、包 17、包 24、包 25）金额约 4,143.23",
+              "万元，电抗器（分标编号：SG2409-1012-11001 包 14）金额约 1,703.70 万元，"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "company_amount_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_25",
+              "p1_line_26",
+              "p1_line_27"
+            ],
+            "quotes": [
+              "SG2409-1101-11001 包 3、包 5、包 14、包 24）金额约 7,851.74 万元，开关柜",
+              "（分标编号：SG2409-1016-11001 包 1、包 17、包 24、包 25）金额约 4,143.23",
+              "万元，电抗器（分标编号：SG2409-1012-11001 包 14）金额约 1,703.70 万元，"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "consortium_members": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "consortium_share_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "announcement_date": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_13"
+            ],
+            "quotes": [
+              "2024 年 11 月 2 日"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "notification_date": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "duration_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "project_identifier": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_23"
+            ],
+            "quotes": [
+              "备（含电缆）招标采购）（招标编号：0711-24OTL11111046）推荐的中标候选人"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "conditions_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_8",
+              "p2_line_9",
+              "p2_line_10"
+            ],
+            "quotes": [
+              "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公",
+              "司及其相关代理机构发出的中标通知书，是否收到公示中相关中标项目的中标通",
+              "知书存在不确定性。敬请广大投资者谨慎决策，注意投资风险。"
+            ],
+            "table_location": "p2:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          }
+        }
+      },
+      {
+        "event_type": "候选中标",
+        "project_name": "国家电网有限公司2024年第七十二批采购（输变电项目第五次变电设备（含电缆）招标采购） / 电抗器（SG2409-1012-11001包14）",
+        "tenderer": "国家电网有限公司",
+        "winning_entity": "许继电气股份有限公司",
+        "event_status": "候选",
+        "amount": 17037000.0,
+        "currency": "CNY",
+        "amount_scope": "公司份额",
+        "amount_raw": "1,703.70万元",
+        "company_amount": 17037000.0,
+        "company_amount_raw": "1,703.70万元",
+        "consortium_members": null,
+        "consortium_share_ratio": null,
+        "announcement_date": "2024-11-02",
+        "notification_date": null,
+        "duration_raw": null,
+        "project_identifier": "0711-24OTL11111046",
+        "conditions_raw": "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公司及其相关代理机构发出的中标通知书，是否收到公示中相关中标项目的中标通知书存在不确定性。",
+        "record_id": "source-product-p1_line_27",
+        "null_reasons": {
+          "event_type": null,
+          "project_name": null,
+          "tenderer": null,
+          "winning_entity": null,
+          "event_status": null,
+          "amount": null,
+          "currency": null,
+          "amount_scope": null,
+          "amount_raw": null,
+          "company_amount": null,
+          "company_amount_raw": null,
+          "consortium_members": "公告未提及联合体，不适用",
+          "consortium_share_ratio": "公告未提及联合体，不适用",
+          "announcement_date": null,
+          "notification_date": "公告明确尚未收到中标通知书，未披露通知日期",
+          "duration_raw": "公告未披露项目工期或合同期限",
+          "project_identifier": null,
+          "conditions_raw": null
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_8",
+              "p1_line_9",
+              "p1_line_22",
+              "p1_line_23"
+            ],
+            "quotes": [
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "变电项目第五次变电设备（含电缆）招标采购）推荐的中标候选人公示”，许继",
+              "根据国家电网有限公司 2024 年第七十二批采购（输变电项目第五次变电设",
+              "备（含电缆）招标采购）（招标编号：0711-24OTL11111046）推荐的中标候选人"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "project_name": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_27",
+              "p1_line_8",
+              "p1_line_22"
+            ],
+            "quotes": [
+              "万元，电抗器（分标编号：SG2409-1012-11001 包 14）金额约 1,703.70 万元，",
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "根据国家电网有限公司 2024 年第七十二批采购（输变电项目第五次变电设"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "tenderer": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_6",
+              "p1_line_8"
+            ],
+            "quotes": [
+              "近日，国家电网有限公司电子商务平台（https://ecp.sgcc.com.cn）发布",
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "winning_entity": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_27"
+            ],
+            "quotes": [
+              "万元，电抗器（分标编号：SG2409-1012-11001 包 14）金额约 1,703.70 万元，"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "event_status": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_8",
+              "p2_line_8"
+            ],
+            "quotes": [
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_27"
+            ],
+            "quotes": [
+              "万元，电抗器（分标编号：SG2409-1012-11001 包 14）金额约 1,703.70 万元，"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "currency": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_25",
+              "p1_line_26",
+              "p1_line_27",
+              "p2_line_1",
+              "p2_line_3"
+            ],
+            "quotes": [
+              "SG2409-1101-11001 包 3、包 5、包 14、包 24）金额约 7,851.74 万元，开关柜",
+              "（分标编号：SG2409-1016-11001 包 1、包 17、包 24、包 25）金额约 4,143.23",
+              "万元，电抗器（分标编号：SG2409-1012-11001 包 14）金额约 1,703.70 万元，",
+              "消弧线圈（分标编号：SG2409-1013-11001 包 1）金额约 1,544.50 万元。公司",
+              "SG2409-1016-11001 包 13、包 62）金额约 1,956.77 万元。"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount_scope": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_27"
+            ],
+            "quotes": [
+              "万元，电抗器（分标编号：SG2409-1012-11001 包 14）金额约 1,703.70 万元，"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "amount_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_27"
+            ],
+            "quotes": [
+              "万元，电抗器（分标编号：SG2409-1012-11001 包 14）金额约 1,703.70 万元，"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "company_amount": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_27"
+            ],
+            "quotes": [
+              "万元，电抗器（分标编号：SG2409-1012-11001 包 14）金额约 1,703.70 万元，"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "company_amount_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_27"
+            ],
+            "quotes": [
+              "万元，电抗器（分标编号：SG2409-1012-11001 包 14）金额约 1,703.70 万元，"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "consortium_members": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "consortium_share_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "announcement_date": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_13"
+            ],
+            "quotes": [
+              "2024 年 11 月 2 日"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "notification_date": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "duration_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "project_identifier": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_23"
+            ],
+            "quotes": [
+              "备（含电缆）招标采购）（招标编号：0711-24OTL11111046）推荐的中标候选人"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "conditions_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_8",
+              "p2_line_9",
+              "p2_line_10"
+            ],
+            "quotes": [
+              "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公",
+              "司及其相关代理机构发出的中标通知书，是否收到公示中相关中标项目的中标通",
+              "知书存在不确定性。敬请广大投资者谨慎决策，注意投资风险。"
+            ],
+            "table_location": "p2:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          }
+        }
+      },
+      {
+        "event_type": "候选中标",
+        "project_name": "国家电网有限公司2024年第七十二批采购（输变电项目第五次变电设备（含电缆）招标采购） / 消弧线圈（SG2409-1013-11001包1）",
+        "tenderer": "国家电网有限公司",
+        "winning_entity": "许继电气股份有限公司",
+        "event_status": "候选",
+        "amount": 15445000.0,
+        "currency": "CNY",
+        "amount_scope": "公司份额",
+        "amount_raw": "1,544.50万元",
+        "company_amount": 15445000.0,
+        "company_amount_raw": "1,544.50万元",
+        "consortium_members": null,
+        "consortium_share_ratio": null,
+        "announcement_date": "2024-11-02",
+        "notification_date": null,
+        "duration_raw": null,
+        "project_identifier": "0711-24OTL11111046",
+        "conditions_raw": "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公司及其相关代理机构发出的中标通知书，是否收到公示中相关中标项目的中标通知书存在不确定性。",
+        "record_id": "source-product-p2_line_1",
+        "null_reasons": {
+          "event_type": null,
+          "project_name": null,
+          "tenderer": null,
+          "winning_entity": null,
+          "event_status": null,
+          "amount": null,
+          "currency": null,
+          "amount_scope": null,
+          "amount_raw": null,
+          "company_amount": null,
+          "company_amount_raw": null,
+          "consortium_members": "公告未提及联合体，不适用",
+          "consortium_share_ratio": "公告未提及联合体，不适用",
+          "announcement_date": null,
+          "notification_date": "公告明确尚未收到中标通知书，未披露通知日期",
+          "duration_raw": "公告未披露项目工期或合同期限",
+          "project_identifier": null,
+          "conditions_raw": null
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_8",
+              "p1_line_9",
+              "p1_line_22",
+              "p1_line_23"
+            ],
+            "quotes": [
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "变电项目第五次变电设备（含电缆）招标采购）推荐的中标候选人公示”，许继",
+              "根据国家电网有限公司 2024 年第七十二批采购（输变电项目第五次变电设",
+              "备（含电缆）招标采购）（招标编号：0711-24OTL11111046）推荐的中标候选人"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "project_name": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p2_line_1",
+              "p1_line_8",
+              "p1_line_22"
+            ],
+            "quotes": [
+              "消弧线圈（分标编号：SG2409-1013-11001 包 1）金额约 1,544.50 万元。公司",
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "根据国家电网有限公司 2024 年第七十二批采购（输变电项目第五次变电设"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "tenderer": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_6",
+              "p1_line_8"
+            ],
+            "quotes": [
+              "近日，国家电网有限公司电子商务平台（https://ecp.sgcc.com.cn）发布",
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "winning_entity": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_1"
+            ],
+            "quotes": [
+              "消弧线圈（分标编号：SG2409-1013-11001 包 1）金额约 1,544.50 万元。公司"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "event_status": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_8",
+              "p2_line_8"
+            ],
+            "quotes": [
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_1"
+            ],
+            "quotes": [
+              "消弧线圈（分标编号：SG2409-1013-11001 包 1）金额约 1,544.50 万元。公司"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "currency": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_25",
+              "p1_line_26",
+              "p1_line_27",
+              "p2_line_1",
+              "p2_line_3"
+            ],
+            "quotes": [
+              "SG2409-1101-11001 包 3、包 5、包 14、包 24）金额约 7,851.74 万元，开关柜",
+              "（分标编号：SG2409-1016-11001 包 1、包 17、包 24、包 25）金额约 4,143.23",
+              "万元，电抗器（分标编号：SG2409-1012-11001 包 14）金额约 1,703.70 万元，",
+              "消弧线圈（分标编号：SG2409-1013-11001 包 1）金额约 1,544.50 万元。公司",
+              "SG2409-1016-11001 包 13、包 62）金额约 1,956.77 万元。"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount_scope": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_1"
+            ],
+            "quotes": [
+              "消弧线圈（分标编号：SG2409-1013-11001 包 1）金额约 1,544.50 万元。公司"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "amount_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_1"
+            ],
+            "quotes": [
+              "消弧线圈（分标编号：SG2409-1013-11001 包 1）金额约 1,544.50 万元。公司"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "company_amount": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_1"
+            ],
+            "quotes": [
+              "消弧线圈（分标编号：SG2409-1013-11001 包 1）金额约 1,544.50 万元。公司"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "company_amount_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_1"
+            ],
+            "quotes": [
+              "消弧线圈（分标编号：SG2409-1013-11001 包 1）金额约 1,544.50 万元。公司"
+            ],
+            "table_location": "正文",
+            "status": "原文候选"
+          },
+          "consortium_members": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "consortium_share_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "announcement_date": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_13"
+            ],
+            "quotes": [
+              "2024 年 11 月 2 日"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "notification_date": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "duration_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "project_identifier": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_23"
+            ],
+            "quotes": [
+              "备（含电缆）招标采购）（招标编号：0711-24OTL11111046）推荐的中标候选人"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "conditions_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_8",
+              "p2_line_9",
+              "p2_line_10"
+            ],
+            "quotes": [
+              "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公",
+              "司及其相关代理机构发出的中标通知书，是否收到公示中相关中标项目的中标通",
+              "知书存在不确定性。敬请广大投资者谨慎决策，注意投资风险。"
+            ],
+            "table_location": "p2:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          }
+        }
+      },
+      {
+        "event_type": "候选中标",
+        "project_name": "国家电网有限公司2024年第七十二批采购（输变电项目第五次变电设备（含电缆）招标采购） / 开关柜（SG2409-1016-11001包13、包62）",
+        "tenderer": "国家电网有限公司",
+        "winning_entity": "许继德理施尔电气有限公司",
+        "event_status": "候选",
+        "amount": 19567700.0,
+        "currency": "CNY",
+        "amount_scope": "公司份额",
+        "amount_raw": "1,956.77万元",
+        "company_amount": 19567700.0,
+        "company_amount_raw": "1,956.77万元",
+        "consortium_members": null,
+        "consortium_share_ratio": null,
+        "announcement_date": "2024-11-02",
+        "notification_date": null,
+        "duration_raw": null,
+        "project_identifier": "0711-24OTL11111046",
+        "conditions_raw": "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公司及其相关代理机构发出的中标通知书，是否收到公示中相关中标项目的中标通知书存在不确定性。",
+        "record_id": "source-product-p2_line_3",
+        "null_reasons": {
+          "event_type": null,
+          "project_name": null,
+          "tenderer": null,
+          "winning_entity": null,
+          "event_status": null,
+          "amount": null,
+          "currency": null,
+          "amount_scope": null,
+          "amount_raw": null,
+          "company_amount": null,
+          "company_amount_raw": null,
+          "consortium_members": "公告未提及联合体，不适用",
+          "consortium_share_ratio": "公告未提及联合体，不适用",
+          "announcement_date": null,
+          "notification_date": "公告明确尚未收到中标通知书，未披露通知日期",
+          "duration_raw": "公告未披露项目工期或合同期限",
+          "project_identifier": null,
+          "conditions_raw": null
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_8",
+              "p1_line_9",
+              "p1_line_22",
+              "p1_line_23"
+            ],
+            "quotes": [
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "变电项目第五次变电设备（含电缆）招标采购）推荐的中标候选人公示”，许继",
+              "根据国家电网有限公司 2024 年第七十二批采购（输变电项目第五次变电设",
+              "备（含电缆）招标采购）（招标编号：0711-24OTL11111046）推荐的中标候选人"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "project_name": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p2_line_1",
+              "p2_line_2",
+              "p2_line_3",
+              "p1_line_8",
+              "p1_line_22"
+            ],
+            "quotes": [
+              "消弧线圈（分标编号：SG2409-1013-11001 包 1）金额约 1,544.50 万元。公司",
+              "子公司许继德理施尔电气有限公司预计中标该项目开关柜（分标编号：",
+              "SG2409-1016-11001 包 13、包 62）金额约 1,956.77 万元。",
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "根据国家电网有限公司 2024 年第七十二批采购（输变电项目第五次变电设"
+            ],
+            "table_location": "正文 / 正文 / 正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "tenderer": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_6",
+              "p1_line_8"
+            ],
+            "quotes": [
+              "近日，国家电网有限公司电子商务平台（https://ecp.sgcc.com.cn）发布",
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "winning_entity": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_1",
+              "p2_line_2",
+              "p2_line_3"
+            ],
+            "quotes": [
+              "消弧线圈（分标编号：SG2409-1013-11001 包 1）金额约 1,544.50 万元。公司",
+              "子公司许继德理施尔电气有限公司预计中标该项目开关柜（分标编号：",
+              "SG2409-1016-11001 包 13、包 62）金额约 1,956.77 万元。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "event_status": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_8",
+              "p2_line_8"
+            ],
+            "quotes": [
+              "购）推荐的中标候选人公示”“国家电网有限公司 2024 年第七十二批采购（输",
+              "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公"
+            ],
+            "table_location": "p1:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_1",
+              "p2_line_2",
+              "p2_line_3"
+            ],
+            "quotes": [
+              "消弧线圈（分标编号：SG2409-1013-11001 包 1）金额约 1,544.50 万元。公司",
+              "子公司许继德理施尔电气有限公司预计中标该项目开关柜（分标编号：",
+              "SG2409-1016-11001 包 13、包 62）金额约 1,956.77 万元。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "currency": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_25",
+              "p1_line_26",
+              "p1_line_27",
+              "p2_line_1",
+              "p2_line_3"
+            ],
+            "quotes": [
+              "SG2409-1101-11001 包 3、包 5、包 14、包 24）金额约 7,851.74 万元，开关柜",
+              "（分标编号：SG2409-1016-11001 包 1、包 17、包 24、包 25）金额约 4,143.23",
+              "万元，电抗器（分标编号：SG2409-1012-11001 包 14）金额约 1,703.70 万元，",
+              "消弧线圈（分标编号：SG2409-1013-11001 包 1）金额约 1,544.50 万元。公司",
+              "SG2409-1016-11001 包 13、包 62）金额约 1,956.77 万元。"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount_scope": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_1",
+              "p2_line_2",
+              "p2_line_3"
+            ],
+            "quotes": [
+              "消弧线圈（分标编号：SG2409-1013-11001 包 1）金额约 1,544.50 万元。公司",
+              "子公司许继德理施尔电气有限公司预计中标该项目开关柜（分标编号：",
+              "SG2409-1016-11001 包 13、包 62）金额约 1,956.77 万元。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "amount_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_1",
+              "p2_line_2",
+              "p2_line_3"
+            ],
+            "quotes": [
+              "消弧线圈（分标编号：SG2409-1013-11001 包 1）金额约 1,544.50 万元。公司",
+              "子公司许继德理施尔电气有限公司预计中标该项目开关柜（分标编号：",
+              "SG2409-1016-11001 包 13、包 62）金额约 1,956.77 万元。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "company_amount": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_1",
+              "p2_line_2",
+              "p2_line_3"
+            ],
+            "quotes": [
+              "消弧线圈（分标编号：SG2409-1013-11001 包 1）金额约 1,544.50 万元。公司",
+              "子公司许继德理施尔电气有限公司预计中标该项目开关柜（分标编号：",
+              "SG2409-1016-11001 包 13、包 62）金额约 1,956.77 万元。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "company_amount_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_1",
+              "p2_line_2",
+              "p2_line_3"
+            ],
+            "quotes": [
+              "消弧线圈（分标编号：SG2409-1013-11001 包 1）金额约 1,544.50 万元。公司",
+              "子公司许继德理施尔电气有限公司预计中标该项目开关柜（分标编号：",
+              "SG2409-1016-11001 包 13、包 62）金额约 1,956.77 万元。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "consortium_members": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "consortium_share_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "announcement_date": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_13"
+            ],
+            "quotes": [
+              "2024 年 11 月 2 日"
+            ],
+            "table_location": "p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "notification_date": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "duration_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "project_identifier": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_23"
+            ],
+            "quotes": [
+              "备（含电缆）招标采购）（招标编号：0711-24OTL11111046）推荐的中标候选人"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "conditions_raw": {
+            "page": [
+              2
+            ],
+            "block_ids": [
+              "p2_line_8",
+              "p2_line_9",
+              "p2_line_10"
+            ],
+            "quotes": [
+              "目前，上述项目尚处于中标候选人公示阶段，公司尚未收到国家电网有限公",
+              "司及其相关代理机构发出的中标通知书，是否收到公示中相关中标项目的中标通",
+              "知书存在不确定性。敬请广大投资者谨慎决策，注意投资风险。"
+            ],
+            "table_location": "p2:t正文:r:c / p2:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          }
+        }
+      }
+    ]
+  },
+  "source_trace": [
+    {
+      "record_id": "source-product-p1_line_15",
+      "transaction_anchor": "p1_line_15",
+      "origin": "source_product_amount_clause_not_raw_model"
+    },
+    {
+      "record_id": "source-product-p1_line_16",
+      "transaction_anchor": "p1_line_16",
+      "origin": "source_product_amount_clause_not_raw_model"
+    },
+    {
+      "record_id": "source-product-p1_line_17",
+      "transaction_anchor": "p1_line_17",
+      "origin": "source_product_amount_clause_not_raw_model"
+    },
+    {
+      "record_id": "source-product-p1_line_19",
+      "transaction_anchor": "p1_line_19",
+      "origin": "source_product_amount_clause_not_raw_model"
+    },
+    {
+      "record_id": "source-product-p1_line_21",
+      "transaction_anchor": "p1_line_21",
+      "origin": "source_product_amount_clause_not_raw_model"
+    },
+    {
+      "record_id": "source-product-p1_line_25",
+      "transaction_anchor": "p1_line_25",
+      "origin": "source_product_amount_clause_not_raw_model"
+    },
+    {
+      "record_id": "source-product-p1_line_26",
+      "transaction_anchor": "p1_line_26",
+      "origin": "source_product_amount_clause_not_raw_model"
+    },
+    {
+      "record_id": "source-product-p1_line_27",
+      "transaction_anchor": "p1_line_27",
+      "origin": "source_product_amount_clause_not_raw_model"
+    },
+    {
+      "record_id": "source-product-p2_line_1",
+      "transaction_anchor": "p2_line_1",
+      "origin": "source_product_amount_clause_not_raw_model"
+    },
+    {
+      "record_id": "source-product-p2_line_3",
+      "transaction_anchor": "p2_line_3",
+      "origin": "source_product_amount_clause_not_raw_model"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "review_flags": [],
+    "business_exceptions": [],
+    "business_quality_accepted": false,
+    "business_issues_v1424": [],
+    "source_proofs_v1424": [],
+    "issues": [],
+    "error_counts": {
+      "format": 0,
+      "evidence": 0,
+      "business": 0
+    }
+  },
+  "valid": true,
+  "errors": [],
+  "source_changes": [
+    {
+      "field": "events",
+      "before": 2,
+      "after": 10,
+      "reason": "原模型按采购总项目聚合并自行求和，改为源文件逐条产品/标包组直接金额；禁止复制合计13.38亿"
+    }
+  ],
+  "same_value_reference_changes": [],
+  "additional_disclosures": {
+    "product_rows": [
+      {
+        "record_id": "source-product-p1_line_15",
+        "lots_raw": "SG2482-1024-12201包3",
+        "amount_rule": "原文一条独立金额条款对应一条产品/标包组；多个包只给合计金额时不拆分均分",
+        "numeric_value": 1085718700.0,
+        "source_ids": [
+          "p1_line_14",
+          "p1_line_15",
+          "p1_line_16"
+        ]
+      },
+      {
+        "record_id": "source-product-p1_line_16",
+        "lots_raw": "SG2482-1004-12201包1、包3",
+        "amount_rule": "原文一条独立金额条款对应一条产品/标包组；多个包只给合计金额时不拆分均分",
+        "numeric_value": 57625500.0,
+        "source_ids": [
+          "p1_line_16",
+          "p1_line_17"
+        ]
+      },
+      {
+        "record_id": "source-product-p1_line_17",
+        "lots_raw": "SG2482-1101-12206包3",
+        "amount_rule": "原文一条独立金额条款对应一条产品/标包组；多个包只给合计金额时不拆分均分",
+        "numeric_value": 7834100.0,
+        "source_ids": [
+          "p1_line_17",
+          "p1_line_18"
+        ]
+      },
+      {
+        "record_id": "source-product-p1_line_19",
+        "lots_raw": "SG2482-1101-12206包6",
+        "amount_rule": "原文一条独立金额条款对应一条产品/标包组；多个包只给合计金额时不拆分均分",
+        "numeric_value": 10661500.0,
+        "source_ids": [
+          "p1_line_18",
+          "p1_line_19"
+        ]
+      },
+      {
+        "record_id": "source-product-p1_line_21",
+        "lots_raw": "SG2482-1016-12101包1",
+        "amount_rule": "原文一条独立金额条款对应一条产品/标包组；多个包只给合计金额时不拆分均分",
+        "numeric_value": 3786600.0,
+        "source_ids": [
+          "p1_line_19",
+          "p1_line_20",
+          "p1_line_21"
+        ]
+      },
+      {
+        "record_id": "source-product-p1_line_25",
+        "lots_raw": "SG2409-1101-11001包3、包5、包14、包24",
+        "amount_rule": "原文一条独立金额条款对应一条产品/标包组；多个包只给合计金额时不拆分均分",
+        "numeric_value": 78517400.0,
+        "source_ids": [
+          "p1_line_24",
+          "p1_line_25"
+        ]
+      },
+      {
+        "record_id": "source-product-p1_line_26",
+        "lots_raw": "SG2409-1016-11001包1、包17、包24、包25",
+        "amount_rule": "原文一条独立金额条款对应一条产品/标包组；多个包只给合计金额时不拆分均分",
+        "numeric_value": 41432300.0,
+        "source_ids": [
+          "p1_line_25",
+          "p1_line_26",
+          "p1_line_27"
+        ]
+      },
+      {
+        "record_id": "source-product-p1_line_27",
+        "lots_raw": "SG2409-1012-11001包14",
+        "amount_rule": "原文一条独立金额条款对应一条产品/标包组；多个包只给合计金额时不拆分均分",
+        "numeric_value": 17037000.0,
+        "source_ids": [
+          "p1_line_27"
+        ]
+      },
+      {
+        "record_id": "source-product-p2_line_1",
+        "lots_raw": "SG2409-1013-11001包1",
+        "amount_rule": "原文一条独立金额条款对应一条产品/标包组；多个包只给合计金额时不拆分均分",
+        "numeric_value": 15445000.0,
+        "source_ids": [
+          "p2_line_1"
+        ]
+      },
+      {
+        "record_id": "source-product-p2_line_3",
+        "lots_raw": "SG2409-1016-11001包13、包62",
+        "amount_rule": "原文一条独立金额条款对应一条产品/标包组；多个包只给合计金额时不拆分均分",
+        "numeric_value": 19567700.0,
+        "source_ids": [
+          "p2_line_1",
+          "p2_line_2",
+          "p2_line_3"
+        ]
+      }
+    ]
+  },
+  "unresolved": [],
+  "old_final_sha256": "0455c9059f55b8cc7671699e65b8e2442e1dc4a9b5faddd1eaeda0dfde54cf2b",
+  "human_review": false,
+  "independent_accuracy": false,
+  "origin": "AI原页检查与通用源规则修订；不是新模型原始输出",
+  "coverage_findings": [],
+  "field_reviews": [],
+  "failed_parts": [],
+  "scope_reviews": []
+}

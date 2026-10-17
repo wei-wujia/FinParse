@@ -1,0 +1,54 @@
+{
+  "version": "1.4.27",
+  "time": "2026-10-05T16:34:00.470548+00:00",
+  "payload": null,
+  "valid": false,
+  "errors": [
+    "无法解析输出，不是零事件"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      "'目标' is not one of ['目标公告', '相关但非目标公告', '待复核']"
+    ],
+    "issues": [
+      {
+        "category": "format",
+        "code": "canonical_schema",
+        "message": "'目标' is not one of ['目标公告', '相关但非目标公告', '待复核']"
+      }
+    ],
+    "review_flags": [],
+    "business_quality_accepted": false
+  },
+  "field_reviews": [],
+  "field_status_counts": {},
+  "coverage_findings": [],
+  "scope_reviews": [
+    "supported"
+  ],
+  "review_protocol_repairs": [
+    {
+      "part": 1,
+      "raw_error": "未逐字段完整核验或重复/多余字段",
+      "changes": [
+        {
+          "method": "一次真实模型协议修复",
+          "original_failed_response_sha256": "8dd480e4837b96b90a1d8b41dba56b0470279494afdc77c4fc6f88aab61eaa9e",
+          "repair_response_sha256": "999c70875fdb1326c7a6bc3ef787d1ed111d840bd23be31c47eddf3f0d8d9c02"
+        }
+      ]
+    }
+  ],
+  "patches": [],
+  "unresolved": [
+    {
+      "unexpandable_candidate": "事件和字段数量未确定，不能将0项比较当作核验通过"
+    }
+  ],
+  "failed_parts": [],
+  "source_trace": [],
+  "human_review": false,
+  "independent_accuracy": false,
+  "conclusion": "核验0/0字段；修订0项；未解决1项；请求失败0块。核验主要依据原文/OCR区块，并非逐页图像穷尽确认。"
+}

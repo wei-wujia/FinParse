@@ -1,0 +1,1358 @@
+{
+  "version": "1.4.27",
+  "time": "2026-10-05T16:33:48.256911+00:00",
+  "payload": {
+    "scope_label": "目标公告",
+    "scope_reason": "分块源锚点合并；范围及跨块字段关联仍需业务复核",
+    "events": [
+      {
+        "event_type": "正式中标",
+        "project_name": "新建居住、商业、小学、公园绿地项目（A-2、B-2 地块）（二期）工程总承包（EPC）",
+        "tenderer": "武汉华川房地产开发有限公司",
+        "winning_entity": "建泰建设有限公司（联合体牵头人）、上海天华建筑设计有限公司（联合体成员）",
+        "event_status": "已签约",
+        "amount": 710038642.75,
+        "currency": "CNY",
+        "amount_scope": "项目总额",
+        "amount_raw": "71,003.86 万元人民币",
+        "company_amount": null,
+        "company_amount_raw": null,
+        "consortium_members": "建泰建设有限公司（联合体牵头人）、上海天华建筑设计有限公司（联合体成员）",
+        "consortium_share_ratio": null,
+        "announcement_date": "2026-06-30",
+        "notification_date": null,
+        "duration_raw": "总工期为900个日历天",
+        "project_identifier": null,
+        "conditions_raw": null,
+        "record_id": "part1-bid_001",
+        "null_reasons": {
+          "event_type": null,
+          "project_name": null,
+          "tenderer": null,
+          "winning_entity": null,
+          "event_status": null,
+          "amount": null,
+          "currency": null,
+          "amount_scope": null,
+          "amount_raw": null,
+          "company_amount": "公告未披露建泰建设单独份额，仅披露联合体总金额及上海天华设计部分金额，无法确定公司份额。",
+          "company_amount_raw": "公告未披露建泰建设单独份额，仅披露联合体总金额及上海天华设计部分金额，无法确定公司份额。",
+          "consortium_members": null,
+          "consortium_share_ratio": "公告未披露联合体成员之间的份额比例，仅披露设计部分金额，无法计算比例。",
+          "announcement_date": null,
+          "notification_date": "公告仅提及“近日收到中标通知书”，未披露具体日期。",
+          "duration_raw": null,
+          "project_identifier": "公告未披露项目编号或招标编号。",
+          "conditions_raw": "公告未披露合同生效条件以外的特殊条件，仅说明合同经双方签字或盖章后成立并生效。"
+        },
+        "evidence": {
+          "event_type": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_11",
+              "p1_line_12",
+              "p1_line_13"
+            ],
+            "quotes": [
+              "产开发有限公司（以下简称“武汉华川”）发来的《工程总承包中标通知书》，",
+              "确定建泰建设、上海天华为武汉华川新建居住、商业、小学、公园绿地项目（A-2、",
+              "B-2 地块）（二期）工程总承包（EPC）（以下简称 “本项目”）中标单位，"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "project_name": {
+            "page": [
+              1,
+              3
+            ],
+            "block_ids": [
+              "p1_line_12",
+              "p1_line_13",
+              "p3_line_17",
+              "p3_line_18"
+            ],
+            "quotes": [
+              "确定建泰建设、上海天华为武汉华川新建居住、商业、小学、公园绿地项目（A-2、",
+              "B-2 地块）（二期）工程总承包（EPC）（以下简称 “本项目”）中标单位，",
+              "1、工程名称：新建居住、商业、小学、公园绿地项目 (A-2 、B-2 地块)",
+              "（二期）工程总承包（EPC）"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p3:t正文:r:c / p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "tenderer": {
+            "page": [
+              1,
+              2
+            ],
+            "block_ids": [
+              "p1_line_10",
+              "p1_line_11",
+              "p2_line_4"
+            ],
+            "quotes": [
+              "司（联合体成员，以下简称“上海天华”），于近日收到招标人武汉华川房地",
+              "产开发有限公司（以下简称“武汉华川”）发来的《工程总承包中标通知书》，",
+              "名称：武汉华川房地产开发有限公司"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p2:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "winning_entity": {
+            "page": [
+              1,
+              3
+            ],
+            "block_ids": [
+              "p1_line_8",
+              "p1_line_9",
+              "p1_line_12",
+              "p1_line_13",
+              "p3_line_15",
+              "p3_line_16"
+            ],
+            "quotes": [
+              "维业建设集团股份有限公司（以下简称“公司”）全资子公司建泰建设有",
+              "限公司（联合体牵头人，以下简称“建泰建设”）与上海天华建筑设计有限公",
+              "确定建泰建设、上海天华为武汉华川新建居住、商业、小学、公园绿地项目（A-2、",
+              "B-2 地块）（二期）工程总承包（EPC）（以下简称 “本项目”）中标单位，",
+              "总承包方：建泰建设有限公司（联合体牵头人)、上海天华建筑设计有限公",
+              "司（联合体成员)"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p1:t正文:r:c / p3:t正文:r:c / p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "event_status": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_14",
+              "p1_line_15",
+              "p1_line_16"
+            ],
+            "quotes": [
+              "中标金额约为 71,003.86 万元人民币，其中联合体上海天华设计部分的金额约",
+              "为 1,889.97 万元。依据上述中标结果，建泰建设、上海天华与武汉华川共同签",
+              "署了工程合同。"
+            ],
+            "table_location": "正文 / 正文 / 正文",
+            "status": "原文候选"
+          },
+          "amount": {
+            "page": [
+              1,
+              4
+            ],
+            "block_ids": [
+              "p4_line_1",
+              "p4_line_2",
+              "p1_line_14"
+            ],
+            "quotes": [
+              "5、合同含税含暂估价暂定总价：人民币（大写) 柒亿壹仟零叁万捌仟陆佰",
+              "肆拾贰元柒角伍分（¥ 710,038,642.75元）。其中，设计费（含税）：人民币",
+              "中标金额约为 71,003.86 万元人民币，其中联合体上海天华设计部分的金额约"
+            ],
+            "table_location": "p4:t正文:r:c / p4:t正文:r:c / p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "currency": {
+            "page": [
+              1,
+              4
+            ],
+            "block_ids": [
+              "p1_line_14",
+              "p4_line_1",
+              "p4_line_2"
+            ],
+            "quotes": [
+              "中标金额约为 71,003.86 万元人民币，其中联合体上海天华设计部分的金额约",
+              "5、合同含税含暂估价暂定总价：人民币（大写) 柒亿壹仟零叁万捌仟陆佰",
+              "肆拾贰元柒角伍分（¥ 710,038,642.75元）。其中，设计费（含税）：人民币"
+            ],
+            "table_location": "p1:t正文:r:c / p4:t正文:r:c / p4:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount_scope": {
+            "page": [
+              1,
+              4
+            ],
+            "block_ids": [
+              "p1_line_14",
+              "p4_line_1",
+              "p4_line_2"
+            ],
+            "quotes": [
+              "中标金额约为 71,003.86 万元人民币，其中联合体上海天华设计部分的金额约",
+              "5、合同含税含暂估价暂定总价：人民币（大写) 柒亿壹仟零叁万捌仟陆佰",
+              "肆拾贰元柒角伍分（¥ 710,038,642.75元）。其中，设计费（含税）：人民币"
+            ],
+            "table_location": "p1:t正文:r:c / p4:t正文:r:c / p4:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "amount_raw": {
+            "page": [
+              1
+            ],
+            "block_ids": [
+              "p1_line_14"
+            ],
+            "quotes": [
+              "中标金额约为 71,003.86 万元人民币，其中联合体上海天华设计部分的金额约"
+            ],
+            "table_location": "p1:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "company_amount": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "company_amount_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "consortium_members": {
+            "page": [
+              1,
+              3
+            ],
+            "block_ids": [
+              "p1_line_8",
+              "p1_line_9",
+              "p3_line_15",
+              "p3_line_16"
+            ],
+            "quotes": [
+              "维业建设集团股份有限公司（以下简称“公司”）全资子公司建泰建设有",
+              "限公司（联合体牵头人，以下简称“建泰建设”）与上海天华建筑设计有限公",
+              "总承包方：建泰建设有限公司（联合体牵头人)、上海天华建筑设计有限公",
+              "司（联合体成员)"
+            ],
+            "table_location": "p1:t正文:r:c / p1:t正文:r:c / p3:t正文:r:c / p3:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "consortium_share_ratio": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "announcement_date": {
+            "page": [
+              4
+            ],
+            "block_ids": [
+              "p4_line_24"
+            ],
+            "quotes": [
+              "二○二六年六月三十日"
+            ],
+            "table_location": "p4:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "notification_date": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "duration_raw": {
+            "page": [
+              4
+            ],
+            "block_ids": [
+              "p4_line_4"
+            ],
+            "quotes": [
+              "6、工期：总工期为900个日历天"
+            ],
+            "table_location": "p4:t正文:r:c",
+            "status": "模型选择引用/程序原文复制"
+          },
+          "project_identifier": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          },
+          "conditions_raw": {
+            "page": [],
+            "block_ids": [],
+            "quotes": [],
+            "table_location": "",
+            "status": "缺失"
+          }
+        }
+      }
+    ]
+  },
+  "valid": true,
+  "errors": [],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "review_flags": [],
+    "business_exceptions": [],
+    "business_quality_accepted": false,
+    "business_issues_v1424": [],
+    "source_proofs_v1424": [],
+    "issues": [],
+    "error_counts": {
+      "format": 0,
+      "evidence": 0,
+      "business": 0
+    }
+  },
+  "field_reviews": [
+    {
+      "record_id": "part1-bid_001",
+      "field": "event_type",
+      "status": "supported",
+      "reason": "公告标题及正文明确为“中标及签订工程总承包合同”，事件类型为正式中标。",
+      "source_refs": [
+        "B0003",
+        "B0011",
+        "B0012",
+        "B0013"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_3",
+          "page": 1,
+          "bbox": [
+            99.48,
+            145.21400000000006,
+            495.84,
+            163.21400000000006
+          ],
+          "quote": "关于全资子公司联合体中标及签订工程总承包合同"
+        },
+        {
+          "block_id": "p1_line_11",
+          "page": 1,
+          "bbox": [
+            90.72,
+            387.458,
+            510.6,
+            399.458
+          ],
+          "quote": "产开发有限公司（以下简称“武汉华川”）发来的《工程总承包中标通知书》，"
+        },
+        {
+          "block_id": "p1_line_12",
+          "page": 1,
+          "bbox": [
+            90.72,
+            410.858,
+            510.6,
+            422.858
+          ],
+          "quote": "确定建泰建设、上海天华为武汉华川新建居住、商业、小学、公园绿地项目（A-2、"
+        },
+        {
+          "block_id": "p1_line_13",
+          "page": 1,
+          "bbox": [
+            90.72,
+            434.258,
+            504.6,
+            446.258
+          ],
+          "quote": "B-2 地块）（二期）工程总承包（EPC）（以下简称 “本项目”）中标单位，"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_001",
+      "field": "project_name",
+      "status": "supported",
+      "reason": "公告明确项目名称为“新建居住、商业、小学、公园绿地项目（A-2、B-2 地块）（二期）工程总承包（EPC）”。",
+      "source_refs": [
+        "B0012",
+        "B0013",
+        "B0073",
+        "B0074"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_12",
+          "page": 1,
+          "bbox": [
+            90.72,
+            410.858,
+            510.6,
+            422.858
+          ],
+          "quote": "确定建泰建设、上海天华为武汉华川新建居住、商业、小学、公园绿地项目（A-2、"
+        },
+        {
+          "block_id": "p1_line_13",
+          "page": 1,
+          "bbox": [
+            90.72,
+            434.258,
+            504.6,
+            446.258
+          ],
+          "quote": "B-2 地块）（二期）工程总承包（EPC）（以下简称 “本项目”）中标单位，"
+        },
+        {
+          "block_id": "p3_line_17",
+          "page": 3,
+          "bbox": [
+            114.72,
+            451.058,
+            504.6,
+            463.058
+          ],
+          "quote": "1、工程名称：新建居住、商业、小学、公园绿地项目 (A-2 、B-2 地块)"
+        },
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            90.72,
+            474.458,
+            240.72,
+            486.458
+          ],
+          "quote": "（二期）工程总承包（EPC）"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_001",
+      "field": "tenderer",
+      "status": "supported",
+      "reason": "公告明确招标人为武汉华川房地产开发有限公司。",
+      "source_refs": [
+        "B0010",
+        "B0011",
+        "B0030"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_10",
+          "page": 1,
+          "bbox": [
+            90.72,
+            364.058,
+            504.47534999999993,
+            376.058
+          ],
+          "quote": "司（联合体成员，以下简称“上海天华”），于近日收到招标人武汉华川房地"
+        },
+        {
+          "block_id": "p1_line_11",
+          "page": 1,
+          "bbox": [
+            90.72,
+            387.458,
+            510.6,
+            399.458
+          ],
+          "quote": "产开发有限公司（以下简称“武汉华川”）发来的《工程总承包中标通知书》，"
+        },
+        {
+          "block_id": "p2_line_4",
+          "page": 2,
+          "bbox": [
+            111.72,
+            146.85799999999995,
+            303.72,
+            158.85799999999995
+          ],
+          "quote": "名称：武汉华川房地产开发有限公司"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_001",
+      "field": "winning_entity",
+      "status": "supported",
+      "reason": "公告明确中标单位为建泰建设有限公司（联合体牵头人）和上海天华建筑设计有限公司（联合体成员）。",
+      "source_refs": [
+        "B0008",
+        "B0009",
+        "B0012",
+        "B0013",
+        "B0071",
+        "B0072"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_8",
+          "page": 1,
+          "bbox": [
+            114.72,
+            317.2579999999999,
+            504.47745,
+            329.2579999999999
+          ],
+          "quote": "维业建设集团股份有限公司（以下简称“公司”）全资子公司建泰建设有"
+        },
+        {
+          "block_id": "p1_line_9",
+          "page": 1,
+          "bbox": [
+            90.72,
+            340.658,
+            504.597,
+            352.658
+          ],
+          "quote": "限公司（联合体牵头人，以下简称“建泰建设”）与上海天华建筑设计有限公"
+        },
+        {
+          "block_id": "p1_line_12",
+          "page": 1,
+          "bbox": [
+            90.72,
+            410.858,
+            510.6,
+            422.858
+          ],
+          "quote": "确定建泰建设、上海天华为武汉华川新建居住、商业、小学、公园绿地项目（A-2、"
+        },
+        {
+          "block_id": "p1_line_13",
+          "page": 1,
+          "bbox": [
+            90.72,
+            434.258,
+            504.6,
+            446.258
+          ],
+          "quote": "B-2 地块）（二期）工程总承包（EPC）（以下简称 “本项目”）中标单位，"
+        },
+        {
+          "block_id": "p3_line_15",
+          "page": 3,
+          "bbox": [
+            114.72,
+            404.258,
+            504.6,
+            416.258
+          ],
+          "quote": "总承包方：建泰建设有限公司（联合体牵头人)、上海天华建筑设计有限公"
+        },
+        {
+          "block_id": "p3_line_16",
+          "page": 3,
+          "bbox": [
+            90.72,
+            427.658,
+            180.72,
+            439.658
+          ],
+          "quote": "司（联合体成员)"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_001",
+      "field": "event_status",
+      "status": "supported",
+      "reason": "公告明确收到中标通知书并已签署合同，状态为已中标。",
+      "source_refs": [
+        "B0011",
+        "B0012",
+        "B0013",
+        "B0015",
+        "B0016"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_11",
+          "page": 1,
+          "bbox": [
+            90.72,
+            387.458,
+            510.6,
+            399.458
+          ],
+          "quote": "产开发有限公司（以下简称“武汉华川”）发来的《工程总承包中标通知书》，"
+        },
+        {
+          "block_id": "p1_line_12",
+          "page": 1,
+          "bbox": [
+            90.72,
+            410.858,
+            510.6,
+            422.858
+          ],
+          "quote": "确定建泰建设、上海天华为武汉华川新建居住、商业、小学、公园绿地项目（A-2、"
+        },
+        {
+          "block_id": "p1_line_13",
+          "page": 1,
+          "bbox": [
+            90.72,
+            434.258,
+            504.6,
+            446.258
+          ],
+          "quote": "B-2 地块）（二期）工程总承包（EPC）（以下简称 “本项目”）中标单位，"
+        },
+        {
+          "block_id": "p1_line_15",
+          "page": 1,
+          "bbox": [
+            90.72,
+            481.058,
+            504.6,
+            493.058
+          ],
+          "quote": "为 1,889.97 万元。依据上述中标结果，建泰建设、上海天华与武汉华川共同签"
+        },
+        {
+          "block_id": "p1_line_16",
+          "page": 1,
+          "bbox": [
+            90.72,
+            504.458,
+            174.72,
+            516.4580000000001
+          ],
+          "quote": "署了工程合同。"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_001",
+      "field": "amount",
+      "status": "supported",
+      "reason": "公告明确合同含税含暂估价暂定总价为710,038,642.75元。",
+      "source_refs": [
+        "B0087",
+        "B0088"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p4_line_1",
+          "page": 4,
+          "bbox": [
+            114.72,
+            76.6579999999999,
+            504.6,
+            88.6579999999999
+          ],
+          "quote": "5、合同含税含暂估价暂定总价：人民币（大写) 柒亿壹仟零叁万捌仟陆佰"
+        },
+        {
+          "block_id": "p4_line_2",
+          "page": 4,
+          "bbox": [
+            90.72,
+            100.05799999999999,
+            504.5966999999999,
+            112.05799999999999
+          ],
+          "quote": "肆拾贰元柒角伍分（¥ 710,038,642.75元）。其中，设计费（含税）：人民币"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_001",
+      "field": "currency",
+      "status": "supported",
+      "reason": "公告金额单位为人民币元。",
+      "source_refs": [
+        "B0014",
+        "B0087",
+        "B0088"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_14",
+          "page": 1,
+          "bbox": [
+            90.72,
+            457.658,
+            504.59734999999995,
+            469.658
+          ],
+          "quote": "中标金额约为 71,003.86 万元人民币，其中联合体上海天华设计部分的金额约"
+        },
+        {
+          "block_id": "p4_line_1",
+          "page": 4,
+          "bbox": [
+            114.72,
+            76.6579999999999,
+            504.6,
+            88.6579999999999
+          ],
+          "quote": "5、合同含税含暂估价暂定总价：人民币（大写) 柒亿壹仟零叁万捌仟陆佰"
+        },
+        {
+          "block_id": "p4_line_2",
+          "page": 4,
+          "bbox": [
+            90.72,
+            100.05799999999999,
+            504.5966999999999,
+            112.05799999999999
+          ],
+          "quote": "肆拾贰元柒角伍分（¥ 710,038,642.75元）。其中，设计费（含税）：人民币"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_001",
+      "field": "amount_scope",
+      "status": "supported",
+      "reason": "公告明确为联合体总金额，且合同总价包含设计费。",
+      "source_refs": [
+        "B0014",
+        "B0087",
+        "B0088"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_14",
+          "page": 1,
+          "bbox": [
+            90.72,
+            457.658,
+            504.59734999999995,
+            469.658
+          ],
+          "quote": "中标金额约为 71,003.86 万元人民币，其中联合体上海天华设计部分的金额约"
+        },
+        {
+          "block_id": "p4_line_1",
+          "page": 4,
+          "bbox": [
+            114.72,
+            76.6579999999999,
+            504.6,
+            88.6579999999999
+          ],
+          "quote": "5、合同含税含暂估价暂定总价：人民币（大写) 柒亿壹仟零叁万捌仟陆佰"
+        },
+        {
+          "block_id": "p4_line_2",
+          "page": 4,
+          "bbox": [
+            90.72,
+            100.05799999999999,
+            504.5966999999999,
+            112.05799999999999
+          ],
+          "quote": "肆拾贰元柒角伍分（¥ 710,038,642.75元）。其中，设计费（含税）：人民币"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_001",
+      "field": "amount_raw",
+      "status": "supported",
+      "reason": "公告原文为“中标金额约为 71,003.86 万元人民币”。",
+      "source_refs": [
+        "B0014"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_14",
+          "page": 1,
+          "bbox": [
+            90.72,
+            457.658,
+            504.59734999999995,
+            469.658
+          ],
+          "quote": "中标金额约为 71,003.86 万元人民币，其中联合体上海天华设计部分的金额约"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_001",
+      "field": "company_amount",
+      "status": "null_supported",
+      "reason": "公告未披露建泰建设单独份额，仅披露联合体总金额及上海天华设计部分金额，无法确定公司份额。",
+      "source_refs": [
+        "B0014",
+        "B0087",
+        "B0088",
+        "B0089"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_14",
+          "page": 1,
+          "bbox": [
+            90.72,
+            457.658,
+            504.59734999999995,
+            469.658
+          ],
+          "quote": "中标金额约为 71,003.86 万元人民币，其中联合体上海天华设计部分的金额约"
+        },
+        {
+          "block_id": "p4_line_1",
+          "page": 4,
+          "bbox": [
+            114.72,
+            76.6579999999999,
+            504.6,
+            88.6579999999999
+          ],
+          "quote": "5、合同含税含暂估价暂定总价：人民币（大写) 柒亿壹仟零叁万捌仟陆佰"
+        },
+        {
+          "block_id": "p4_line_2",
+          "page": 4,
+          "bbox": [
+            90.72,
+            100.05799999999999,
+            504.5966999999999,
+            112.05799999999999
+          ],
+          "quote": "肆拾贰元柒角伍分（¥ 710,038,642.75元）。其中，设计费（含税）：人民币"
+        },
+        {
+          "block_id": "p4_line_3",
+          "page": 4,
+          "bbox": [
+            90.72,
+            123.45799999999997,
+            516.6,
+            135.45799999999997
+          ],
+          "quote": "（大写) 壹仟捌佰捌拾玖万玖仟柒佰贰拾陆元玖角肆分 （¥ 18,899,726.94元）。"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_001",
+      "field": "company_amount_raw",
+      "status": "null_supported",
+      "reason": "公告未披露建泰建设单独份额，仅披露联合体总金额及上海天华设计部分金额，无法确定公司份额。",
+      "source_refs": [
+        "B0014",
+        "B0087",
+        "B0088",
+        "B0089"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_14",
+          "page": 1,
+          "bbox": [
+            90.72,
+            457.658,
+            504.59734999999995,
+            469.658
+          ],
+          "quote": "中标金额约为 71,003.86 万元人民币，其中联合体上海天华设计部分的金额约"
+        },
+        {
+          "block_id": "p4_line_1",
+          "page": 4,
+          "bbox": [
+            114.72,
+            76.6579999999999,
+            504.6,
+            88.6579999999999
+          ],
+          "quote": "5、合同含税含暂估价暂定总价：人民币（大写) 柒亿壹仟零叁万捌仟陆佰"
+        },
+        {
+          "block_id": "p4_line_2",
+          "page": 4,
+          "bbox": [
+            90.72,
+            100.05799999999999,
+            504.5966999999999,
+            112.05799999999999
+          ],
+          "quote": "肆拾贰元柒角伍分（¥ 710,038,642.75元）。其中，设计费（含税）：人民币"
+        },
+        {
+          "block_id": "p4_line_3",
+          "page": 4,
+          "bbox": [
+            90.72,
+            123.45799999999997,
+            516.6,
+            135.45799999999997
+          ],
+          "quote": "（大写) 壹仟捌佰捌拾玖万玖仟柒佰贰拾陆元玖角肆分 （¥ 18,899,726.94元）。"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_001",
+      "field": "consortium_members",
+      "status": "supported",
+      "reason": "公告明确联合体成员为建泰建设有限公司（联合体牵头人）和上海天华建筑设计有限公司（联合体成员）。",
+      "source_refs": [
+        "B0008",
+        "B0009",
+        "B0071",
+        "B0072"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_8",
+          "page": 1,
+          "bbox": [
+            114.72,
+            317.2579999999999,
+            504.47745,
+            329.2579999999999
+          ],
+          "quote": "维业建设集团股份有限公司（以下简称“公司”）全资子公司建泰建设有"
+        },
+        {
+          "block_id": "p1_line_9",
+          "page": 1,
+          "bbox": [
+            90.72,
+            340.658,
+            504.597,
+            352.658
+          ],
+          "quote": "限公司（联合体牵头人，以下简称“建泰建设”）与上海天华建筑设计有限公"
+        },
+        {
+          "block_id": "p3_line_15",
+          "page": 3,
+          "bbox": [
+            114.72,
+            404.258,
+            504.6,
+            416.258
+          ],
+          "quote": "总承包方：建泰建设有限公司（联合体牵头人)、上海天华建筑设计有限公"
+        },
+        {
+          "block_id": "p3_line_16",
+          "page": 3,
+          "bbox": [
+            90.72,
+            427.658,
+            180.72,
+            439.658
+          ],
+          "quote": "司（联合体成员)"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_001",
+      "field": "consortium_share_ratio",
+      "status": "null_supported",
+      "reason": "公告未披露联合体成员之间的份额比例，仅披露设计部分金额，无法计算比例。",
+      "source_refs": [
+        "B0014",
+        "B0089"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_14",
+          "page": 1,
+          "bbox": [
+            90.72,
+            457.658,
+            504.59734999999995,
+            469.658
+          ],
+          "quote": "中标金额约为 71,003.86 万元人民币，其中联合体上海天华设计部分的金额约"
+        },
+        {
+          "block_id": "p4_line_3",
+          "page": 4,
+          "bbox": [
+            90.72,
+            123.45799999999997,
+            516.6,
+            135.45799999999997
+          ],
+          "quote": "（大写) 壹仟捌佰捌拾玖万玖仟柒佰贰拾陆元玖角肆分 （¥ 18,899,726.94元）。"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_001",
+      "field": "announcement_date",
+      "status": "supported",
+      "reason": "公告落款日期为二○二六年六月三十日。",
+      "source_refs": [
+        "B0110"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p4_line_24",
+          "page": 4,
+          "bbox": [
+            371.159,
+            646.058,
+            491.159,
+            658.058
+          ],
+          "quote": "二○二六年六月三十日"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_001",
+      "field": "notification_date",
+      "status": "null_supported",
+      "reason": "公告仅提及“近日收到中标通知书”，未披露具体日期。",
+      "source_refs": [
+        "B0010",
+        "B0011"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_10",
+          "page": 1,
+          "bbox": [
+            90.72,
+            364.058,
+            504.47534999999993,
+            376.058
+          ],
+          "quote": "司（联合体成员，以下简称“上海天华”），于近日收到招标人武汉华川房地"
+        },
+        {
+          "block_id": "p1_line_11",
+          "page": 1,
+          "bbox": [
+            90.72,
+            387.458,
+            510.6,
+            399.458
+          ],
+          "quote": "产开发有限公司（以下简称“武汉华川”）发来的《工程总承包中标通知书》，"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_001",
+      "field": "duration_raw",
+      "status": "supported",
+      "reason": "公告明确总工期为900个日历天。",
+      "source_refs": [
+        "B0090"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p4_line_4",
+          "page": 4,
+          "bbox": [
+            114.72,
+            146.85799999999995,
+            282.72,
+            158.85799999999995
+          ],
+          "quote": "6、工期：总工期为900个日历天"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_001",
+      "field": "project_identifier",
+      "status": "null_supported",
+      "reason": "公告未披露项目编号或招标编号。",
+      "source_refs": [
+        "B0012",
+        "B0013",
+        "B0073",
+        "B0074"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p1_line_12",
+          "page": 1,
+          "bbox": [
+            90.72,
+            410.858,
+            510.6,
+            422.858
+          ],
+          "quote": "确定建泰建设、上海天华为武汉华川新建居住、商业、小学、公园绿地项目（A-2、"
+        },
+        {
+          "block_id": "p1_line_13",
+          "page": 1,
+          "bbox": [
+            90.72,
+            434.258,
+            504.6,
+            446.258
+          ],
+          "quote": "B-2 地块）（二期）工程总承包（EPC）（以下简称 “本项目”）中标单位，"
+        },
+        {
+          "block_id": "p3_line_17",
+          "page": 3,
+          "bbox": [
+            114.72,
+            451.058,
+            504.6,
+            463.058
+          ],
+          "quote": "1、工程名称：新建居住、商业、小学、公园绿地项目 (A-2 、B-2 地块)"
+        },
+        {
+          "block_id": "p3_line_18",
+          "page": 3,
+          "bbox": [
+            90.72,
+            474.458,
+            240.72,
+            486.458
+          ],
+          "quote": "（二期）工程总承包（EPC）"
+        }
+      ]
+    },
+    {
+      "record_id": "part1-bid_001",
+      "field": "conditions_raw",
+      "status": "null_supported",
+      "reason": "公告未披露合同生效条件以外的特殊条件，仅说明合同经双方签字或盖章后成立并生效。",
+      "source_refs": [
+        "B0091"
+      ],
+      "proposed_value": null,
+      "evidence": [
+        {
+          "block_id": "p4_line_5",
+          "page": 4,
+          "bbox": [
+            114.72,
+            170.25799999999992,
+            432.72,
+            182.25799999999992
+          ],
+          "quote": "7、本合同经双方签字或盖章后成立，并自盖章、签字生效。"
+        }
+      ]
+    }
+  ],
+  "field_status_counts": {
+    "supported": 12,
+    "null_supported": 6
+  },
+  "coverage_findings": [
+    {
+      "kind": "ambiguous_scope",
+      "reason": "公告同时涉及中标和合同签订，但事件类型已明确为正式中标，合同签订作为后续事项未单独列为事件。",
+      "source_refs": [
+        "B0003",
+        "B0015",
+        "B0016"
+      ],
+      "evidence": [
+        {
+          "block_id": "p1_line_3",
+          "page": 1,
+          "bbox": [
+            99.48,
+            145.21400000000006,
+            495.84,
+            163.21400000000006
+          ],
+          "quote": "关于全资子公司联合体中标及签订工程总承包合同"
+        },
+        {
+          "block_id": "p1_line_15",
+          "page": 1,
+          "bbox": [
+            90.72,
+            481.058,
+            504.6,
+            493.058
+          ],
+          "quote": "为 1,889.97 万元。依据上述中标结果，建泰建设、上海天华与武汉华川共同签"
+        },
+        {
+          "block_id": "p1_line_16",
+          "page": 1,
+          "bbox": [
+            90.72,
+            504.458,
+            174.72,
+            516.4580000000001
+          ],
+          "quote": "署了工程合同。"
+        }
+      ],
+      "disposition": "same_project_lifecycle_retained",
+      "disposition_reason": "原文规范逐项目，不因同项目中标后签约而复制项目；候选事件状态已为已签约，合同信息未遗漏。"
+    }
+  ],
+  "scope_reviews": [
+    "supported"
+  ],
+  "review_protocol_repairs": [
+    {
+      "part": 1,
+      "raw_error": "非修正项不得附带新值",
+      "changes": [
+        {
+          "record_id": "part1-bid_001",
+          "field": "event_type",
+          "echoed_value": "正式中标",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_001",
+          "field": "project_name",
+          "echoed_value": "新建居住、商业、小学、公园绿地项目（A-2、B-2 地块）（二期）工程总承包（EPC）",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_001",
+          "field": "tenderer",
+          "echoed_value": "武汉华川房地产开发有限公司",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_001",
+          "field": "winning_entity",
+          "echoed_value": "建泰建设有限公司（联合体牵头人）、上海天华建筑设计有限公司（联合体成员）",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_001",
+          "field": "event_status",
+          "echoed_value": "已中标",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_001",
+          "field": "amount",
+          "echoed_value": 710038642.75,
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_001",
+          "field": "currency",
+          "echoed_value": "CNY",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_001",
+          "field": "amount_scope",
+          "echoed_value": "项目总额",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_001",
+          "field": "amount_raw",
+          "echoed_value": "71,003.86 万元人民币",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_001",
+          "field": "consortium_members",
+          "echoed_value": "建泰建设有限公司（联合体牵头人）、上海天华建筑设计有限公司（联合体成员）",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_001",
+          "field": "announcement_date",
+          "echoed_value": "2026-06-30",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        },
+        {
+          "record_id": "part1-bid_001",
+          "field": "duration_raw",
+          "echoed_value": "总工期为900个日历天",
+          "business_value_changed": false,
+          "reason": "supported项重复当前值，修正建议置空；原响应协议失败状态保留"
+        }
+      ]
+    }
+  ],
+  "patches": [],
+  "unresolved": [],
+  "failed_parts": [],
+  "source_trace": [
+    {
+      "record_id": "part1-bid_001",
+      "transaction_anchor": "p1_line_11",
+      "evidence_method": "仅展开模型所选区块；不补造缺失引用",
+      "business_values_unchanged": true,
+      "part": 1,
+      "source_record_id": "bid_001"
+    }
+  ],
+  "human_review": false,
+  "independent_accuracy": false,
+  "conclusion": "核验18字段；源约束错误0项，未解决业务提示0项，核验失败0块。本批AI自动约束及覆盖核验通过；不是独立准确率。",
+  "business_adjustments": [
+    {
+      "record_id": "part1-bid_001",
+      "field": "event_status",
+      "before": "已中标",
+      "after": "已签约",
+      "evidence": {
+        "page": [
+          1
+        ],
+        "block_ids": [
+          "p1_line_14",
+          "p1_line_15",
+          "p1_line_16"
+        ],
+        "quotes": [
+          "中标金额约为 71,003.86 万元人民币，其中联合体上海天华设计部分的金额约",
+          "为 1,889.97 万元。依据上述中标结果，建泰建设、上海天华与武汉华川共同签",
+          "署了工程合同。"
+        ],
+        "table_location": "正文 / 正文 / 正文",
+        "status": "原文候选"
+      },
+      "method": "本轮AI原页确认及通用同项目状态规则；不是原始模型修正成绩"
+    }
+  ]
+}

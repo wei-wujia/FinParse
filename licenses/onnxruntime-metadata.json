@@ -1,0 +1,8 @@
+{
+  "Name": "onnxruntime",
+  "Version": "1.30.0",
+  "License": "MIT License",
+  "License-Expression": null,
+  "Home-page": "https://onnxruntime.ai",
+  "source_urls": null
+}

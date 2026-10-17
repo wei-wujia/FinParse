@@ -1,0 +1,13 @@
+{
+  "Name": "tqdm",
+  "Version": "4.70.1",
+  "License": "MPL-2.0 AND MIT",
+  "License-Expression": null,
+  "Home-page": null,
+  "source_urls": [
+    "homepage, https://tqdm.github.io",
+    "repository, https://github.com/tqdm/tqdm",
+    "changelog, https://tqdm.github.io/releases",
+    "wiki, https://github.com/tqdm/tqdm/wiki"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "version": "v160-retrieval-1",
+  "base_url": "",
+  "free_only": true,
+  "confirmed_on": "",
+  "embedding": [
+    {
+      "model": "qwen3.7-text-embedding",
+      "expires": "1970-01-01",
+      "dimension": 1024,
+      "free_stop_confirmed": false,
+      "reported_remaining_tokens": null
+    },
+    {
+      "model": "qwen3.7-text-embedding-flash",
+      "expires": "1970-01-01",
+      "dimension": 1024,
+      "free_stop_confirmed": false,
+      "reported_remaining_tokens": null
+    },
+    {
+      "model": "tongyi-embedding-vision-flash",
+      "expires": "1970-01-01",
+      "dimension": 768,
+      "free_stop_confirmed": false,
+      "reported_remaining_tokens": null
+    }
+  ],
+  "rerank": [
+    {
+      "model": "qwen3.7-text-rerank",
+      "expires": "1970-01-01",
+      "dimension": null,
+      "free_stop_confirmed": false,
+      "reported_remaining_tokens": null
+    },
+    {
+      "model": "gte-rerank-v2",
+      "expires": "1970-01-01",
+      "dimension": null,
+      "free_stop_confirmed": false,
+      "reported_remaining_tokens": null
+    }
+  ],
+  "chunk_target": 1200,
+  "chunk_max": 1800,
+  "rrf_k": 60,
+  "candidate_limit": 20,
+  "max_attempts": 2,
+  "timeout_seconds": 120,
+  "image_index": false,
+  "generation_LLM_calls": false
+}

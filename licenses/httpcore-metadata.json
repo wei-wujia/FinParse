@@ -1,0 +1,12 @@
+{
+  "Name": "httpcore",
+  "Version": "1.0.9",
+  "License": null,
+  "License-Expression": "BSD-3-Clause",
+  "Home-page": null,
+  "source_urls": [
+    "Documentation, https://www.encode.io/httpcore",
+    "Homepage, https://www.encode.io/httpcore/",
+    "Source, https://github.com/encode/httpcore"
+  ]
+}

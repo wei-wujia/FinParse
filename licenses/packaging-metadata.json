@@ -1,0 +1,11 @@
+{
+  "Name": "packaging",
+  "Version": "26.3",
+  "License": null,
+  "License-Expression": "Apache-2.0 OR BSD-2-Clause",
+  "Home-page": null,
+  "source_urls": [
+    "Documentation, https://packaging.pypa.io/",
+    "Source, https://github.com/pypa/packaging"
+  ]
+}

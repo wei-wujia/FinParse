@@ -1,0 +1,11 @@
+{
+  "Name": "shapely",
+  "Version": "2.1.2",
+  "License": "BSD 3-Clause",
+  "License-Expression": null,
+  "Home-page": null,
+  "source_urls": [
+    "Documentation, https://shapely.readthedocs.io/",
+    "Repository, https://github.com/shapely/shapely"
+  ]
+}

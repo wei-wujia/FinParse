@@ -1,0 +1,16 @@
+{
+  "Name": "pillow",
+  "Version": "12.3.0",
+  "License": null,
+  "License-Expression": "MIT-CMU",
+  "Home-page": null,
+  "source_urls": [
+    "Release notes, https://pillow.readthedocs.io/en/stable/releasenotes/index.html",
+    "Changelog, https://github.com/python-pillow/Pillow/releases",
+    "Documentation, https://pillow.readthedocs.io",
+    "Funding, https://tidelift.com/subscription/pkg/pypi-pillow?utm_source=pypi-pillow&utm_medium=pypi",
+    "Homepage, https://python-pillow.github.io",
+    "Mastodon, https://fosstodon.org/@pillow",
+    "Source, https://github.com/python-pillow/Pillow"
+  ]
+}

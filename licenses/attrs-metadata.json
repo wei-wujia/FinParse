@@ -1,0 +1,14 @@
+{
+  "Name": "attrs",
+  "Version": "26.1.0",
+  "License": null,
+  "License-Expression": "MIT",
+  "Home-page": null,
+  "source_urls": [
+    "Documentation, https://www.attrs.org/",
+    "Changelog, https://www.attrs.org/en/stable/changelog.html",
+    "GitHub, https://github.com/python-attrs/attrs",
+    "Funding, https://github.com/sponsors/hynek",
+    "Tidelift, https://tidelift.com/subscription/pkg/pypi-attrs?utm_source=pypi-attrs&utm_medium=pypi"
+  ]
+}
