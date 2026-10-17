@@ -3,14 +3,15 @@ import hmac,json
 from urllib.parse import urlparse,parse_qs,unquote
 from pipeline.common import ROOT,read,VERSION
 from pipeline import access_control as ac,operation_audit as audit,jobs
+from pipeline import http_policy
 
 UNHANDLED=object()
 
 def enter(handler,write=False):
     handler.extra_headers={}
     port=handler.server.server_port
-    if handler.headers.get('Host','').lower() not in (f'127.0.0.1:{port}',f'localhost:{port}'):
-        raise ac.AccessError('仅允许通过本机地址访问')
+    if not http_policy.allowed_host(handler.headers.get('Host',''),port):
+        raise ac.AccessError('访问域名未获允许')
     ac.initialize()
     user=ac.authenticate(handler.headers.get('Cookie'),touch=write or handler.headers.get('X-FinParse-Activity')=='1')
     handler.user=user
@@ -144,12 +145,12 @@ def post(handler,p):
         try:token,csrf,user=ac.login(p.get('username'),p.get('password'),handler.client_address[0])
         except Exception:
             with audit.operation('login',{'username':p.get('username')},handler.client_address[0]):raise
-        handler.extra_headers['Set-Cookie']=f'{ac.COOKIE}={token}; Path=/; HttpOnly; SameSite=Strict; Max-Age=28800'
+        handler.extra_headers['Set-Cookie']=f'{ac.COOKIE}={token}; Path=/; HttpOnly; SameSite=Strict; Max-Age=28800'+http_policy.cookie_security()
         with ac.actor_context(user),audit.operation('login',{},handler.client_address[0]):pass
         return {'user':user,'csrf':csrf},200
     if path=='/api/auth/logout':
         with audit.operation('logout',{}):ac.logout(user)
-        handler.extra_headers['Set-Cookie']=f'{ac.COOKIE}=; Path=/; HttpOnly; SameSite=Strict; Max-Age=0'
+        handler.extra_headers['Set-Cookie']=f'{ac.COOKIE}=; Path=/; HttpOnly; SameSite=Strict; Max-Age=0'+http_policy.cookie_security()
         return {'logged_out':True},200
     if path=='/api/auth/password':
         with audit.operation('password',{}):ac.change_password(user,p.get('old_password'),p.get('password'))

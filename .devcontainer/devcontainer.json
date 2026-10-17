@@ -1,0 +1,13 @@
+{
+  "name": "FinParse 在线运行",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "hostRequirements": {"cpus": 2, "memory": "8gb", "storage": "32gb"},
+  "forwardPorts": [8896],
+  "portsAttributes": {"8896": {"label": "FinParse", "onAutoForward": "openBrowser", "protocol": "http"}},
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "postStartCommand": ".venv/bin/python -B -u deploy_codespaces.py --share",
+  "remoteUser": "vscode"
+}

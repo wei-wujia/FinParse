@@ -2,6 +2,14 @@
 
 当前源码版本 **v1.6.41**，默认本机地址 `http://127.0.0.1:8896/`。
 
+[在 GitHub Codespaces 中启动完整系统](https://codespaces.new/wei-wujia/FinParse?quickstart=1)
+
+在线运行需要仓库访问权限与 GitHub Codespaces 额度。创建后自动安装 Python/OCR 依赖并启动服务；初始管理员使用随机密码，保存在该 Codespace 的 `data/initial-admin.txt`，不会上传到仓库或输出到公开日志。请在 Codespaces 编辑器中打开此文件查看。线上不创建 `admin/admin`、`user/user` 测试账号。
+
+服务地址形如 `https://<codespace-name>-8896.app.github.dev/`。只有端口设为 **Public** 后其他人才能访问；应用仍要求登录与注册审批。如果自动公开端口未获授权，在 Codespaces 下方 **Ports → 8896 → Port Visibility → Public** 设置。Codespaces 会休眠并有最长连续运行时间，这个入口用于在线演示，不是全天候生产托管；停止后需从 GitHub Codespaces 页面重新启动，删除环境前须另行备份上传数据。
+
+GitHub Pages 只能发布静态介绍/演示页面，无法运行本系统的 Python、OCR、SQLite 和写入操作；本仓库不会用静态页面冒充完整在线处理系统。
+
 支持股权质押、中标和股权变动公告的上传、分类、规则抽取、本地 ONNX CPU OCR、AI 模型抽取、原文证据定位、语义检索、质量检查、问题处理及 JSON/Excel 导出。
 
 管理员可审批注册、管理账号和全部上传公告；普通用户共享查看上传结果，仅可更正本人上传的公告。训练开发数据的访问由后端管理员权限控制。问题处理支持使用已有原文自动修复和人工修正，每次保留独立运行及审计记录；未通过检查的结果保持可见。

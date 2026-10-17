@@ -266,7 +266,9 @@
     "source_relations.py",
     "transport_schema.py",
     "transport_schema_v1429.py",
-    "run_source.py"
+    "run_source.py",
+    "pipeline/http_policy.py",
+    "deploy_codespaces.py"
   ],
   "runtime_requirements": "requirements-lock.txt",
   "snapshot_policy": "历史版本完整保留；正式入口不以文件名版本号选择逻辑",
@@ -594,7 +596,9 @@
       "app/server_release.py",
       "pipeline/access_control.py",
       "pipeline/upload_quality.py",
-      "pipeline/upload_sources.py"
+      "pipeline/upload_sources.py",
+      "pipeline/http_policy.py",
+      "deploy_codespaces.py"
     ],
     "inference_identity": "actual HTTP body + complete local schema + source PDF SHA; no code/UI versions"
   }

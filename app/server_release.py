@@ -12,6 +12,7 @@ from pipeline.type_specs import fields,LABELS
 from pipeline import retrieval
 from pipeline import quality_metrics
 from pipeline import access_control as access
+from pipeline import http_policy
 from app import access_routes
 from app.presentation import present_run,present_job,present_release
 LOCK=threading.Lock()
@@ -136,7 +137,7 @@ class Handler(__import__('http.server',fromlist=['BaseHTTPRequestHandler']).Base
         action=audit.ACTIONS.get(self.path)
         try:
             access_routes.enter(self,write=True)
-            if self.headers.get('Origin') and self.headers['Origin']!=f'http://{self.headers.get("Host")}':
+            if not http_policy.allowed_origin(self.headers.get('Origin'),self.headers.get('Host',''),self.server.server_port):
                 with audit.operation(action,{},self.client_address[0]):raise PermissionError('跨域写入被拒绝')
             size=int(self.headers.get('Content-Length','0'));limit=36*1024*1024 if self.path=='/api/upload' else 100000
             try:
@@ -177,8 +178,9 @@ class Handler(__import__('http.server',fromlist=['BaseHTTPRequestHandler']).Base
 if __name__=='__main__':
     ap=argparse.ArgumentParser();ap.add_argument('--port',type=int,default=__import__('pipeline.report_catalog',fromlist=['profile']).profile()['port']);args=ap.parse_args();jobs.recover();retrieval.recover()
     access.initialize()
+    http_policy.require_hosted_accounts()
     with retrieval.workspace('uploads'):retrieval.recover()
     retrieval.start_index_monitor()
     from http.server import ThreadingHTTPServer
-    server=ThreadingHTTPServer(('127.0.0.1',args.port),Handler);print(f'http://127.0.0.1:{args.port}/',flush=True);server.serve_forever()
+    server=ThreadingHTTPServer((http_policy.bind_address(),args.port),Handler);print((http_policy.public_origin() or f'http://127.0.0.1:{args.port}')+'/',flush=True);server.serve_forever()
 
