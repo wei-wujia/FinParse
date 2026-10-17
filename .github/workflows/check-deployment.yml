@@ -6,6 +6,22 @@ on:
 permissions:
   contents: read
 jobs:
+  codespaces-setup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    container:
+      image: mcr.microsoft.com/devcontainers/python:1-3.12-bookworm
+      options: --user root
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add an unrelated unusable repository in the disposable container
+        run: echo 'deb https://finparse-unrelated.invalid/debian stable main' > /etc/apt/sources.list.d/finparse-unrelated-test.list
+      - name: Run the actual Codespaces setup with Debian source isolation
+        shell: bash
+        run: bash .devcontainer/setup.sh
+      - name: Check CPU OCR in the Codespaces image
+        shell: bash
+        run: .venv/bin/python -B -c "from pipeline.ocr_worker import Engine; from pipeline.common import CONFIG; Engine(CONFIG['ocr']); print('Codespaces CPU OCR ready')"
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 20
