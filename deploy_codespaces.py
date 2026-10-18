@@ -46,6 +46,7 @@ def healthy(port):
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--share',action='store_true',help='公开转发端口；应用登录和审批保持有效')
+    parser.add_argument('--restart',action='store_true',help='重新启动本脚本管理的服务以加载更新')
     args=parser.parse_args();port=8896
     origin=codespaces_origin(os.environ,port)
     os.environ['FINPARSE_PUBLIC_ORIGIN']=origin
@@ -60,6 +61,16 @@ def main():
             process=psutil.Process(previous['pid'])
             running=abs(process.create_time()-previous['created'])<.01 and healthy(port)
         except (psutil.Error,KeyError,ValueError):pass
+    if running and args.restart:
+        if Path(process.cwd()).resolve()!=ROOT or 'run_source.py' not in process.cmdline():
+            raise RuntimeError('服务进程身份不符，未重启')
+        for pattern in ('jobs/*/job.json','runs/*/run.json'):
+            for path in ROOT.glob(pattern):
+                if json.loads(path.read_text(encoding='utf-8')).get('status')=='running':
+                    raise RuntimeError('仍有处理任务运行，请等待完成后重启')
+        process.terminate()
+        process.wait(timeout=15)
+        running=False
     if not running:
         if healthy(port):raise RuntimeError('8896端口已有未知服务，未覆盖')
         log=(ROOT/'logs/codespaces-service.log').open('a',encoding='utf-8',buffering=1)

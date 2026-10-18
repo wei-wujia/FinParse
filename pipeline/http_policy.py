@@ -23,7 +23,9 @@ def allowed_origin(origin,host,port):
     if not allowed_host(host,port):return False
     if not origin:return True
     public=public_origin()
-    expected=public if public and host.lower()==urlsplit(public).netloc else f'http://{host.lower()}'
+    # The HTTPS relay may replace Host with localhost before forwarding HTTP.
+    # Trust only the explicitly configured public origin, never forwarded headers.
+    expected=public or f'http://{host.lower()}'
     return origin==expected
 
 def cookie_security():return '; Secure' if public_origin() else ''
