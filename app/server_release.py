@@ -138,7 +138,7 @@ class Handler(__import__('http.server',fromlist=['BaseHTTPRequestHandler']).Base
         try:
             access_routes.enter(self,write=True)
             if not http_policy.allowed_origin(self.headers.get('Origin'),self.headers.get('Host',''),self.server.server_port,self.headers.get('X-FinParse-Origin'),self.headers.get('Sec-Fetch-Site')):
-                with audit.operation(action,{},self.client_address[0]):raise PermissionError('跨域写入被拒绝')
+                with audit.operation(action,{},self.client_address[0]):raise PermissionError(http_policy.origin_rejection_message(self.headers.get('X-FinParse-Origin')))
             size=int(self.headers.get('Content-Length','0'));limit=36*1024*1024 if self.path=='/api/upload' else 100000
             try:
                 if not 0<size<=limit:raise ValueError('请求大小不符')

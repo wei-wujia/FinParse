@@ -46,7 +46,9 @@ class HostedPolicyTests(unittest.TestCase):
             for host in ('localhost:8896','127.0.0.1:8896','finparse-demo-8896.app.github.dev'):
                 for origin in ('http://localhost:8896','http://127.0.0.1:8896'):
                     self.assertTrue(policy.allowed_origin(origin,host,8896,public,'same-origin'))
-                    for marker,site in ((None,'same-origin'),(public,None),(public,'cross-site'),('https://evil.test','same-origin')):
+                    self.assertTrue(policy.allowed_origin(origin,host,8896,public,None))
+                    self.assertTrue(policy.allowed_origin(origin,host,8896,public,''))
+                    for marker,site in ((None,'same-origin'),(public,'same-site'),(public,'cross-site'),('https://evil.test','same-origin')):
                         self.assertFalse(policy.allowed_origin(origin,host,8896,marker,site))
                 self.assertFalse(policy.allowed_origin('https://evil.test',host,8896,public,'same-origin'))
             self.assertFalse(policy.allowed_origin('http://localhost:8896','evil.test',8896,public,'same-origin'))

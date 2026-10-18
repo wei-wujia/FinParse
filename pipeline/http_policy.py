@@ -39,10 +39,18 @@ def allowed_origin(origin,host,port,browser_origin=None,fetch_site=None):
     expected=public or f'http://{host.lower()}'
     if origin==expected:return True
     # GitHub's relay can rewrite Origin as well as Host. The browser's custom
-    # header survives that rewrite; requiring it and Sec-Fetch-Site prevents a
-    # foreign browser origin from using this narrow Codespaces-only fallback.
+    # header survives that rewrite. Foreign sites cannot send this custom header
+    # from a browser without CORS preflight, which this server does not allow.
+    # Older browsers can omit Sec-Fetch-Site; reject an explicit foreign value.
     return bool(codespaces_public(port) and origin in (f'http://localhost:{port}',f'http://127.0.0.1:{port}')
-                and browser_origin==public and fetch_site=='same-origin')
+                and browser_origin==public and fetch_site in (None,'','same-origin'))
+
+def origin_rejection_message(browser_origin=None):
+    if public_origin() and not browser_origin:
+        return '跨域写入被拒绝：页面缺少来源标记，请按 Ctrl+F5 强制刷新后重试'
+    if public_origin() and browser_origin!=public_origin():
+        return '跨域写入被拒绝：页面地址与服务配置不一致，请使用 '+public_origin()
+    return '跨域写入被拒绝：浏览器报告了不同站点来源，请从本站页面重新操作'
 
 def cookie_security():return '; Secure' if public_origin() else ''
 

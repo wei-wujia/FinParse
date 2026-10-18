@@ -83,15 +83,24 @@ access.login('admin','admin','test')
                                 self.assertEqual(403,caught.exception.code)
                                 self.assertIn('跨域写入被拒绝',caught.exception.read().decode('utf-8'))
                     # Simulate the relay rewriting Origin to localhost. This
-                    # branch must require both the custom and browser headers.
+                    # branch requires the custom header; older browsers may
+                    # omit Sec-Fetch-Site but may not report cross-site.
                     headers={'Origin':f'http://localhost:{port}','Host':f'localhost:{port}','Content-Type':'application/json','X-FinParse':'1','X-FinParse-Origin':public,'Sec-Fetch-Site':'same-origin'}
                     request=urllib.request.Request(f'http://127.0.0.1:{port}/api/auth/login',data=payload,headers=headers)
                     with urllib.request.urlopen(request,timeout=5) as response:self.assertEqual(200,response.status)
                     for key in ('X-FinParse-Origin','Sec-Fetch-Site'):
                         missing=dict(headers);missing.pop(key)
                         request=urllib.request.Request(f'http://127.0.0.1:{port}/api/auth/login',data=payload,headers=missing)
-                        with self.assertRaises(urllib.error.HTTPError) as caught:urllib.request.urlopen(request,timeout=5)
-                        self.assertEqual(403,caught.exception.code)
+                        if key=='Sec-Fetch-Site':
+                            with urllib.request.urlopen(request,timeout=5) as response:self.assertEqual(200,response.status)
+                        else:
+                            with self.assertRaises(urllib.error.HTTPError) as caught:urllib.request.urlopen(request,timeout=5)
+                            self.assertEqual(403,caught.exception.code)
+                            self.assertIn('Ctrl+F5',caught.exception.read().decode('utf-8'))
+                    preflight=urllib.request.Request(f'http://127.0.0.1:{port}/api/auth/login',method='OPTIONS',headers={'Origin':'https://evil.test','Access-Control-Request-Method':'POST','Access-Control-Request-Headers':'X-FinParse-Origin,Content-Type'})
+                    with self.assertRaises(urllib.error.HTTPError) as caught:urllib.request.urlopen(preflight,timeout=5)
+                    self.assertEqual(501,caught.exception.code)
+                    self.assertIsNone(caught.exception.headers.get('Access-Control-Allow-Origin'))
                     request=urllib.request.Request(f'http://127.0.0.1:{port}/api/auth/me?origin_check=1',headers=headers)
                     with urllib.request.urlopen(request,timeout=5) as response:
                         diagnostics=json.load(response)['origin_check']
