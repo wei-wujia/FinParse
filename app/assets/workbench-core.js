@@ -190,7 +190,7 @@ async function api(url, data, signal) {
     ...(data
       ? {
           method: "POST",
-          headers: { "Content-Type": "application/json", "X-CSRF-Token": window.FinAuth?.csrf || "", "X-FinParse": "1" },
+          headers: { "Content-Type": "application/json", "X-CSRF-Token": window.FinAuth?.csrf || "", "X-FinParse": "1", "X-FinParse-Origin": location.origin },
           body: JSON.stringify(data),
         }
       : {}),

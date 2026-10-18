@@ -26,8 +26,9 @@ def initialize_admin(root=ROOT):
     initialize(demo_accounts=False)
     from pipeline import access_control as access
     if not access.configured(ROOT):
-        password=os.environ.get('FINPARSE_ADMIN_PASSWORD') or secrets.token_urlsafe(24)
-        if password in ('admin','user') or len(password)<12:raise ValueError('线上初始管理员密码需至少12字符，不能使用测试密码')
+        from pipeline.http_policy import codespaces_test_admin
+        password=os.environ.get('FINPARSE_ADMIN_PASSWORD') or ('admin' if codespaces_test_admin() else secrets.token_urlsafe(24))
+        if not codespaces_test_admin() and (password in ('admin','user') or len(password)<12):raise ValueError('线上初始管理员密码需至少12字符，不能使用测试密码')
         # This bound applies only to the cloud bootstrap secret, not user password forms.
         path=ROOT/'data/initial-admin.txt'
         descriptor=os.open(path,os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600)
@@ -35,6 +36,22 @@ def initialize_admin(root=ROOT):
         access.setup('admin',password,ROOT)
     from pipeline.http_policy import require_hosted_accounts
     require_hosted_accounts(ROOT)
+
+def reset_test_admin():
+    from pipeline import access_control as access,operation_audit as audit
+    from pipeline.http_policy import codespaces_test_admin
+    if not codespaces_test_admin():raise ValueError('此操作仅限已配置的Codespaces测试服务')
+    encoded=access.password_hash('admin')
+    with access.connect(ROOT) as db:
+        row=db.execute("SELECT * FROM users WHERE username='admin' AND role='admin'").fetchone()
+        if not row:raise ValueError('未找到测试管理员，不修改其他账号')
+        db.execute('UPDATE users SET password=?,must_change=0,disabled=0 WHERE id=?',(encoded,row['id']))
+        db.execute('DELETE FROM sessions WHERE user_id=?',(row['id'],))
+        db.execute("DELETE FROM failures WHERE key LIKE 'admin|%'")
+    with access.actor_context(dict(row)),audit.operation('password',{'source':'codespaces-test-admin-reset'}):pass
+    path=ROOT/'data/initial-admin.txt'
+    descriptor=os.open(path,os.O_WRONLY|os.O_CREAT|os.O_TRUNC,0o600)
+    with os.fdopen(descriptor,'w',encoding='utf-8') as output:output.write('username: admin\npassword: admin\n')
 
 def healthy(port):
     try:
@@ -47,11 +64,14 @@ def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--share',action='store_true',help='公开转发端口；应用登录和审批保持有效')
     parser.add_argument('--restart',action='store_true',help='重新启动本脚本管理的服务以加载更新')
+    parser.add_argument('--reset-admin-password',action='store_true',help='将测试管理员密码重置为admin并撤销其旧会话')
     args=parser.parse_args();port=8896
     origin=codespaces_origin(os.environ,port)
     os.environ['FINPARSE_PUBLIC_ORIGIN']=origin
     os.environ['FINPARSE_BIND_ADDRESS']='0.0.0.0'
+    os.environ['FINPARSE_CODESPACES_TEST_ADMIN']='1'
     initialize_admin()
+    if args.reset_admin_password:reset_test_admin()
     state=ROOT/'data/codespaces-service.json'
     import psutil
     previous=json.loads(state.read_text()) if state.exists() else None

@@ -38,7 +38,12 @@ def enter(handler,write=False):
 
 def get(handler,path,q):
     user=handler.user
-    if path=='/api/auth/me':return handler.json({'initialized':ac.configured(),'user':ac.public_user(user) if user else None,'csrf':user['csrf'] if user else None})
+    if path=='/api/auth/me':
+        value={'initialized':ac.configured(),'user':ac.public_user(user) if user else None,'csrf':user['csrf'] if user else None}
+        if q.get('origin_check')==['1']:
+            names=('Host','Origin','X-FinParse-Origin','Sec-Fetch-Site')
+            value['origin_check']={'configured_origin':http_policy.public_origin(),'received':{k:(handler.headers.get(k) or '')[:256] for k in names}}
+        return handler.json(value)
     if path=='/api/auth/users':return handler.json({'users':ac.users(user)})
     if path=='/api/auth/registrations':return handler.json({'registrations':ac.registrations(user)})
     if path.startswith('/api/result-repairs/'):

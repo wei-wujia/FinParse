@@ -40,6 +40,26 @@ class HostedPolicyTests(unittest.TestCase):
             with self.subTest(url=url),patch.dict(os.environ,{'FINPARSE_PUBLIC_ORIGIN':url},clear=True):
                 with self.assertRaises(ValueError):policy.public_origin()
 
+    def test_codespaces_rewritten_origin_requires_browser_markers(self):
+        public='https://finparse-demo-8896.app.github.dev'
+        with patch.dict(os.environ,{'FINPARSE_PUBLIC_ORIGIN':public,'CODESPACE_NAME':'finparse-demo'},clear=True):
+            for host in ('localhost:8896','127.0.0.1:8896','finparse-demo-8896.app.github.dev'):
+                for origin in ('http://localhost:8896','http://127.0.0.1:8896'):
+                    self.assertTrue(policy.allowed_origin(origin,host,8896,public,'same-origin'))
+                    for marker,site in ((None,'same-origin'),(public,None),(public,'cross-site'),('https://evil.test','same-origin')):
+                        self.assertFalse(policy.allowed_origin(origin,host,8896,marker,site))
+                self.assertFalse(policy.allowed_origin('https://evil.test',host,8896,public,'same-origin'))
+            self.assertFalse(policy.allowed_origin('http://localhost:8896','evil.test',8896,public,'same-origin'))
+        with patch.dict(os.environ,{'FINPARSE_PUBLIC_ORIGIN':public},clear=True):
+            self.assertFalse(policy.allowed_origin('http://localhost:8896','localhost:8896',8896,public,'same-origin'))
+
+    def test_test_admin_exception_is_explicit_and_codespaces_only(self):
+        public='https://demo-space-8896.app.github.dev'
+        with patch.dict(os.environ,{'FINPARSE_PUBLIC_ORIGIN':public,'CODESPACE_NAME':'demo-space','FINPARSE_CODESPACES_TEST_ADMIN':'1'},clear=True):
+            self.assertTrue(policy.codespaces_test_admin())
+            with patch.dict(os.environ,{'CODESPACE_NAME':'another-space'}):self.assertFalse(policy.codespaces_test_admin())
+            with patch.dict(os.environ,{'FINPARSE_CODESPACES_TEST_ADMIN':'0'}):self.assertFalse(policy.codespaces_test_admin())
+
     def test_codespaces_url_is_derived_without_user_host_input(self):
         self.assertEqual('https://example-space-8896.app.github.dev',codespaces_origin({'CODESPACE_NAME':'example-space'}))
         for env in ({},{'CODESPACE_NAME':'evil.test'},{'CODESPACE_NAME':'space','GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN':'evil.test'}):

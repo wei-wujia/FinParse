@@ -32,12 +32,25 @@ class StartupTests(unittest.TestCase):
             root=Path(directory)/'source'
             shutil.copytree(ROOT,root,ignore=shutil.ignore_patterns('.git','.venv','__pycache__','data','runs','jobs','logs','cache','reports','history','quality'))
             env=os.environ.copy()
-            public='https://finparse-startup-8896.app.github.dev'
-            env['FINPARSE_PUBLIC_ORIGIN']=public
-            env['FINPARSE_BIND_ADDRESS']='0.0.0.0'
-            subprocess.run([sys.executable,'-B','-c','from deploy_codespaces import initialize_admin; initialize_admin()'],cwd=root,env=env,check=True,capture_output=True)
             with socket.socket() as sock:
                 sock.bind(('127.0.0.1',0));port=sock.getsockname()[1]
+            public=f'https://finparse-startup-{port}.app.github.dev'
+            env['FINPARSE_PUBLIC_ORIGIN']=public
+            env['FINPARSE_BIND_ADDRESS']='0.0.0.0'
+            env['CODESPACE_NAME']='finparse-startup'
+            env['FINPARSE_CODESPACES_TEST_ADMIN']='1'
+            env.pop('FINPARSE_ADMIN_PASSWORD',None)
+            bootstrap='''from deploy_codespaces import initialize_admin,reset_test_admin
+from pipeline import access_control as access
+initialize_admin()
+_,_,user=access.login('admin','admin','test')
+access.change_password(user,'admin','temporary-test-password')
+token,_,_=access.login('admin','temporary-test-password','test')
+reset_test_admin()
+assert access.authenticate(access.COOKIE+'='+token) is None
+access.login('admin','admin','test')
+'''
+            subprocess.run([sys.executable,'-B','-c',bootstrap],cwd=root,env=env,check=True,capture_output=True)
             with (Path(directory)/'startup.log').open('w+') as log:
                 child=subprocess.Popen([sys.executable,'-B','-u','run_source.py','--port',str(port)],cwd=root,env=env,stdout=log,stderr=subprocess.STDOUT)
                 try:
@@ -53,8 +66,9 @@ class StartupTests(unittest.TestCase):
                     else:
                         log.seek(0);self.fail('HTTP startup timed out: '+log.read())
                     password=(root/'data/initial-admin.txt').read_text(encoding='utf-8').split('password: ',1)[1].strip()
+                    self.assertEqual('admin',password)
                     payload=json.dumps({'username':'admin','password':password}).encode()
-                    for host in (f'127.0.0.1:{port}',f'localhost:{port}','finparse-startup-8896.app.github.dev'):
+                    for host in (f'127.0.0.1:{port}',f'localhost:{port}',f'finparse-startup-{port}.app.github.dev'):
                         for origin in (public,'https://evil.test'):
                             request=urllib.request.Request(f'http://127.0.0.1:{port}/api/auth/login',data=payload,headers={'Origin':origin,'Host':host,'Content-Type':'application/json','X-FinParse':'1'})
                             if origin==public:
@@ -68,6 +82,21 @@ class StartupTests(unittest.TestCase):
                                 with self.assertRaises(urllib.error.HTTPError) as caught:urllib.request.urlopen(request,timeout=5)
                                 self.assertEqual(403,caught.exception.code)
                                 self.assertIn('跨域写入被拒绝',caught.exception.read().decode('utf-8'))
+                    # Simulate the relay rewriting Origin to localhost. This
+                    # branch must require both the custom and browser headers.
+                    headers={'Origin':f'http://localhost:{port}','Host':f'localhost:{port}','Content-Type':'application/json','X-FinParse':'1','X-FinParse-Origin':public,'Sec-Fetch-Site':'same-origin'}
+                    request=urllib.request.Request(f'http://127.0.0.1:{port}/api/auth/login',data=payload,headers=headers)
+                    with urllib.request.urlopen(request,timeout=5) as response:self.assertEqual(200,response.status)
+                    for key in ('X-FinParse-Origin','Sec-Fetch-Site'):
+                        missing=dict(headers);missing.pop(key)
+                        request=urllib.request.Request(f'http://127.0.0.1:{port}/api/auth/login',data=payload,headers=missing)
+                        with self.assertRaises(urllib.error.HTTPError) as caught:urllib.request.urlopen(request,timeout=5)
+                        self.assertEqual(403,caught.exception.code)
+                    request=urllib.request.Request(f'http://127.0.0.1:{port}/api/auth/me?origin_check=1',headers=headers)
+                    with urllib.request.urlopen(request,timeout=5) as response:
+                        diagnostics=json.load(response)['origin_check']
+                        self.assertEqual(public,diagnostics['configured_origin'])
+                        self.assertEqual(headers['Origin'],diagnostics['received']['Origin'])
                 finally:
                     if child.poll() is None:child.terminate()
                     child.wait(timeout=10)

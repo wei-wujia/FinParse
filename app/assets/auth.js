@@ -7,7 +7,7 @@
   auth.takeActivity=()=>{const value=activity;activity=false;return value?"1":"0";};
   const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
   const request=async(path,data)=>{
-    const response=await fetch(path,{headers:{"X-FinParse-Activity":"1"},...(data?{method:"POST",headers:{"Content-Type":"application/json","X-FinParse":"1","X-CSRF-Token":auth.csrf},body:JSON.stringify(data)}:{})});
+    const response=await fetch(path,{headers:{"X-FinParse-Activity":"1"},...(data?{method:"POST",headers:{"Content-Type":"application/json","X-FinParse":"1","X-FinParse-Origin":location.origin,"X-CSRF-Token":auth.csrf},body:JSON.stringify(data)}:{})});
     const value=await response.json();if(!response.ok)throw Error(value.error||"操作未完成");return value;
   };
   const channel=window.BroadcastChannel?new BroadcastChannel("finparse-identity"):null;
